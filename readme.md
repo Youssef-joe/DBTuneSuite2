@@ -1,3 +1,17 @@
+# DBTuneSuite 2
+
+This repository extends DBTuneSuite (https://github.com/pequeniajugar/DBTuneSuite) by Amani Agrawal,
+Tianxin Wang and Dennis Shasha (arXiv:2601.20015). Their code is kept here as they wrote it; new work
+is added alongside it:
+
+- `scripts/connection_pooling/postgres_external/`: external connection poolers for PostgreSQL
+  (PgBouncer, pgagroal), 10^5 and 10^7 rows.
+- `scripts/caracal/`: Caracal vs PostgreSQL on contention (YCSB-style) and TPC-C experiments.
+
+Planned: DuckDB, MySQL, Caracal and L on the experiments of the first paper, plus new tuning knobs.
+
+---
+
 # data generation
 
 refer to data_generation directory
