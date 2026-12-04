@@ -5,7 +5,7 @@
 set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
-duckdb_path="/data/tw3090/duckdb/student_techdept_small.duckdb"   # change if needed
+duckdb_path="${DUCKDB_DIR:+$DUCKDB_DIR/student_techdept_small.duckdb}"; duckdb_path="${duckdb_path:-/data/tw3090/duckdb/student_techdept_small.duckdb}"   # change if needed
 output_csv="$SCRIPT_DIR/../results/duckdb_unneeded_distinct.csv"  # change if needed
 
 # Ensure results directory exists

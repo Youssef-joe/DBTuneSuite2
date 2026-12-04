@@ -6,7 +6,7 @@ set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
-duckdb_db="/path to /student_techdept_small"  # change if needed
+duckdb_db="${DUCKDB_DIR:+$DUCKDB_DIR/student_techdept_small}"; duckdb_db="${duckdb_db:-/path to /student_techdept_small}"  # change if needed
 output_csv="$SCRIPT_DIR/../results/duckdb_correlated_subquery.csv"  # change if needed
 
 # Ensure results directory exists

@@ -5,7 +5,7 @@ set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
-duckdb_db="path to/db name"  # change if needed
+duckdb_db="${DUCKDB_DIR:+$DUCKDB_DIR/tpch_big}"; duckdb_db="${duckdb_db:-path to/db name}"  # change if needed
 output_csv="$SCRIPT_DIR/../results/duckdb_big_denormalization.csv"  # change if needed
 
 # Ensure results directory exists

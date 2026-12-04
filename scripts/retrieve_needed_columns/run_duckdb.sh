@@ -6,7 +6,7 @@ set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
 # Path to DuckDB database file (change if needed)
-duckdb_db="/data/tw3090/duckdb/tpch_small.duckdb"
+duckdb_db="${DUCKDB_DIR:+$DUCKDB_DIR/tpch_small.duckdb}"; duckdb_db="${duckdb_db:-/data/tw3090/duckdb/tpch_small.duckdb}"
 
 # Output CSV file name (change if needed)
 output_csv_name="duckdb_small_retrieve_needed_columns.csv"

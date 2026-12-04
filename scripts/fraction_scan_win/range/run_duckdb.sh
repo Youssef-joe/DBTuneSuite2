@@ -6,7 +6,7 @@ set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
-duckdb_path="/path/to/duckdb/employees_index"  # change if needed
+duckdb_path="${DUCKDB_DIR:+$DUCKDB_DIR/employees_index}"; duckdb_path="${duckdb_path:-/path/to/duckdb/employees_index}"  # change if needed
 output_csv="$SCRIPT_DIR/../../results/duckdb_big_fraction_scan_win_range.csv"  # change if needed
 
 mkdir -p "$(dirname "$output_csv")"

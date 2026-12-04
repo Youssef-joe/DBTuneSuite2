@@ -6,8 +6,14 @@ MYSQL_HOST="localhost"
 MYSQL_PORT=3306
 MYSQL_DATABASE="$1"
 QUERY="$2"
+# MySQL has no DROP INDEX IF EXISTS / CREATE INDEX IF NOT EXISTS (MariaDB does).
+# Rewrite them into equivalent conditional statements so the same scripts run on MySQL.
+QUERY=$(printf '%s' "$QUERY" | perl -0pe '
+  s{DROP\s+INDEX\s+IF\s+EXISTS\s+(\w+)\s+ON\s+(\w+)\s*;?}{SET \@s = IF((SELECT COUNT(*) FROM information_schema.statistics WHERE table_schema = DATABASE() AND table_name = "$2" AND index_name = "$1") > 0, "DROP INDEX $1 ON $2", "DO 0"); PREPARE st FROM \@s; EXECUTE st; DEALLOCATE PREPARE st;}gi;
+  s{CREATE\s+(UNIQUE\s+)?INDEX\s+IF\s+NOT\s+EXISTS\s+(\w+)\s+ON\s+(\w+)\s*(\([^)]*\))(\s+USING\s+\w+)?\s*;?}{SET \@s = IF((SELECT COUNT(*) FROM information_schema.statistics WHERE table_schema = DATABASE() AND table_name = "$3" AND index_name = "$2") = 0, "CREATE $1INDEX $2 ON $3$4$5", "DO 0"); PREPARE st FROM \@s; EXECUTE st; DEALLOCATE PREPARE st;}gi;
+')
 echo "MYSQL QUERY STARTED"
-       /data/aa10733/mysql/bin/mysql \
+       "${MYSQL_BIN:-/data/aa10733/mysql/bin/mysql}" \
       -u "$MYSQL_USER" -p"$MYSQL_PASSWORD" \
       -h "$MYSQL_HOST" -P "$MYSQL_PORT" "$MYSQL_DATABASE" -e "$QUERY"
 

@@ -56,7 +56,7 @@ for i in $(seq 1 11); do
   CURRENT_QUERY="${CURRENT_QUERY//\{v2\}/$value2}"
 
   # Use built-in `time` to capture real/user/sys time
-  { time duckdb "$DUCKDB_DB" -c "$CURRENT_QUERY" > /dev/null; } 2> duckdb_time_output.log
+  { time "${DUCKDB_BIN:-duckdb}" "$DUCKDB_DB" -c "$CURRENT_QUERY" > /dev/null; } 2> duckdb_time_output.log
 
   # If DuckDB failed, print error and exit
   if [ $? -ne 0 ]; then

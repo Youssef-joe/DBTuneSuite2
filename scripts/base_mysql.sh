@@ -6,10 +6,10 @@ set -euo pipefail
 TIMEFORMAT='%R %U %S'
 
 # --- MySQL Connection Settings (via Unix Socket) ---
-MYSQL_USER="root"     # Change to your MySQL username
+MYSQL_USER="${MYSQL_USER:-root}"     # Change to your MySQL username
 MYSQL_PASSWORD=""     # Change to your MySQL password (if any)
-MYSQL_SOCKET="/data/tw3090/mysql/mysql.sock"
-MYSQL_BIN="/home/tw3090/mysql/mysql-commercial-9.1.0-linux-glibc2.28-x86_64/bin/mysql"
+MYSQL_SOCKET="${MYSQL_SOCKET:-/data/tw3090/mysql/mysql.sock}"
+MYSQL_BIN="${MYSQL_BIN:-/home/tw3090/mysql/mysql-commercial-9.1.0-linux-glibc2.28-x86_64/bin/mysql}"
 # ---------------------------------------------------
 
 MYSQL_DB="$1"   # Database name
