@@ -4,8 +4,9 @@ from pathlib import Path
 import subprocess
 
 # Config
-DUCKDB_DB = "path to database"
-DATA_FILE = "path to your lineitem.tbl"
+import os as _os
+DUCKDB_DB = _os.environ.get("DUCKDB_BULK_DB", "path to database")
+DATA_FILE = _os.environ.get("BULK_LINEITEM", "path to your lineitem.tbl")
 TEMP_DIR = "./batches"
 BATCH_SIZES = [1, 100, 1000, 10000, 50000, 100000]
 RUNS_PER_BATCH = 10

@@ -13,14 +13,23 @@ MYSQL_CONFIG = {
     "allow_local_infile": True,     # required for LOAD DATA LOCAL INFILE
 }
 
+# --- DBTuneSuite2: optional overrides from the environment (MYSQL_SOCKET, MYSQL_PORT, MYSQL_USER, MYSQL_PASSWORD) ---
+import os as _os
+if _os.environ.get("MYSQL_SOCKET"):
+    MYSQL_CONFIG["unix_socket"] = _os.environ["MYSQL_SOCKET"]
+if _os.environ.get("MYSQL_PORT"):
+    MYSQL_CONFIG["port"] = int(_os.environ["MYSQL_PORT"])
+MYSQL_CONFIG["user"] = _os.environ.get("MYSQL_USER", MYSQL_CONFIG["user"])
+MYSQL_CONFIG["password"] = _os.environ.get("MYSQL_PASSWORD", MYSQL_CONFIG["password"])
+
 # Path to your data and batching
-DATA_FILE = "/data/aa10733/database2/lineitem.tbl"
+DATA_FILE = _os.environ.get("BULK_LINEITEM_BIG", "/data/aa10733/database2/lineitem.tbl")
 TEMP_DIR = "./batches"
 BATCH_SIZES = [20000, 40000, 60000, 80000, 100000]
 RUNS_PER_BATCH = 10
 
 # Expected total rows after full load (adjust to your dataset)
-EXPECTED_TOTAL_ROWS = 11997996
+EXPECTED_TOTAL_ROWS = sum(1 for _ in open(DATA_FILE)) if _os.path.exists(DATA_FILE) else 11997996  # rows in the data file
 
 # TPC-H lineitem columns in order
 LINEITEM_COLUMNS_UPPER = """(

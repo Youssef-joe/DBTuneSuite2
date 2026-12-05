@@ -13,8 +13,17 @@ MYSQL_CONFIG = {
     "allow_local_infile": True,   # required for LOAD DATA LOCAL INFILE
 }
 
+# --- DBTuneSuite2: optional overrides from the environment (MYSQL_SOCKET, MYSQL_PORT, MYSQL_USER, MYSQL_PASSWORD) ---
+import os as _os
+if _os.environ.get("MYSQL_SOCKET"):
+    MYSQL_CONFIG["unix_socket"] = _os.environ["MYSQL_SOCKET"]
+if _os.environ.get("MYSQL_PORT"):
+    MYSQL_CONFIG["port"] = int(_os.environ["MYSQL_PORT"])
+MYSQL_CONFIG["user"] = _os.environ.get("MYSQL_USER", MYSQL_CONFIG["user"])
+MYSQL_CONFIG["password"] = _os.environ.get("MYSQL_PASSWORD", MYSQL_CONFIG["password"])
+
 COLUMN_COUNT = 16  # Number of columns in the lineitem table
-EXPECTED_ROWS = 120515  # adjust if your scale differs
+EXPECTED_ROWS = 120515  # adjust if your scale differs (replaced below by the row count of the data file when it exists)
 
 # === Establish connection and clear the table ===
 def setup_mysql():
@@ -136,6 +145,8 @@ def run_combined_experiment(tbl_file_path):
         print(f"  Rows Inserted: {row_count} {'OK' if row_count == EXPECTED_ROWS else 'MISMATCH'}")
 
 # === Run the experiment ===
-tbl_file_path = "/data/aa10733/database1/lineitem.tbl"
+tbl_file_path = _os.environ.get("BULK_LINEITEM_SMALL", "/data/aa10733/database1/lineitem.tbl")
+if _os.path.exists(tbl_file_path):
+    EXPECTED_ROWS = sum(1 for _ in open(tbl_file_path))
 run_combined_experiment(tbl_file_path)
 

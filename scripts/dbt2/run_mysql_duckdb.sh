@@ -2,9 +2,11 @@
 # Run the first paper's MySQL and DuckDB experiment scripts one after another and report, for each,
 # whether it finished and the mean response time per label (runs 2-11, as in the paper).
 #
-# Usage: bash run_mysql_duckdb.sh [mysql|duckdb|all] [name-filter]
+# Usage: bash run_mysql_duckdb.sh [mysql|duckdb|python|all] [name-filter]
+#   "python" runs the Python experiments (index_on_small_table, bulk_loading_data); "all" includes them.
 # Needs: the environment of the machine (MYSQL_BIN, MYSQL_SOCKET, MYSQL_PASSWORD, DUCKDB_DIR, ...)
-#        and the data from load_mysql_duckdb.sh. TRIGGER_INPUT for the trigger experiment.
+#        and the data from load_mysql_duckdb.sh. TRIGGER_INPUT for the trigger experiment;
+#        SMALLTABLE_DATA_DIR, BULK_LINEITEM_SMALL/_BIG, DUCKDB_BULK_DB for the Python ones (the loader prints them).
 # Each script's own results/ folder is cleared first, because base_*.sh append to it.
 set -uo pipefail
 S="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
@@ -68,5 +70,40 @@ run_list() {
   done
 }
 
+PYTHON_RUNS=(
+  "index_on_small_table|update/mysql/small_2process.py|mysql_index_small_update_2process.csv"
+  "index_on_small_table|update/mysql/big_10process.py|mysql_index_small_update_10process.csv"
+  "index_on_small_table|search/mysql/small_2process.py|mysql_index_small_search_2process.csv"
+  "index_on_small_table|search/mysql/big_10process.py|mysql_index_small_search_10process.csv"
+  "bulk_loading_data|mysql/run_path_direct_small.py|"
+  "bulk_loading_data|mysql/run_batch_small.py|"
+  "bulk_loading_data|mysql/run_path_direct_big.py|"
+  "bulk_loading_data|mysql/run_batch_big.py|"
+  "bulk_loading_data|duckdb/path.py|"
+  "bulk_loading_data|duckdb/batch.py|"
+)
+
+run_python() {
+  local item dir script csv log rc root; root="$(cd "$S/.." && pwd)"
+  for item in "${PYTHON_RUNS[@]}"; do
+    IFS='|' read -r dir script csv <<< "$item"
+    [[ -n "$FILTER" && "$dir/$script" != *"$FILTER"* ]] && continue
+    log="$LOG_DIR/python_$(echo "$dir/$script" | tr ' /' '__').log"
+    [[ -n "$csv" ]] && rm -f "$root/results/$csv"
+    # the DuckDB bulk scripts read BULK_LINEITEM; use the small file unless set
+    ( cd "$S/$dir/$(dirname "$script")" && BULK_LINEITEM=${BULK_LINEITEM:-${BULK_LINEITEM_SMALL:-}} \
+        timeout "$TIMEOUT" python -u "$(basename "$script")" ) > "$log" 2>&1
+    rc=$?
+    printf '%-7s %-40s %-28s exit %s\n' python "$dir" "$script" "$rc"
+    [[ $rc -ne 0 ]] && grep -iE 'error|traceback' "$log" | head -3 | sed 's/^/          /'
+    if [[ -n "$csv" && -f "$root/results/$csv" ]]; then
+      awk -F, 'FNR>1 {s[$2]+=$5; n[$2]++} END {for (k in s) printf "          %-34s %.4f s\n", k, s[k]/n[k]}' "$root/results/$csv" | sort
+    else
+      grep -E '^Results for|Response Times|Real Time' "$log" | head -6 | cut -c1-160 | sed 's/^/          /'
+    fi
+  done
+}
+
 [[ $WHICH == all || $WHICH == mysql ]] && run_list mysql "${MYSQL_RUNS[@]}"
 [[ $WHICH == all || $WHICH == duckdb ]] && run_list duckdb "${DUCKDB_RUNS[@]}"
+[[ $WHICH == all || $WHICH == python ]] && run_python

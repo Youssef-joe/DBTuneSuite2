@@ -3,7 +3,7 @@
 # table, index and procedure names the experiment scripts expect.
 #
 # Usage: bash load_mysql_duckdb.sh [dataset ...]      (default: all)
-# Datasets: employees_index employees scanwin student_techdept store account employee_big tpch
+# Datasets: employees_index employees scanwin student_techdept store account employee_big tpch smalltable bulk
 #
 # Settings (environment):
 #   BIG=10000000 SMALL=100000          row counts ("big" = 10^7 and "small" = 10^5 in the paper)
@@ -245,7 +245,43 @@ SQL
   done
 }
 
-ALL="employees_index employees scanwin student_techdept store account employee_big tpch"
+load_smalltable() { # index_on_small_table (MySQL, Python): 10^3 rows (employees_small) and 10^4 (employees_small4)
+  local n db csv
+  for n in 10000 1000; do  # the generator always writes employeesindex_small.csv
+    gen employees/employees_smalltable.py "$n"
+    if [[ $n == 10000 ]]; then
+      mv "$DATA_DIR/employeesindex_small.csv" "$DATA_DIR/employeesindex_small4.csv"; db=employees_small4; csv=employeesindex_small4.csv
+    else
+      db=employees_small; csv=employeesindex_small.csv
+    fi
+    has mysql || continue
+    my_fresh $db
+    my_db $db "CREATE TABLE employees (ssnum INT PRIMARY KEY, name VARCHAR(255), lat INT, longitude INT, hundreds1 INT, hundreds2 INT);"
+    my_load $db employees "$DATA_DIR/$csv"
+    my_db $db "CREATE INDEX nc_hundreds1 ON employees(hundreds1); CREATE INDEX nc_hundreds2 ON employees(hundreds2);"
+    SYSTEMS=mysql count $db employees
+  done
+  echo "  CSV folder: $DATA_DIR (set SMALLTABLE_DATA_DIR to this path)"
+}
+
+load_bulk() { # bulk_loading_data: empty lineitem tables to load into (needs load_tpch first for the .tbl files)
+  local small="$DATA_DIR/tpch_small/lineitem.tbl" big="$DATA_DIR/tpch_big/lineitem.tbl"
+  [[ -f $small && -f $big ]] || { echo "  run the tpch dataset first"; return 1; }
+  if has mysql; then
+    local db
+    for db in TPC_H1 TPC_H2; do
+      my_fresh $db
+      my_db $db "CREATE TABLE LINEITEM (L_ORDERKEY INT, L_PARTKEY INT, L_SUPPKEY INT, L_LINENUMBER INT, L_QUANTITY DECIMAL(15,2), L_EXTENDEDPRICE DECIMAL(15,2), L_DISCOUNT DECIMAL(15,2), L_TAX DECIMAL(15,2), L_RETURNFLAG CHAR(1), L_LINESTATUS CHAR(1), L_SHIPDATE DATE, L_COMMITDATE DATE, L_RECEIPTDATE DATE, L_SHIPINSTRUCT CHAR(25), L_SHIPMODE CHAR(10), L_COMMENT VARCHAR(44), PRIMARY KEY (L_ORDERKEY, L_LINENUMBER));"
+    done
+  fi
+  if has duckdb; then
+    dk_fresh bulk_lineitem
+    dk bulk_lineitem "CREATE TABLE lineitem (l_orderkey INT, l_partkey INT, l_suppkey INT, l_linenumber INT, l_quantity DECIMAL(15,2), l_extendedprice DECIMAL(15,2), l_discount DECIMAL(15,2), l_tax DECIMAL(15,2), l_returnflag CHAR(1), l_linestatus CHAR(1), l_shipdate DATE, l_commitdate DATE, l_receiptdate DATE, l_shipinstruct CHAR(25), l_shipmode CHAR(10), l_comment VARCHAR(44));"
+  fi
+  echo "  BULK_LINEITEM_SMALL=$small BULK_LINEITEM_BIG=$big DUCKDB_BULK_DB=$DUCKDB_DIR/bulk_lineitem"
+}
+
+ALL="employees_index employees scanwin student_techdept store account employee_big tpch smalltable bulk"
 for d in ${@:-$ALL}; do
   echo "== $d"; "load_$d"
 done

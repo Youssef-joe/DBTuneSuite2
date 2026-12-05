@@ -15,12 +15,21 @@ MYSQL_DB_PARAMS = {
     "charset": "utf8mb4",
 }
 
+# --- DBTuneSuite2: optional overrides from the environment (MYSQL_SOCKET, MYSQL_PORT, MYSQL_USER, MYSQL_PASSWORD) ---
+import os as _os
+if _os.environ.get("MYSQL_SOCKET"):
+    MYSQL_DB_PARAMS["unix_socket"] = _os.environ["MYSQL_SOCKET"]
+if _os.environ.get("MYSQL_PORT"):
+    MYSQL_DB_PARAMS["port"] = int(_os.environ["MYSQL_PORT"])
+MYSQL_DB_PARAMS["user"] = _os.environ.get("MYSQL_USER", MYSQL_DB_PARAMS["user"])
+MYSQL_DB_PARAMS["password"] = _os.environ.get("MYSQL_PASSWORD", MYSQL_DB_PARAMS["password"])
+
 random.seed(42)
 
-CSV_FILE = "/data/tw3090/employee/employeesindex_small.csv"  # Path to your CSV file
+CSV_FILE = _os.path.join(_os.environ.get("SMALLTABLE_DATA_DIR", "/data/tw3090/employee"), "employeesindex_small.csv")  # Path to your CSV file
 
 # Results CSV (change path/name if needed)
-ROOT_DIR = Path(__file__).resolve().parents[5]  # repo root
+ROOT_DIR = Path(__file__).resolve().parents[4]  # repo root (scripts/index_on_small_table/<op>/mysql/x.py)
 RESULTS_DIR = ROOT_DIR / "results"
 RESULTS_DIR.mkdir(parents=True, exist_ok=True)
 RESULTS_CSV = RESULTS_DIR / "mysql_index_small_search_2process.csv"
@@ -55,6 +64,7 @@ def update_task(process_id, use_index, updates, result_queue):
             password=MYSQL_DB_PARAMS["password"],
             database=MYSQL_DB_PARAMS["database"],
             charset=MYSQL_DB_PARAMS["charset"],
+            unix_socket=MYSQL_DB_PARAMS.get("unix_socket"),
             autocommit=False,
         )
         cursor = conn.cursor()

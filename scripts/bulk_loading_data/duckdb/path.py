@@ -4,7 +4,8 @@ import duckdb
 from tqdm import tqdm
 
 # DuckDB database path
-DUCKDB_DB = "path to database"
+import os as _os
+DUCKDB_DB = _os.environ.get("DUCKDB_BULK_DB", "path to database")
 
 # Connect to DuckDB and clear the table
 def setup_duckdb():
@@ -113,5 +114,5 @@ def run_experiment(tbl_file):
     duckdb_conn.close()
 
 # Run experiment
-tbl_file = "path to your lineitem.tbl"  # replace with actual .tbl file path
+tbl_file = _os.environ.get("BULK_LINEITEM", "path to your lineitem.tbl")  # replace with actual .tbl file path
 run_experiment(tbl_file)
