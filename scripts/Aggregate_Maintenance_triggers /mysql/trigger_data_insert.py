@@ -14,6 +14,14 @@ MYSQL_CONFIG = {
     "password": "pwd",     # change to your MySQL password
     "database": "store_new_10_5",
 }
+# Optional overrides from the environment (MYSQL_SOCKET, MYSQL_PORT, MYSQL_USER, MYSQL_PASSWORD).
+import os
+if os.environ.get("MYSQL_SOCKET"):
+    MYSQL_CONFIG["unix_socket"] = os.environ["MYSQL_SOCKET"]
+if os.environ.get("MYSQL_PORT"):
+    MYSQL_CONFIG["port"] = int(os.environ["MYSQL_PORT"])
+MYSQL_CONFIG["user"] = os.environ.get("MYSQL_USER", MYSQL_CONFIG["user"])
+MYSQL_CONFIG["password"] = os.environ.get("MYSQL_PASSWORD", MYSQL_CONFIG["password"])
 
 # Default path to the CSV file with order rows (adjust if needed)
 DEFAULT_TBL_FILE_PATH = "/data/tw3090/store/triggers_input.csv"

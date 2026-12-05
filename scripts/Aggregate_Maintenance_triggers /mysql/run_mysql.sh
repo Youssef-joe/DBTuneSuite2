@@ -41,7 +41,7 @@ echo ">>> Setting up triggers (WITH triggers)..."
 
 # NOTE: CREATE INDEX IF NOT EXISTS requires MySQL 8.0+; if you're on an older
 #       version, remove 'IF NOT EXISTS' and create the index manually once.
-read -r -d '' TRIGGER_SQL <<'SQL'
+read -r -d '' TRIGGER_SQL <<'SQL' || true  # read -d '' returns 1 at end of input
 CREATE INDEX IF NOT EXISTS i_item ON item(itemnum);
 
 DELIMITER $$
@@ -123,7 +123,7 @@ bash "$SCRIPT_DIR/../../configure_mysql.sh" \
 
 echo ">>> Dropping triggers (WITHOUT triggers)..."
 
-read -r -d '' DROP_TRIGGERS_SQL <<'SQL'
+read -r -d '' DROP_TRIGGERS_SQL <<'SQL' || true  # read -d '' returns 1 at end of input
 DELIMITER $$
 DROP TRIGGER IF EXISTS updateVendorOutstanding $$
 DROP TRIGGER IF EXISTS updateStoreOutstanding $$
