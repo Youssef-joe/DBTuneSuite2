@@ -31,6 +31,7 @@ echo "" >> "$OUTPUT_LOG"
 
 for frac in "${fractions[@]}"; do
   QUERY_FILE="$SCRIPT_DIR/queries/without_vp/${frac}.txt"
+  if [[ -f "$QUERY_FILE" ]]; then
     REL_PATH="${QUERY_FILE#$SCRIPT_DIR/}"
 
     {

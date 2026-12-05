@@ -12,7 +12,7 @@ output_csv="$SCRIPT_DIR/../../results/duckdb_big_fraction_scan_win_range.csv"  #
 mkdir -p "$(dirname "$output_csv")"
 echo "dbms,label,iteration,execution_time,response_time" > "$output_csv"
 
-max_value=$(duckdb "$duckdb_path" -c "SELECT COALESCE(MAX(hundreds2), 0) FROM employee;" 2>/dev/null | tail -n 1)
+max_value=$(duckdb "$duckdb_path" -noheader -list -c "SELECT COALESCE(MAX(hundreds2), 0) FROM employee;" 2>/dev/null | tail -n 1)
 
 if [[ -z "$max_value" || "$max_value" -le 100 ]]; then
   echo "Error: invalid max(hundreds2) value: $max_value"

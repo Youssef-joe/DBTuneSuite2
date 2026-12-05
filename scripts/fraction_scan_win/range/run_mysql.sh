@@ -15,8 +15,8 @@ output_csv="$SCRIPT_DIR/../../results/mysql_big_fraction_scan_win_range.csv"  # 
 mkdir -p "$(dirname "$output_csv")"
 echo "dbms,label,iteration,execution_time,response_time" > "$output_csv"
 
-MYSQL_USER="username"    # should match base_mysql.sh
-MYSQL_PASSWORD=""
+MYSQL_USER="${MYSQL_USER:-username}"    # should match base_mysql.sh
+MYSQL_PASSWORD="${MYSQL_PASSWORD:-}"
 MYSQL_HOST="localhost"
 MYSQL_PORT=3306
 

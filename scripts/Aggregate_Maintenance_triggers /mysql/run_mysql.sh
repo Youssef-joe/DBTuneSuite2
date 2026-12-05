@@ -8,7 +8,7 @@ set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
 database_name="store_new_10_5"  # change if needed
-tbl_file_path="/data/tw3090/store/triggers_input.csv"  # change if needed
+tbl_file_path="${TRIGGER_INPUT:-/data/tw3090/store/triggers_input.csv}"  # change if needed
 
 # CSV for query timings (all base_mysql.sh runs)
 query_output_csv="$SCRIPT_DIR/../results/mysql_aggregate_triggers_queries.csv"  # change if needed
