@@ -1,14 +1,17 @@
 # DBTuneSuite 2
 
 This repository extends DBTuneSuite (https://github.com/pequeniajugar/DBTuneSuite) by Amani Agrawal,
-Tianxin Wang and Dennis Shasha (arXiv:2601.20015). Their code is kept here as they wrote it; new work
-is added alongside it:
+Tianxin Wang and Dennis Shasha (arXiv:2601.20015). Their scripts are the starting point; the fixes
+needed to run them on new versions and machines are listed in `docs/SETUP_NOTES.md`. New work:
 
+- `scripts/dbt2/`: loader and runner for the first paper's experiments on MySQL 9.7 and DuckDB 2.0.
 - `scripts/connection_pooling/postgres_external/`: external connection poolers for PostgreSQL
   (PgBouncer, pgagroal), 10^5 and 10^7 rows.
 - `scripts/caracal/`: Caracal vs PostgreSQL on contention (YCSB-style) and TPC-C experiments.
+- `docs/SETUP_NOTES.md`: setup problems solved (script fixes, installing without root, poolers, Caracal).
 
-Planned: DuckDB, MySQL, Caracal and L on the experiments of the first paper, plus new tuning knobs.
+Planned: timed runs on a dedicated server (MySQL, DuckDB, PostgreSQL), a SQL front end for Caracal,
+L, and new experiments from the tuning course.
 
 ---
 
