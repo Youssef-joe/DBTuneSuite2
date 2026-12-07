@@ -45,3 +45,22 @@ The scripts expect this layout: `~/caracal/felis` (Caracal), `~/caracal/felis-co
    `pom.xml`. `bb_tpcc.sh` reads the database password from `~/caracal/.pgpw`.
 
 The first run after building is slower (cold start), so each grid discards a warm-up run.
+
+## Input log (durability experiment)
+
+`felis-input-log.patch` adds an input log to Caracal (apply with `git am` on branch `cloudlab-caracal`,
+commit `b137b6e`, then rebuild). Before each epoch runs, the inputs of its transactions (serial id, type,
+parameters) are appended to a file with one `write()` and forced to disk with `fdatasync()`, which is
+what a deterministic system needs to recover by replaying from a checkpoint (recovery itself is not
+implemented). Options:
+
+- `-XInputLogPath/abs/path/file`: log, forced to disk once per epoch.
+- `-XInputLogPath/abs/path/file -XNoSyncInputLog`: log written but not forced (separates write and sync cost).
+
+At the end of a run Caracal prints `Input log <bytes> bytes, <us> us total, <us> us in fdatasync`, and
+adds the same values to its JSON output.
+
+`grid_inputlog.sh` runs Caracal (YCSB and TPC-C; no log / no sync / sync) and then PostgreSQL
+(`synchronous_commit` off / on) on the same machine. `bb_tpcc.sh` takes `SC=on|off` (default off).
+Results: `results/grid_inputlog_20261207_2324.csv`. On an 8 GB machine, stop other services first:
+memory pressure and swapping on the same disk distort the fsync times.

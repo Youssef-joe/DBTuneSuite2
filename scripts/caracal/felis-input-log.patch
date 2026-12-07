@@ -1,0 +1,273 @@
+From 3c2a4526c973b02c4c628aed421c05908c0f197d Mon Sep 17 00:00:00 2001
+From: Youssef Ali <youssef.ali9966@gmail.com>
+Date: Mon, 7 Dec 2026 23:07:27 +0200
+Subject: [PATCH] Add an input log: write and fdatasync each epoch's
+ transaction inputs before running it
+
+---
+ benchmark/tpcc/delivery.h     |  1 +
+ benchmark/tpcc/new_order.h    |  1 +
+ benchmark/tpcc/order_status.h |  1 +
+ benchmark/tpcc/payment.h      |  1 +
+ benchmark/tpcc/stock_level.h  |  1 +
+ benchmark/ycsb/ycsb.cc        |  1 +
+ epoch.cc                      | 74 +++++++++++++++++++++++++++++++++++
+ epoch.h                       |  5 +++
+ opts.h                        |  6 +++
+ txn.h                         | 14 +++++++
+ 10 files changed, 105 insertions(+)
+
+diff --git a/benchmark/tpcc/delivery.h b/benchmark/tpcc/delivery.h
+index ddf500c..855c135 100644
+--- a/benchmark/tpcc/delivery.h
++++ b/benchmark/tpcc/delivery.h
+@@ -72,6 +72,7 @@ struct DeliveryState {
+ class DeliveryTxn : public Txn<DeliveryState>, public DeliveryStruct {
+   Client *client;
+  public:
++  FELIS_INPUT_LOG(DeliveryStruct, 4)
+   DeliveryTxn(Client *client, uint64_t serial_id);
+ 
+   void Run() override final;
+diff --git a/benchmark/tpcc/new_order.h b/benchmark/tpcc/new_order.h
+index c976e7c..9e604b0 100644
+--- a/benchmark/tpcc/new_order.h
++++ b/benchmark/tpcc/new_order.h
+@@ -111,6 +111,7 @@ struct NewOrderState {
+ class NewOrderTxn : public Txn<NewOrderState>, public NewOrderStruct {
+   Client *client;
+  public:
++  FELIS_INPUT_LOG(NewOrderStruct, 2)
+   NewOrderTxn(Client *client, uint64_t serial_id);
+ 
+   void Run() override final;
+diff --git a/benchmark/tpcc/order_status.h b/benchmark/tpcc/order_status.h
+index 963122b..8a46354 100644
+--- a/benchmark/tpcc/order_status.h
++++ b/benchmark/tpcc/order_status.h
+@@ -24,6 +24,7 @@ struct OrderStatusState {
+ class OrderStatusTxn : public Txn<OrderStatusState>, public OrderStatusStruct {
+   Client *client;
+  public:
++  FELIS_INPUT_LOG(OrderStatusStruct, 5)
+   OrderStatusTxn(Client *client, uint64_t serial_id);
+   void Run() override final;
+   void PrepareInsert() override final {}
+diff --git a/benchmark/tpcc/payment.h b/benchmark/tpcc/payment.h
+index 6a929d1..a34837f 100644
+--- a/benchmark/tpcc/payment.h
++++ b/benchmark/tpcc/payment.h
+@@ -50,6 +50,7 @@ struct PaymentState {
+ class PaymentTxn : public Txn<PaymentState>, public PaymentStruct {
+   Client *client;
+  public:
++  FELIS_INPUT_LOG(PaymentStruct, 3)
+   PaymentTxn(Client *client, uint64_t serial_id);
+ 
+   void Prepare() override final;
+diff --git a/benchmark/tpcc/stock_level.h b/benchmark/tpcc/stock_level.h
+index 3ca3c2e..3bf072c 100644
+--- a/benchmark/tpcc/stock_level.h
++++ b/benchmark/tpcc/stock_level.h
+@@ -28,6 +28,7 @@ struct StockLevelState {
+ class StockLevelTxn : public felis::Txn<StockLevelState>, public StockLevelStruct {
+   Client *client;
+  public:
++  FELIS_INPUT_LOG(StockLevelStruct, 6)
+   StockLevelTxn(Client *client, uint64_t serial_id);
+ 
+   void PrepareInsert() override final;
+diff --git a/benchmark/ycsb/ycsb.cc b/benchmark/ycsb/ycsb.cc
+index f94dc7f..324d6d5 100644
+--- a/benchmark/ycsb/ycsb.cc
++++ b/benchmark/ycsb/ycsb.cc
+@@ -73,6 +73,7 @@ char Client::zero_data[100];
+ class RMWTxn : public Txn<RMWState>, public RMWStruct {
+   Client *client;
+  public:
++  FELIS_INPUT_LOG(RMWStruct, 1)
+   RMWTxn(Client *client, uint64_t serial_id);
+   void Run() override final;
+   void Prepare() override final;
+diff --git a/epoch.cc b/epoch.cc
+index 6a69e58..8759851 100644
+--- a/epoch.cc
++++ b/epoch.cc
+@@ -2,6 +2,11 @@
+ #include <fstream>
+ 
+ #include <syscall.h>
++#include <fcntl.h>
++#include <unistd.h>
++#include <chrono>
++#include <vector>
++#include <cstring>
+ 
+ #include "epoch.h"
+ #include "txn.h"
+@@ -377,6 +382,9 @@ void EpochClient::InitializeEpoch()
+ 
+   logger->info("Using EpochTxnSet {}", (void *) &all_txns[epoch_nr - 1]);
+ 
++  // Durability: log this epoch's inputs before running it.
++  if (Options::kInputLogPath) WriteInputLog(epoch_nr);
++
+   util::Instance<GC>().PrepareGCForAllCores();
+ 
+   commit_buffer->Reset();
+@@ -392,6 +400,64 @@ void EpochClient::InitializeEpoch()
+   CallTxns(epoch_nr, &BaseTxn::PrepareInsert0, "Insert");
+ }
+ 
++// Input log (DBTuneSuite2). One append per epoch, then fdatasync(), before the
++// epoch runs; this is the log a deterministic system needs for recovery
++// (replay the inputs from the last checkpoint). Format:
++//   epoch header: u64 epoch_nr, u64 nr_txns, u64 payload_bytes
++//   per txn:      u64 serial_id, u8 type, u16 size, input bytes
++void EpochClient::WriteInputLog(uint64_t epoch_nr)
++{
++  using clk = std::chrono::steady_clock;
++  auto t0 = clk::now();
++  if (input_log_fd < 0) {
++    auto path = Options::kInputLogPath.Get();
++    input_log_fd = open(path.c_str(), O_WRONLY | O_CREAT | O_TRUNC, 0644);
++    abort_if(input_log_fd < 0, "Cannot open input log {}", path);
++  }
++
++  static std::vector<uint8_t> buf;
++  buf.clear();
++  uint64_t nr = 0;
++  auto put = [](std::vector<uint8_t> &b, const void *p, size_t n) {
++    auto old = b.size(); b.resize(old + n); std::memcpy(b.data() + old, p, n);
++  };
++  uint64_t header[3] = {epoch_nr, 0, 0};
++  put(buf, header, sizeof(header));
++  auto set = cur_txns.load();
++  for (int t = 0; t < NodeConfiguration::g_nr_threads; t++) {
++    auto txns = set->per_core_txns[t];
++    for (uint64_t i = 0; i < txns->nr; i++) {
++      auto txn = txns->txns[i];
++      uint64_t sid = txn->serial_id();
++      uint8_t type = txn->InputType();
++      uint16_t size = txn->InputSize();
++      put(buf, &sid, sizeof(sid));
++      put(buf, &type, sizeof(type));
++      put(buf, &size, sizeof(size));
++      put(buf, txn->InputData(), size);
++      nr++;
++    }
++  }
++  header[1] = nr;
++  header[2] = buf.size() - sizeof(header);
++  std::memcpy(buf.data(), header, sizeof(header));
++
++  size_t off = 0;
++  while (off < buf.size()) {
++    auto w = write(input_log_fd, buf.data() + off, buf.size() - off);
++    abort_if(w < 0, "Input log write failed");
++    off += w;
++  }
++  auto t1 = clk::now();
++  if (!Options::kNoSyncInputLog) {
++    abort_if(fdatasync(input_log_fd) != 0, "Input log fdatasync failed");
++  }
++  auto t2 = clk::now();
++  stats.input_log_time_us += std::chrono::duration_cast<std::chrono::microseconds>(t2 - t0).count();
++  stats.input_log_sync_us += std::chrono::duration_cast<std::chrono::microseconds>(t2 - t1).count();
++  stats.input_log_bytes += buf.size();
++}
++
+ void EpochClient::OnInsertComplete()
+ {
+   // GC must have been completed
+@@ -504,6 +570,11 @@ void EpochClient::OnExecuteComplete()
+     logger->info("Throughput {} txn/s", thr);
+     logger->info("Insert / Initialize / Execute {} ms {} ms {} ms",
+                  stats.insert_time_ms, stats.initialize_time_ms, stats.execution_time_ms);
++    if (Options::kInputLogPath) {
++      logger->info("Input log {} bytes, {} us total, {} us in fdatasync{}",
++                   stats.input_log_bytes, stats.input_log_time_us, stats.input_log_sync_us,
++                   Options::kNoSyncInputLog ? " (sync disabled)" : "");
++    }
+     mem::PrintMemStats();
+     mem::GetDataRegion().PrintUsageEachClass();
+ 
+@@ -515,6 +586,9 @@ void EpochClient::OnExecuteComplete()
+         {"insert_time", stats.insert_time_ms},
+         {"initialize_time", stats.initialize_time_ms},
+         {"execution_time", stats.execution_time_ms},
++        {"input_log_bytes", static_cast<double>(stats.input_log_bytes)},
++        {"input_log_time_us", static_cast<double>(stats.input_log_time_us)},
++        {"input_log_sync_us", static_cast<double>(stats.input_log_sync_us)},
+       };
+       auto node_name = util::Instance<NodeConfiguration>().config().name;
+       time_t tm;
+diff --git a/epoch.h b/epoch.h
+index d8d8a99..9fa0ff5 100644
+--- a/epoch.h
++++ b/epoch.h
+@@ -129,7 +129,12 @@ class EpochClient {
+     int insert_time_ms = 0;
+     int initialize_time_ms = 0;
+     int execution_time_ms = 0;
++    long input_log_time_us = 0;   // DBTuneSuite2 input log: write + sync
++    long input_log_sync_us = 0;   // of which fdatasync()
++    long input_log_bytes = 0;
+   } stats;
++  int input_log_fd = -1;
++  void WriteInputLog(uint64_t epoch_nr);
+ 
+   PerfLog perf;
+   EpochControl control;
+diff --git a/opts.h b/opts.h
+index 43756cd..c0bc0aa 100644
+--- a/opts.h
++++ b/opts.h
+@@ -87,6 +87,12 @@ struct Options {
+   static inline const auto kYcsbTableSize = Option("YcsbTableSize");
+   static inline const auto kYcsbDependency = Option("YcsbDependency", false);
+ 
++  // Input logging (DBTuneSuite2): -XInputLogPath<file> writes each epoch's
++  // transaction inputs to <file> and fdatasync()s it before the epoch runs;
++  // -XNoSyncInputLog writes without fdatasync() (to separate write and sync cost).
++  static inline const auto kInputLogPath = Option("InputLogPath");
++  static inline const auto kNoSyncInputLog = Option("NoSyncInputLog", false);
++
+   static inline const auto kEnableGranola = Option("EnableGranola", false);
+   static inline const auto kEnablePWV = Option("EnablePWV", false);
+   static inline const auto kPWVGraphAlloc = Option("PWVGraphAlloc");
+diff --git a/txn.h b/txn.h
+index 4e9b903..9e25ce4 100644
+--- a/txn.h
++++ b/txn.h
+@@ -21,6 +21,13 @@ class EpochClient;
+ 
+ using UpdateForKeyCallback = void (*)(VHandle *row, void *ctx);
+ 
++// Declares the input-logging hooks for a transaction class whose input is the
++// plain struct S (fixed-size fields, copied byte for byte). T tells types apart.
++#define FELIS_INPUT_LOG(S, T)                                                  \
++  size_t InputSize() const override { return sizeof(S); }                     \
++  const void *InputData() const override { return static_cast<const S *>(this); } \
++  uint8_t InputType() const override { return T; }
++
+ class BaseTxn {
+  protected:
+   friend class EpochClient;
+@@ -43,6 +50,13 @@ class BaseTxn {
+   virtual void PrepareState() {}
+ 
+   virtual ~BaseTxn() {}
++
++  // Input logging (DBTuneSuite2): a deterministic system only needs each
++  // transaction's input to recover, so these expose the input parameters.
++  virtual size_t InputSize() const { return 0; }
++  virtual const void *InputData() const { return nullptr; }
++  virtual uint8_t InputType() const { return 0; }
++
+   virtual void Prepare() = 0;
+   virtual void PrepareInsert() = 0;
+   virtual void Run() = 0;
+-- 
+2.43.0
+

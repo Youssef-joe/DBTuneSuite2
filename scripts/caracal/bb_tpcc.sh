@@ -2,7 +2,7 @@
 # Run BenchBase TPC-C on local PostgreSQL 16.
 # Usage: bb_tpcc.sh WAREHOUSES TERMINALS SECONDS MODE OUTDIR [ISOLATION]  (MODE: load | run | loadrun;
 #        ISOLATION: TRANSACTION_SERIALIZABLE (default) | TRANSACTION_READ_COMMITTED)
-# SERIALIZABLE (Caracal is serializable), synchronous_commit=off (Caracal has no WAL), mix 45/43/4/4/4.
+# SERIALIZABLE (Caracal is serializable), synchronous_commit=$SC (default off; Caracal has no WAL), mix 45/43/4/4/4.
 set -eu
 W=$1; T=$2; S=$3; MODE=$4; OUT=$5; ISO=${6:-TRANSACTION_SERIALIZABLE}
 BB=~/caracal/bb/benchbase-postgres; PW=$(cat ~/caracal/.pgpw); mkdir -p "$OUT"
@@ -12,8 +12,8 @@ cat > "$CFG" <<XML
 <parameters>
     <type>POSTGRES</type>
     <driver>org.postgresql.Driver</driver>
-    <url>jdbc:postgresql://127.0.0.1:5432/tpcc_w${W}?sslmode=disable&amp;ApplicationName=tpcc&amp;reWriteBatchedInserts=true&amp;options=-c%20synchronous_commit%3Doff</url>
-    <username>${PGUSER:-$USER}</username>
+    <url>jdbc:postgresql://127.0.0.1:5432/tpcc_w${W}?sslmode=disable&amp;ApplicationName=tpcc&amp;reWriteBatchedInserts=true&amp;options=-c%20synchronous_commit%3D${SC:-off}</url>
+    <username>youssef</username>
     <password>${PW}</password>
     <reconnectOnConnectionFailure>true</reconnectOnConnectionFailure>
     <isolation>${ISO}</isolation>
