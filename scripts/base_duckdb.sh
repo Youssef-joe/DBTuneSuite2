@@ -56,7 +56,9 @@ for i in $(seq 1 11); do
   CURRENT_QUERY="${CURRENT_QUERY//\{v2\}/$value2}"
 
   # Use built-in `time` to capture real/user/sys time
-  { time "${DUCKDB_BIN:-duckdb}" "$DUCKDB_DB" -c "$CURRENT_QUERY" > /dev/null; } 2> duckdb_time_output.log
+  # -csv: print every row, as psql and mysql do. The default box format prints about 40 rows of a large
+  # result, so DuckDB would not produce the rest (6M-row lineitem: 1.5 s vs 17.7 s with every row).
+  { time "${DUCKDB_BIN:-duckdb}" ${DUCKDB_OUTPUT_MODE:--csv} "$DUCKDB_DB" -c "$CURRENT_QUERY" > /dev/null; } 2> duckdb_time_output.log
 
   # If DuckDB failed, print error and exit
   if [ $? -ne 0 ]; then

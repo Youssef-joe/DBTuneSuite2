@@ -1,4 +1,4 @@
-# Part I results on the Mac (MySQL, DuckDB, PostgreSQL), 2026-12-09/10
+# Part I results on the Mac (MySQL, DuckDB, PostgreSQL), 2026-12-09/11
 
 Machine: MacBook Pro, Intel Core i9-9980HK (8 cores, 16 threads, 2.4 GHz), 32 GB RAM, macOS 26.3.1.
 Systems: PostgreSQL 16.13 (Homebrew), DuckDB 2.0.1, MySQL 9.7.4 Community (Oracle's macOS x86_64
@@ -30,8 +30,13 @@ All systems were loaded from the same generated CSV files (`load_mysql_duckdb.sh
 (10^5, PostgreSQL and DuckDB; the Mac shut down during the first one), `run_10_7.sh` (10^7, PostgreSQL
 and DuckDB), `run_mysql_all.sh` and `run_mysql_rerun.sh` (MySQL; the first MySQL run's shell
 experiments failed on a hard-coded connection in `configure_mysql.sh`, fixed before the rerun).
+DuckDB's query experiments were rerun on 2026-12-11 with every row printed (see below):
+`run_duckdb_csv.sh`, resumed after a restart by `run_duckdb_csv_resume.sh`.
 
-## Open check
-DuckDB's CLI prints only part of a large result, so its timings for queries returning many rows
-(e.g. retrieve_needed_columns: 0.13 s at 10^7 vs 77 s for PostgreSQL) may not include producing every
-row for the client. To be verified before comparing systems in the paper.
+## DuckDB output mode (resolved 2026-12-11)
+DuckDB's CLI, in its default box mode, prints only about 40 rows of a large result, so the first DuckDB
+timings did not include producing every row (retrieve_needed_columns at 10^7: 0.13 s). `base_duckdb.sh`
+now runs the CLI with `-csv` (override with `DUCKDB_OUTPUT_MODE`), so every row is produced, as with
+psql and mysql; retrieve_needed_columns at 10^7 is now 16.4 s (all columns) vs 5.3 s (needed columns).
+All DuckDB query results here are from the `-csv` rerun. retrieve_needed_columns now uses the big TPC-H
+database, as the PostgreSQL and MySQL scripts do (the original DuckDB script used the small one).

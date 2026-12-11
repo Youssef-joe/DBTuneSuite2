@@ -15,3 +15,4 @@ results/*_index_small_*.csv
 !scripts/caracal/sql/results/
 !scripts/l/results/
 !scripts/caracal/results/
+scripts/**/duckdb_time_output.log

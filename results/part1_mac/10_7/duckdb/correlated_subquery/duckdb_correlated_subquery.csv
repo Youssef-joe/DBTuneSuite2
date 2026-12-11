@@ -1,34 +1,34 @@
 dbms,label,iteration,execution_time,response_time
-duckdb,Correlated Subquery,1,0.138000,0.133000
-duckdb,Correlated Subquery,2,0.134000,0.119000
-duckdb,Correlated Subquery,3,0.127000,0.112000
-duckdb,Correlated Subquery,4,0.126000,0.113000
-duckdb,Correlated Subquery,5,0.127000,0.115000
-duckdb,Correlated Subquery,6,0.130000,0.116000
-duckdb,Correlated Subquery,7,0.130000,0.117000
-duckdb,Correlated Subquery,8,0.131000,0.116000
-duckdb,Correlated Subquery,9,0.134000,0.119000
-duckdb,Correlated Subquery,10,0.132000,0.118000
-duckdb,Correlated Subquery,11,0.128000,0.113000
-duckdb,Using Temporary Table,1,0.129000,0.116000
-duckdb,Using Temporary Table,2,0.126000,0.112000
-duckdb,Using Temporary Table,3,0.132000,0.115000
-duckdb,Using Temporary Table,4,0.126000,0.112000
-duckdb,Using Temporary Table,5,0.130000,0.114000
-duckdb,Using Temporary Table,6,0.126000,0.113000
-duckdb,Using Temporary Table,7,0.130000,0.114000
-duckdb,Using Temporary Table,8,0.128000,0.114000
-duckdb,Using Temporary Table,9,0.128000,0.115000
-duckdb,Using Temporary Table,10,0.126000,0.114000
-duckdb,Using Temporary Table,11,0.127000,0.114000
-duckdb,Using WITH Clause,1,0.127000,0.114000
-duckdb,Using WITH Clause,2,0.130000,0.115000
-duckdb,Using WITH Clause,3,0.127000,0.113000
-duckdb,Using WITH Clause,4,0.137000,0.120000
-duckdb,Using WITH Clause,5,0.131000,0.115000
-duckdb,Using WITH Clause,6,0.127000,0.113000
-duckdb,Using WITH Clause,7,0.131000,0.114000
-duckdb,Using WITH Clause,8,0.126000,0.113000
-duckdb,Using WITH Clause,9,0.127000,0.112000
-duckdb,Using WITH Clause,10,0.129000,0.115000
-duckdb,Using WITH Clause,11,0.127000,0.114000
+duckdb,Correlated Subquery,1,0.136000,0.142000
+duckdb,Correlated Subquery,2,0.135000,0.120000
+duckdb,Correlated Subquery,3,0.138000,0.123000
+duckdb,Correlated Subquery,4,0.139000,0.122000
+duckdb,Correlated Subquery,5,0.130000,0.118000
+duckdb,Correlated Subquery,6,0.137000,0.123000
+duckdb,Correlated Subquery,7,0.143000,0.128000
+duckdb,Correlated Subquery,8,0.141000,0.125000
+duckdb,Correlated Subquery,9,0.136000,0.119000
+duckdb,Correlated Subquery,10,0.136000,0.121000
+duckdb,Correlated Subquery,11,0.137000,0.121000
+duckdb,Using Temporary Table,1,0.132000,0.120000
+duckdb,Using Temporary Table,2,0.159000,0.145000
+duckdb,Using Temporary Table,3,0.141000,0.125000
+duckdb,Using Temporary Table,4,0.135000,0.119000
+duckdb,Using Temporary Table,5,0.133000,0.118000
+duckdb,Using Temporary Table,6,0.135000,0.121000
+duckdb,Using Temporary Table,7,0.134000,0.120000
+duckdb,Using Temporary Table,8,0.138000,0.120000
+duckdb,Using Temporary Table,9,0.136000,0.121000
+duckdb,Using Temporary Table,10,0.147000,0.133000
+duckdb,Using Temporary Table,11,0.143000,0.125000
+duckdb,Using WITH Clause,1,0.139000,0.122000
+duckdb,Using WITH Clause,2,0.133000,0.119000
+duckdb,Using WITH Clause,3,0.135000,0.120000
+duckdb,Using WITH Clause,4,0.132000,0.117000
+duckdb,Using WITH Clause,5,0.131000,0.118000
+duckdb,Using WITH Clause,6,0.135000,0.119000
+duckdb,Using WITH Clause,7,0.138000,0.123000
+duckdb,Using WITH Clause,8,0.135000,0.119000
+duckdb,Using WITH Clause,9,0.150000,0.132000
+duckdb,Using WITH Clause,10,0.144000,0.125000
+duckdb,Using WITH Clause,11,0.130000,0.118000
