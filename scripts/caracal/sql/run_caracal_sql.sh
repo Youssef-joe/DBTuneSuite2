@@ -3,6 +3,8 @@
 # Each experiment is one run of release/db: load the tables it needs from the CSV files, run each
 # query 11 times, append "caracal,label,iteration,execution_time,response_time" to a CSV.
 #
+# NATIVE=1 also runs each query's "-- native:" plan (felis -XDbtuneNative) and writes it as caracal_native.
+#
 # Usage: run_caracal_sql.sh <E> <data_dir> <out_dir> [experiment ...]
 #   E         5 (10^5 rows, "small") or 7 (10^7 rows, "big")
 #   data_dir  CSV files written by the first paper's generators (scripts/dbt2/load_mysql_duckdb.sh
@@ -17,6 +19,8 @@ E=$1; D=$(cd "$2" && pwd); O=$3; shift 3
 mkdir -p "$O/work"; O=$(cd "$O" && pwd); W=$O/work
 FELIS=${FELIS:-$HOME/caracal/felis}
 CPU=${CPU:-8}; MEM=${MEM:-4G}; RUNS=${RUNS:-11}
+# NATIVE=1: also time each query's "-- native:" plan (hand-written C++ over Caracal, no SQL layer)
+NATIVE_OPT=; [[ ${NATIVE:-0} == 1 ]] && NATIVE_OPT=-XDbtuneNative
 S=$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)   # scripts/
 EXPS=${@:-clustered scanrange multipoint retrieve denorm distinct correlated vpscan vppoint}
 [[ $E == 5 ]] && TPCH=tpch_small || TPCH=tpch_big
@@ -32,11 +36,11 @@ run() { # run <name> : spec $W/<name>.spec, queries $W/<name>.sql -> $O/caracal_
   local n=$1; local out=$O/caracal_${n}_10_$E.csv log=$O/caracal_${n}_10_$E.log
   rm -f "$out"
   ( cd "$FELIS" && ulimit -l unlimited && timeout ${TIMEOUT:-7200} ./release/db -c 127.0.0.1:3148 -n host1 -XMaxNodeLimit1 \
-      -w dbtune -Xcpu$CPU -Xmem$MEM -XEpochQueueLength256K -XEpochSize10000 -XNrEpoch2 -XDbtuneSpec$W/$n.spec -XDbtuneQueries$W/$n.sql -XDbtuneOut$out -XDbtuneRuns$RUNS ) \
+      -w dbtune -Xcpu$CPU -Xmem$MEM -XEpochQueueLength256K -XEpochSize10000 -XNrEpoch2 -XDbtuneSpec$W/$n.spec -XDbtuneQueries$W/$n.sql -XDbtuneOut$out -XDbtuneRuns$RUNS $NATIVE_OPT ) \
     > "$log" 2>&1 < /dev/null
   local rc=$?
   printf '%-12s exit %s  ' "$n" "$rc"; grep -oE "dbtune: (loaded|derived) [^ ]+ \([0-9]+ rows\) in [0-9.]+ s" "$log" | tr '\n' ' '; echo
-  [[ -f $out ]] && awk -F, 'NR>1 && $3>1 {s[$2]+=$5; n[$2]++} END {for (k in s) printf "    %-28s %.4f s\n", k, s[k]/n[k]}' "$out" | sort
+  [[ -f $out ]] && awk -F, 'NR>1 && $3>1 {k=$1" "$2; s[k]+=$5; n[k]++} END {for (k in s) printf "    %-42s %.4f s\n", k, s[k]/n[k]}' "$out" | sort
   grep -E "SQL error|abort|Cannot|failed" "$log" | head -3
 }
 
@@ -45,12 +49,16 @@ clustered)  # clustered_nonclustered_noIndex point + range: primary key on ssnum
   echo "TABLE|employee_ssnum|$D/ssnum/employeesindex_10_$E.csv|,|1|ssnum|$SSN_COLS" > $W/clustered.spec
   cat > $W/clustered.sql <<'Q'
 -- label: point_clustered
+-- native: point employee_ssnum {v1}
 SELECT * FROM employee_ssnum WHERE ssnum = {v1};
 -- label: point_noindex
+-- native: scan employee_ssnum * ssnumpermuted2 = {v1}
 SELECT * FROM employee_ssnum WHERE ssnumpermuted2 = {v1};
 -- label: range_clustered
+-- native: range employee_ssnum {v1} {v2}
 SELECT * FROM employee_ssnum WHERE ssnum BETWEEN {v1} AND {v2};
 -- label: range_noindex
+-- native: scan employee_ssnum * ssnumpermuted2 between {v1} {v2}
 SELECT * FROM employee_ssnum WHERE ssnumpermuted2 BETWEEN {v1} AND {v2};
 Q
   run clustered;;
@@ -61,7 +69,7 @@ scanrange)  # fraction_scan_win/range: key (hundreds2, row) vs scan on longitude
   : > $W/scanrange.sql
   for pct in 1 5 10 20 40; do
     X=$((range * pct / 100 + 100))
-    printf -- '-- label: key_%spct\nSELECT * FROM employee WHERE hundreds2 < %s;\n-- label: noindex_%spct\nSELECT * FROM employee WHERE longitude < %s;\n' $pct $X $pct $X >> $W/scanrange.sql
+    printf -- '-- label: key_%spct\n-- native: keylt employee %s\nSELECT * FROM employee WHERE hundreds2 < %s;\n-- label: noindex_%spct\n-- native: scan employee * longitude < %s\nSELECT * FROM employee WHERE longitude < %s;\n' $pct $X $X $pct $X $X >> $W/scanrange.sql
   done
   run scanrange;;
 multipoint)  # fraction_scan_win/multipoint: per keyed column, a table keyed on (column, row) vs a scan;
@@ -71,7 +79,7 @@ multipoint)  # fraction_scan_win/multipoint: per keyed column, a table keyed on 
     echo "TABLE|sw_$c|$f|,|1|${c}1,_rowid|$SW_COLS" > $W/multipoint_$c.spec; : > $W/multipoint_$c.sql
     case $c in onepercent) p=1;; fivepercent) p=5;; tenpercent) p=10;; twentypercent) p=20;; esac
     for v in 1 2 3 4 5; do
-      printf -- '-- label: key_%spct_v%s\nSELECT * FROM sw_%s WHERE %s1 = %s;\n-- label: noindex_%spct_v%s\nSELECT * FROM sw_%s WHERE %s2 = %s;\n' $p $v $c $c $v $p $v $c $c $v >> $W/multipoint_$c.sql
+      printf -- '-- label: key_%spct_v%s\n-- native: keyeq sw_%s %s\nSELECT * FROM sw_%s WHERE %s1 = %s;\n-- label: noindex_%spct_v%s\n-- native: scan sw_%s * %s2 = %s\nSELECT * FROM sw_%s WHERE %s2 = %s;\n' $p $v $c $v $c $c $v $p $v $c $c $v $c $c $v >> $W/multipoint_$c.sql
     done
     run multipoint_$c
   done;;
@@ -79,8 +87,10 @@ retrieve)  # retrieve_needed_columns on lineitem
   echo "TABLE|lineitem|$T/lineitem.tbl|pipe|0|l_orderkey,l_linenumber|$LI_COLS" > $W/retrieve.spec
   cat > $W/retrieve.sql <<'Q'
 -- label: All Columns
+-- native: scan lineitem *
 SELECT * FROM lineitem;
 -- label: Needed Columns
+-- native: scan lineitem l_orderkey,l_partkey,l_suppkey,l_shipdate,l_commitdate
 SELECT l_orderkey, l_partkey, l_suppkey, l_shipdate, l_commitdate FROM lineitem;
 Q
   run retrieve;;
@@ -94,8 +104,10 @@ DERIVED|lineitemdenormalized|l_orderkey,l_linenumber|$LI_COLS,r_region:TEXT|SELE
 S
   cat > $W/denorm.sql <<'Q'
 -- label: Normalized
+-- native: normalized
 SELECT L_ORDERKEY, L_PARTKEY, L_SUPPKEY, L_LINENUMBER, L_QUANTITY, L_EXTENDEDPRICE, L_DISCOUNT, L_TAX, L_RETURNFLAG, L_LINESTATUS, L_SHIPDATE, L_COMMITDATE, L_RECEIPTDATE, L_SHIPINSTRUCT, L_SHIPMODE, L_COMMENT, R_NAME FROM lineitem AS L, supplier AS S, nation AS N, region AS R WHERE L.L_SUPPKEY = S.S_SUPPKEY AND S.S_NATIONKEY = N.N_NATIONKEY AND N.N_REGIONKEY = R.R_REGIONKEY AND R.R_NAME = 'EUROPE';
 -- label: Denormalized
+-- native: scan lineitemdenormalized * r_region = EUROPE
 SELECT L_ORDERKEY, L_PARTKEY, L_SUPPKEY, L_LINENUMBER, L_QUANTITY, L_EXTENDEDPRICE, L_DISCOUNT, L_TAX, L_RETURNFLAG, L_LINESTATUS, L_SHIPDATE, L_COMMITDATE, L_RECEIPTDATE, L_SHIPINSTRUCT, L_SHIPMODE, L_COMMENT, R_REGION FROM lineitemdenormalized WHERE R_REGION = 'EUROPE';
 Q
   run denorm;;
@@ -106,14 +118,17 @@ TABLE|techdept|$D/techdept_uniform_10_4.csv|,|1|_rowid|dept:TEXT,manager:TEXT,lo
 S
   if [[ $x == distinct ]]; then cat > $W/$x.sql <<'Q'
 -- label: With DISTINCT
+-- native: deptjoin distinct
 SELECT DISTINCT ssnum FROM employee, techdept WHERE employee.dept = techdept.dept;
 -- label: Without DISTINCT
+-- native: deptjoin
 SELECT ssnum FROM employee, techdept WHERE employee.dept = techdept.dept;
 Q
   else cat > $W/$x.sql <<'Q'
 -- label: Correlated
 SELECT ssnum FROM employee e1 WHERE salary = (SELECT max(salary) FROM employee e2 WHERE e2.dept = e1.dept);
 -- label: Join with derived table
+-- native: deptmax
 SELECT e1.ssnum FROM employee e1 JOIN ( SELECT dept, MAX(salary) AS bigsalary FROM employee GROUP BY dept) e2 ON e1.dept = e2.dept AND e1.salary = e2.bigsalary;
 -- label: WITH clause
 WITH max_salary_per_dept AS ( SELECT dept, MAX(salary) AS bigsalary FROM employee GROUP BY dept ) SELECT e1.ssnum FROM employee e1 JOIN max_salary_per_dept m ON e1.dept = m.dept AND e1.salary = m.bigsalary;
@@ -128,17 +143,20 @@ TABLE|account2|$D/account2_10_$E.csv|,|1|id|id:INT,homeaddress:TEXT
 S
   if [[ $x == vpscan ]]; then cat > $W/$x.sql <<'Q'
 -- label: account all columns
+-- native: scan account *
 SELECT * FROM account;
 -- label: account id balance
+-- native: scan account id,balance
 SELECT id, balance FROM account;
 -- label: account1 id balance
+-- native: scan account1 id,balance
 SELECT id, balance FROM account1;
 Q
   else
     : > $W/$x.sql
     for frac in n0 n20 n40 n60 n80 n100; do
       for vp in without_vp with_vp; do
-        echo "-- label: ${vp}_$frac" >> $W/$x.sql; cat "$S/vertical_partition_point/queries/$vp/$frac.txt" >> $W/$x.sql; echo >> $W/$x.sql
+        printf -- '-- label: %s_%s\n-- native: vppoint\n' $vp $frac >> $W/$x.sql; cat "$S/vertical_partition_point/queries/$vp/$frac.txt" >> $W/$x.sql; echo >> $W/$x.sql
       done
     done
   fi

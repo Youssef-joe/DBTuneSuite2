@@ -35,10 +35,10 @@ index f1adb06..934cbc2 100644
  
 diff --git a/benchmark/dbtune/dbtune.cc b/benchmark/dbtune/dbtune.cc
 new file mode 100644
-index 0000000..276045a
+index 0000000..835a759
 --- /dev/null
 +++ b/benchmark/dbtune/dbtune.cc
-@@ -0,0 +1,831 @@
+@@ -0,0 +1,1163 @@
 +// DBTuneSuite 2: a SQL front end for Caracal (workload "dbtune").
 +//
 +// Loads the first paper's tables from CSV files into Caracal tables (Masstree primary-key
@@ -57,6 +57,10 @@ index 0000000..276045a
 +//                          as in the first paper's base scripts (v1 = 800 + run - 1, v2 = v1 + 1000)
 +//   -XDbtuneOut<file>      CSV to append "caracal,label,iteration,execution_time,response_time"
 +//   -XDbtuneRuns<n>        runs per block (default 11; the first is dropped in the analysis)
++//   -XDbtuneNative         also run each block's "-- native: <plan>" line (if it has one), right after
++//                          its SQL runs: the same result computed by hand-written C++ over Caracal's
++//                          index and rows, with no SQL layer. Rows are written as dbms "caracal_native",
++//                          and the log compares the row counts of the two (see RunNative for the plans).
 +//
 +// Spec file, one table per line, fields separated by '|' ('#' starts a comment):
 +//   TABLE|<name>|<csv file>|<separator, or "tab" or "pipe">|<header lines to skip>|<primary key>|<col:TYPE,...>
@@ -72,6 +76,9 @@ index 0000000..276045a
 +#include <fstream>
 +#include <sstream>
 +#include <string>
++#include <string_view>
++#include <unordered_map>
++#include <unordered_set>
 +#include <vector>
 +#include <sys/resource.h>
 +#include <unistd.h>
@@ -736,8 +743,317 @@ index 0000000..276045a
 +  return s;
 +}
 +
++// ---------------------------------------------------------------- native plans
++//
++// The same results as the SQL blocks, computed by hand-written C++ over Caracal's index (Search,
++// IndexSearchIterator) and row list, as a program written against Caracal's own interface would.
++// Every value of every result row is converted to text, as RunStatements does for SQL results, so
++// both sides do the same client-side work. Plans (arguments after {v1}/{v2} substitution):
++//   point <table> <k>                 primary-key lookup (single integer key)
++//   range <table> <lo> <hi>           first key column between lo and hi (index range scan)
++//   keylt <table> <x>                 first key column < x (index scan from the start)
++//   keyeq <table> <v>                 first key column = v (index scan; key ends in _rowid)
++//   scan <table> <cols> [<col> <op> <a> [<b>]]   full scan; cols "*" or c1,c2,...;
++//                                     op = < <= between (numbers), or = on a text column
++//   deptmax                           employee: ssnum of the top earners of each dept (scan + hash, scan)
++//   deptjoin [distinct]               employee x techdept on dept, ssnum (hash join; hash set for distinct)
++//   normalized                        lineitem x supplier x nation x region, r_name = 'EUROPE'
++//                                     (hash tables from the three small tables, one scan of lineitem)
++//   vppoint                           the block's statements are point lookups on account / account1 (+
++//                                     account2 for the joins): do each lookup with Search
++
++static volatile size_t g_sink = 0;
++
++static int ColIndex(TableDef *t, const std::string &name)
++{
++  for (size_t i = 0; i < t->cols.size(); i++)
++    if (strcasecmp(t->cols[i].name.c_str(), name.c_str()) == 0) return i;
++  abort_if(true, "dbtune native: no column {} in table {}", name, t->name);
++  return -1;
++}
++
++static TableDef *NeedTable(const std::string &name)
++{
++  auto t = FindTable(name);
++  abort_if(!t, "dbtune native: no table {}", name);
++  return t;
++}
++
++struct RowView {
++  const uint8_t *p = nullptr;
++  size_t len = 0;
++  std::vector<uint32_t> off;
++};
++
++static void Load(TableDef *t, VHandle *h, RowView &r)
++{
++  auto obj = ReadRow(h);
++  r.p = obj ? obj->data() : nullptr;
++  r.len = obj ? obj->length() : 0;
++  ParseRow(r.p, r.len, t->cols.size(), r.off);
++}
++
++static bool GetNum(const RowView &r, int c, double &out)
++{
++  uint32_t o = r.off[c];
++  if (o >= r.len) return false;
++  const uint8_t *p = r.p + o;
++  if (p[0] == kTagInt) { int64_t x; memcpy(&x, p + 1, 8); out = (double) x; return true; }
++  if (p[0] == kTagReal) { memcpy(&out, p + 1, 8); return true; }
++  return false;
++}
++
++static int64_t GetInt(const RowView &r, int c)
++{
++  double d = 0;
++  GetNum(r, c, d);
++  return (int64_t) d;
++}
++
++static std::string_view GetText(const RowView &r, int c)
++{
++  uint32_t o = r.off[c];
++  if (o >= r.len || r.p[o] != kTagText) return {};
++  uint16_t l;
++  memcpy(&l, r.p + o + 1, 2);
++  return std::string_view((const char *) r.p + o + 3, l);
++}
++
++// What the client does with each value of the result: get it as text.
++static void EmitField(const RowView &r, int c)
++{
++  uint32_t o = r.off[c];
++  if (o >= r.len) { g_sink += 1; return; }
++  const uint8_t *p = r.p + o;
++  char buf[40];
++  switch (p[0]) {
++    case kTagInt: { int64_t x; memcpy(&x, p + 1, 8); g_sink += snprintf(buf, sizeof(buf), "%lld", (long long) x) + 1; break; }
++    case kTagReal: { double x; memcpy(&x, p + 1, 8); g_sink += snprintf(buf, sizeof(buf), "%.15g", x) + 1; break; }
++    case kTagText: { uint16_t l; memcpy(&l, p + 1, 2); g_sink += l + 1; break; }
++    default: g_sink += 1;
++  }
++}
++
++static void EmitAll(TableDef *t, const RowView &r)
++{
++  for (size_t c = 0; c < t->cols.size(); c++) EmitField(r, c);
++}
++
++static std::string IntKey(int64_t x)
++{
++  std::string k;
++  Value v;
++  v.tag = kTagInt;
++  v.i = x;
++  EncodeKeyPart(k, v, kInt);
++  return k;
++}
++
++static VHandle *SearchInt(TableDef *t, int64_t x)
++{
++  auto k = IntKey(x);
++  return t->index->Search(VarStrView(k.size(), (const uint8_t *) k.data()));
++}
++
++// Index scan from key, while go(row) holds; emits every column of each row it keeps.
++template <typename F>
++static uint64_t IndexScan(TableDef *t, const std::string &key, F go)
++{
++  uint64_t n = 0;
++  RowView r;
++  auto it = t->index->IndexSearchIterator(VarStrView(key.size(), (const uint8_t *) key.data()));
++  while (it->IsValid()) {
++    Load(t, it->row(), r);
++    if (!go(r)) break;
++    EmitAll(t, r);
++    n++;
++    it->Next();
++  }
++  return n;
++}
++
++static uint64_t NativeVpPoint(const std::string &sql)
++{
++  auto acc = NeedTable("account"), a1 = NeedTable("account1"), a2 = NeedTable("account2");
++  int acc_id = ColIndex(acc, "id"), acc_bal = ColIndex(acc, "balance");
++  int a1_id = ColIndex(a1, "id"), a1_bal = ColIndex(a1, "balance"), a2_addr = ColIndex(a2, "homeaddress");
++  uint64_t rows = 0;
++  RowView r, r2;
++  std::istringstream in(sql);
++  std::string st;
++  uint64_t last = 0;
++  while (std::getline(in, st, ';')) {
++    auto s = Trim(st);
++    if (s.empty()) continue;
++    last = 0;
++    std::string low = s;
++    for (auto &ch: low) ch = tolower(ch);
++    auto eq = low.rfind('=');
++    abort_if(eq == std::string::npos, "dbtune native vppoint: no key in {}", s);
++    int64_t id = strtoll(low.c_str() + eq + 1, nullptr, 10);
++    if (low.find("account2") != std::string::npos) {           // account1 join account2 on id
++      auto h = SearchInt(a1, id);
++      if (!h) continue;
++      auto h2 = SearchInt(a2, id);
++      if (!h2) continue;
++      Load(a1, h, r); Load(a2, h2, r2);
++      EmitField(r, a1_id); EmitField(r, a1_bal); EmitField(r2, a2_addr);
++    } else if (low.find("from account1") != std::string::npos) {
++      auto h = SearchInt(a1, id);
++      if (!h) continue;
++      Load(a1, h, r);
++      EmitField(r, a1_id); EmitField(r, a1_bal);
++    } else {
++      auto h = SearchInt(acc, id);
++      if (!h) continue;
++      Load(acc, h, r);
++      if (low.rfind("select *", 0) == 0) EmitAll(acc, r);
++      else { EmitField(r, acc_id); EmitField(r, acc_bal); }
++    }
++    rows++;
++    last = 1;
++  }
++  (void) rows;
++  return last;  // rows of the last statement, as the SQL side counts them
++}
++
++// Returns the number of result rows.
++static uint64_t RunNative(const std::string &plan, const std::string &sql)
++{
++  std::istringstream in(plan);
++  std::vector<std::string> a;
++  std::string w;
++  while (in >> w) a.push_back(w);
++  abort_if(a.empty(), "dbtune native: empty plan");
++  auto &op = a[0];
++  uint64_t rows = 0;
++
++  if (op == "point") {
++    auto t = NeedTable(a[1]);
++    auto h = SearchInt(t, strtoll(a[2].c_str(), nullptr, 10));
++    if (h) { RowView r; Load(t, h, r); EmitAll(t, r); rows = 1; }
++  } else if (op == "range" || op == "keylt" || op == "keyeq") {
++    auto t = NeedTable(a[1]);
++    int c = t->pk[0];
++    double x = strtod(a[2].c_str(), nullptr);
++    if (op == "range") {
++      double hi = strtod(a[3].c_str(), nullptr);
++      rows = IndexScan(t, IntKey((int64_t) x), [&](const RowView &r) { double v; return GetNum(r, c, v) && v <= hi; });
++    } else if (op == "keylt") {
++      rows = IndexScan(t, IntKey(INT64_MIN), [&](const RowView &r) { double v; return GetNum(r, c, v) && v < x; });
++    } else {
++      rows = IndexScan(t, IntKey((int64_t) x), [&](const RowView &r) { double v; return GetNum(r, c, v) && v == x; });
++    }
++  } else if (op == "scan") {
++    auto t = NeedTable(a[1]);
++    std::vector<int> proj;
++    if (a[2] == "*") for (size_t i = 0; i < t->cols.size(); i++) proj.push_back(i);
++    else for (auto &n: Split(a[2], ',')) proj.push_back(ColIndex(t, Trim(n)));
++    int fc = -1;
++    std::string fop;
++    double lo = 0, hi = 0;
++    if (a.size() >= 5) {
++      fc = ColIndex(t, a[3]);
++      fop = a[4];
++      lo = strtod(a[5].c_str(), nullptr);
++      if (fop == "between") hi = strtod(a[6].c_str(), nullptr);
++    }
++    RowView r;
++    for (auto h: t->rows) {
++      Load(t, h, r);
++      if (fc >= 0 && t->cols[fc].type == kText) {  // only = on text
++        if (GetText(r, fc) != a[5]) continue;
++      } else if (fc >= 0) {
++        double v;
++        if (!GetNum(r, fc, v)) continue;
++        bool ok = fop == "<" ? v < lo : fop == "<=" ? v <= lo : fop == "=" ? v == lo : (v >= lo && v <= hi);
++        if (!ok) continue;
++      }
++      for (int c: proj) EmitField(r, c);
++      rows++;
++    }
++  } else if (op == "deptmax") {
++    auto t = NeedTable("employee");
++    int cs = ColIndex(t, "ssnum"), cd = ColIndex(t, "dept"), cy = ColIndex(t, "salary");
++    std::unordered_map<std::string, double> top;
++    RowView r;
++    for (auto h: t->rows) {
++      Load(t, h, r);
++      double s;
++      if (!GetNum(r, cy, s)) continue;
++      auto d = std::string(GetText(r, cd));
++      auto it = top.find(d);
++      if (it == top.end()) top.emplace(std::move(d), s); else if (s > it->second) it->second = s;
++    }
++    for (auto h: t->rows) {
++      Load(t, h, r);
++      double s;
++      if (!GetNum(r, cy, s)) continue;
++      auto it = top.find(std::string(GetText(r, cd)));
++      if (it != top.end() && it->second == s) { EmitField(r, cs); rows++; }
++    }
++  } else if (op == "deptjoin") {
++    auto e = NeedTable("employee"), td = NeedTable("techdept");
++    int cs = ColIndex(e, "ssnum"), cd = ColIndex(e, "dept"), tdd = ColIndex(td, "dept");
++    bool distinct = a.size() > 1 && a[1] == "distinct";
++    std::unordered_map<std::string, int> depts;  // dept -> number of techdept rows (a join repeats per match)
++    RowView r;
++    for (auto h: td->rows) { Load(td, h, r); depts[std::string(GetText(r, tdd))]++; }
++    std::unordered_set<int64_t> seen;
++    for (auto h: e->rows) {
++      Load(e, h, r);
++      auto it = depts.find(std::string(GetText(r, cd)));
++      if (it == depts.end()) continue;
++      if (distinct) {
++        if (!seen.insert(GetInt(r, cs)).second) continue;
++        EmitField(r, cs); rows++;
++      } else {
++        for (int k = 0; k < it->second; k++) { EmitField(r, cs); rows++; }
++      }
++    }
++  } else if (op == "normalized") {
++    auto li = NeedTable("lineitem"), su = NeedTable("supplier"), na = NeedTable("nation"), re = NeedTable("region");
++    int r_key = ColIndex(re, "r_regionkey"), r_name = ColIndex(re, "r_name");
++    int n_key = ColIndex(na, "n_nationkey"), n_reg = ColIndex(na, "n_regionkey");
++    int s_key = ColIndex(su, "s_suppkey"), s_nat = ColIndex(su, "s_nationkey");
++    int l_supp = ColIndex(li, "l_suppkey");
++    RowView r;
++    std::unordered_map<int64_t, std::string> region;    // regionkey -> name, EUROPE only
++    for (auto h: re->rows) {
++      Load(re, h, r);
++      if (GetText(r, r_name) == "EUROPE") region[GetInt(r, r_key)] = std::string(GetText(r, r_name));
++    }
++    std::unordered_map<int64_t, const std::string *> nation;  // nationkey -> region name
++    for (auto h: na->rows) {
++      Load(na, h, r);
++      auto it = region.find(GetInt(r, n_reg));
++      if (it != region.end()) nation[GetInt(r, n_key)] = &it->second;
++    }
++    std::unordered_map<int64_t, const std::string *> supp;    // suppkey -> region name
++    for (auto h: su->rows) {
++      Load(su, h, r);
++      auto it = nation.find(GetInt(r, s_nat));
++      if (it != nation.end()) supp[GetInt(r, s_key)] = it->second;
++    }
++    for (auto h: li->rows) {
++      Load(li, h, r);
++      auto it = supp.find(GetInt(r, l_supp));
++      if (it == supp.end()) continue;
++      EmitAll(li, r);
++      g_sink += it->second->size() + 1;
++      rows++;
++    }
++  } else if (op == "vppoint") {
++    rows = NativeVpPoint(sql);
++  } else {
++    abort_if(true, "dbtune native: unknown plan {}", plan);
++  }
++  ResetArena();
++  return rows;
++}
++
 +struct Block {
-+  std::string label, sql;
++  std::string label, sql, native;
 +};
 +
 +static std::vector<Block> ReadQueries(const std::string &path)
@@ -748,7 +1064,8 @@ index 0000000..276045a
 +  std::string line;
 +  while (std::getline(in, line)) {
 +    auto tl = Trim(line);
-+    if (tl.rfind("-- label:", 0) == 0) { out.push_back(Block{Trim(tl.substr(9)), ""}); continue; }
++    if (tl.rfind("-- label:", 0) == 0) { out.push_back(Block{Trim(tl.substr(9)), "", ""}); continue; }
++    if (tl.rfind("-- native:", 0) == 0 && !out.empty()) { out.back().native = Trim(tl.substr(10)); continue; }
 +    if (out.empty() || tl.empty() || tl.rfind("--", 0) == 0) continue;
 +    out.back().sql += line + "\n";
 +  }
@@ -830,6 +1147,21 @@ index 0000000..276045a
 +        fflush(out);
 +      }
 +      logger->info("dbtune: {}: {} rows in the last statement", b.label, rows);
++      if (felis::Options::kDbtuneNative && !b.native.empty()) {
++        uint64_t nrows = 0;
++        for (int i = 1; i <= runs; i++) {
++          int v1 = 800 + i - 1;
++          std::string plan = Replace(Replace(b.native, "{v1}", std::to_string(v1)), "{v2}", std::to_string(v1 + 1000));
++          std::string sql = Replace(Replace(b.sql, "{v1}", std::to_string(v1)), "{v2}", std::to_string(v1 + 1000));
++          double c0 = CpuTime(), w0 = Now();
++          nrows = RunNative(plan, sql);
++          double w = Now() - w0, c = CpuTime() - c0;
++          fprintf(out, "caracal_native,%s,%d,%.6f,%.6f\n", b.label.c_str(), i, c, w);
++          fflush(out);
++        }
++        logger->info("dbtune: {}: native {} rows ({}), SQL {} rows", b.label, nrows,
++                     nrows == rows ? "same" : "DIFFERENT", rows);
++      }
 +    }
 +    if (out != stdout) fclose(out);
 +  }
@@ -871,18 +1203,19 @@ index 0000000..276045a
 +
 +}
 diff --git a/opts.h b/opts.h
-index c0bc0aa..1375db0 100644
+index 43756cd..8d0c0e4 100644
 --- a/opts.h
 +++ b/opts.h
-@@ -93,6 +93,12 @@ struct Options {
-   static inline const auto kInputLogPath = Option("InputLogPath");
-   static inline const auto kNoSyncInputLog = Option("NoSyncInputLog", false);
+@@ -87,6 +87,13 @@ struct Options {
+   static inline const auto kYcsbTableSize = Option("YcsbTableSize");
+   static inline const auto kYcsbDependency = Option("YcsbDependency", false);
  
 +  // dbtune workload (SQL front end)
 +  static inline const auto kDbtuneSpec = Option("DbtuneSpec");
 +  static inline const auto kDbtuneQueries = Option("DbtuneQueries");
 +  static inline const auto kDbtuneOut = Option("DbtuneOut");
 +  static inline const auto kDbtuneRuns = Option("DbtuneRuns");
++  static inline const auto kDbtuneNative = Option("DbtuneNative", false);
 +
    static inline const auto kEnableGranola = Option("EnableGranola", false);
    static inline const auto kEnablePWV = Option("EnablePWV", false);

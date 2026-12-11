@@ -64,3 +64,20 @@ adds the same values to its JSON output.
 (`synchronous_commit` off / on) on the same machine. `bb_tpcc.sh` takes `SC=on|off` (default off).
 Results: `results/grid_inputlog_20261207_2324.csv`. On an 8 GB machine, stop other services first:
 memory pressure and swapping on the same disk distort the fsync times.
+
+## SQL front end and native mode (Part I experiments)
+
+`felis-sql-frontend.patch` adds the workload `dbtune` to felis (apply on branch `cloudlab-caracal`,
+commit `b137b6e`; it also needs the SQLite 3.55 amalgamation, `sqlite3.c` and `sqlite3.h`, in
+`benchmark/dbtune/sqlite/`). It loads the first paper's tables from the CSV files into Caracal tables
+(Masstree primary-key index) and runs SQL over them with SQLite's executor through a virtual-table
+module: primary-key lookups and key ranges go to Caracal's index, and SQLite does everything above data
+access (other filters, joins, DISTINCT, aggregation). `sql/run_caracal_sql.sh` runs the Part I query
+experiments with it.
+
+Native mode answers "does SQL-Caracal work as well as Caracal?". With `NATIVE=1`
+(felis option `-XDbtuneNative`), each query is also computed by hand-written C++ against Caracal's own
+interface (index Search, index range iterator, row list, hash tables for joins), on the same loaded
+tables, right after its SQL runs. Both sides convert every result value to text, as a client would. The
+native rows are written as `caracal_native` in the same CSV, and the log checks that both return the
+same number of rows. The plans are listed at the top of `RunNative` in `benchmark/dbtune/dbtune.cc`.
