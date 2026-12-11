@@ -1,0 +1,210 @@
+
+[Run 1/10] Running experiment with SCAN index (Postgres)...
+Process 2 completed 100 updates.
+Process 1 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   10.0016 seconds
+  Execution Time (CPU):   0.0382 seconds
+
+[Run 2/10] Running experiment with SCAN index (Postgres)...
+Process 2 completed 100 updates.
+Process 1 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   5.2771 seconds
+  Execution Time (CPU):   0.0279 seconds
+
+[Run 3/10] Running experiment with SCAN index (Postgres)...
+Process 2 completed 100 updates.
+Process 1 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   6.7799 seconds
+  Execution Time (CPU):   0.0347 seconds
+
+[Run 4/10] Running experiment with SCAN index (Postgres)...
+Process 2 completed 100 updates.
+Process 1 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   7.5333 seconds
+  Execution Time (CPU):   0.0356 seconds
+
+[Run 5/10] Running experiment with SCAN index (Postgres)...
+Process 2 completed 100 updates.
+Process 1 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   2.9783 seconds
+  Execution Time (CPU):   0.0254 seconds
+
+[Run 6/10] Running experiment with SCAN index (Postgres)...
+Process 2 completed 100 updates.
+Process 1 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   6.4829 seconds
+  Execution Time (CPU):   0.0359 seconds
+
+[Run 7/10] Running experiment with SCAN index (Postgres)...
+Process 2 completed 100 updates.
+Process 1 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   6.7481 seconds
+  Execution Time (CPU):   0.0397 seconds
+
+[Run 8/10] Running experiment with SCAN index (Postgres)...
+Process 2 completed 100 updates.
+Process 1 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   6.8329 seconds
+  Execution Time (CPU):   0.0384 seconds
+
+[Run 9/10] Running experiment with SCAN index (Postgres)...
+Process 2 completed 100 updates.
+Process 1 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   6.0643 seconds
+  Execution Time (CPU):   0.0452 seconds
+
+[Run 10/10] Running experiment with SCAN index (Postgres)...
+Process 2 completed 100 updates.
+Process 1 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   3.6302 seconds
+  Execution Time (CPU):   0.0275 seconds
+
+[Run 1/10] Running experiment with NONCLUSTERED index (Postgres)...
+Process 1 completed 100 updates.
+Process 2 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   5.2537 seconds
+  Execution Time (CPU):   0.0307 seconds
+
+[Run 2/10] Running experiment with NONCLUSTERED index (Postgres)...
+Process 2 completed 100 updates.
+Process 1 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   6.8051 seconds
+  Execution Time (CPU):   0.0397 seconds
+
+[Run 3/10] Running experiment with NONCLUSTERED index (Postgres)...
+Process 2 completed 100 updates.
+Process 1 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   4.2638 seconds
+  Execution Time (CPU):   0.0298 seconds
+
+[Run 4/10] Running experiment with NONCLUSTERED index (Postgres)...
+Process 1 completed 100 updates.
+Process 2 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   3.7497 seconds
+  Execution Time (CPU):   0.0279 seconds
+
+[Run 5/10] Running experiment with NONCLUSTERED index (Postgres)...
+Process 1 completed 100 updates.
+Process 2 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   5.6244 seconds
+  Execution Time (CPU):   0.0356 seconds
+
+[Run 6/10] Running experiment with NONCLUSTERED index (Postgres)...
+Process 1 completed 100 updates.
+Process 2 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   5.5181 seconds
+  Execution Time (CPU):   0.0350 seconds
+
+[Run 7/10] Running experiment with NONCLUSTERED index (Postgres)...
+Process 2 completed 100 updates.
+Process 1 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   4.2560 seconds
+  Execution Time (CPU):   0.0285 seconds
+
+[Run 8/10] Running experiment with NONCLUSTERED index (Postgres)...
+Process 1 completed 100 updates.
+Process 2 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   5.3583 seconds
+  Execution Time (CPU):   0.0323 seconds
+
+[Run 9/10] Running experiment with NONCLUSTERED index (Postgres)...
+Process 2 completed 100 updates.
+Process 1 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   4.0939 seconds
+  Execution Time (CPU):   0.0261 seconds
+
+[Run 10/10] Running experiment with NONCLUSTERED index (Postgres)...
+Process 1 completed 100 updates.
+Process 2 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   5.1495 seconds
+  Execution Time (CPU):   0.0301 seconds
+
+[Run 1/10] Running experiment with CLUSTERED index (Postgres)...
+Process 2 completed 100 updates.
+Process 1 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   2.8643 seconds
+  Execution Time (CPU):   0.0326 seconds
+
+[Run 2/10] Running experiment with CLUSTERED index (Postgres)...
+Process 2 completed 100 updates.
+Process 1 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   3.4646 seconds
+  Execution Time (CPU):   0.0258 seconds
+
+[Run 3/10] Running experiment with CLUSTERED index (Postgres)...
+Process 2 completed 100 updates.
+Process 1 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   6.6431 seconds
+  Execution Time (CPU):   0.0337 seconds
+
+[Run 4/10] Running experiment with CLUSTERED index (Postgres)...
+Process 2 completed 100 updates.
+Process 1 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   2.7786 seconds
+  Execution Time (CPU):   0.0235 seconds
+
+[Run 5/10] Running experiment with CLUSTERED index (Postgres)...
+Process 2 completed 100 updates.
+Process 1 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   1.6196 seconds
+  Execution Time (CPU):   0.0188 seconds
+
+[Run 6/10] Running experiment with CLUSTERED index (Postgres)...
+Process 1 completed 100 updates.
+Process 2 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   4.7655 seconds
+  Execution Time (CPU):   0.0275 seconds
+
+[Run 7/10] Running experiment with CLUSTERED index (Postgres)...
+Process 1 completed 100 updates.
+Process 2 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   4.1242 seconds
+  Execution Time (CPU):   0.0245 seconds
+
+[Run 8/10] Running experiment with CLUSTERED index (Postgres)...
+Process 1 completed 100 updates.
+Process 2 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   1.8198 seconds
+  Execution Time (CPU):   0.0209 seconds
+
+[Run 9/10] Running experiment with CLUSTERED index (Postgres)...
+Process 1 completed 100 updates.
+Process 2 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   4.5035 seconds
+  Execution Time (CPU):   0.0270 seconds
+
+[Run 10/10] Running experiment with CLUSTERED index (Postgres)...
+Process 2 completed 100 updates.
+Process 1 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   5.4066 seconds
+  Execution Time (CPU):   0.0312 seconds

@@ -1,0 +1,27 @@
+== employees_index
+  employees_index.employees: mysql=100000 duckdb=- postgres=-
+  employees_index.employee: mysql=100000 duckdb=- postgres=-
+== employees
+  employees.employee_ssnum: mysql=100000 duckdb=- postgres=-
+== scanwin
+  scanwin_multipoint.scanwin_multipoint: mysql=100000 duckdb=- postgres=-
+== student_techdept
+  student_techdept_small.employee: mysql=10000 duckdb=- postgres=-
+  student_techdept_small.techdept: mysql=100 duckdb=- postgres=-
+== store
+  store_new_10_5.orders: mysql=100000 duckdb=- postgres=-
+  trigger input: /Users/mac/dbt2data/data/triggers_input.csv (set TRIGGER_INPUT to this path)
+== account
+  generated1.account: mysql=100000 duckdb=- postgres=-
+  generated2.account: mysql=100000 duckdb=- postgres=-
+== employee_big
+  employee_big.employee: mysql=100000 duckdb=- postgres=-
+== tpch
+  tpch_small.lineitem: mysql=96343
+  tpch_big.lineitem: mysql=96343
+== smalltable
+  employees_small4.employees: mysql=10000 duckdb=- postgres=-
+  employees_small.employees: mysql=1000 duckdb=- postgres=-
+  CSV folder: /Users/mac/dbt2data/data (set SMALLTABLE_DATA_DIR to this path)
+== bulk
+  BULK_LINEITEM_SMALL=/Users/mac/dbt2data/data/tpch_small/lineitem.tbl BULK_LINEITEM_BIG=/Users/mac/dbt2data/data/tpch_big/lineitem.tbl DUCKDB_BULK_DB=/Users/mac/dbt2data/duckdb/bulk_lineitem

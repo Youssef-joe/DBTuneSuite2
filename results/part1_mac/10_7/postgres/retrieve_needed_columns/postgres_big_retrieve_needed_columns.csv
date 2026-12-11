@@ -1,0 +1,23 @@
+dbms,label,iteration,execution_time,response_time
+postgres,All Columns,1,67.846000,72.942000
+postgres,All Columns,2,68.738000,76.232000
+postgres,All Columns,3,68.895000,76.424000
+postgres,All Columns,4,68.734000,76.212000
+postgres,All Columns,5,69.079000,76.637000
+postgres,All Columns,6,69.023000,76.551000
+postgres,All Columns,7,69.072000,76.605000
+postgres,All Columns,8,69.015000,76.655000
+postgres,All Columns,9,69.212000,76.710000
+postgres,All Columns,10,68.893000,76.437000
+postgres,All Columns,11,69.414000,76.941000
+postgres,Needed Columns,1,19.970000,23.646000
+postgres,Needed Columns,2,20.022000,23.621000
+postgres,Needed Columns,3,19.911000,23.530000
+postgres,Needed Columns,4,20.019000,23.677000
+postgres,Needed Columns,5,19.911000,23.589000
+postgres,Needed Columns,6,19.967000,23.611000
+postgres,Needed Columns,7,19.961000,23.644000
+postgres,Needed Columns,8,19.942000,23.596000
+postgres,Needed Columns,9,19.854000,23.517000
+postgres,Needed Columns,10,19.873000,23.532000
+postgres,Needed Columns,11,19.838000,23.507000

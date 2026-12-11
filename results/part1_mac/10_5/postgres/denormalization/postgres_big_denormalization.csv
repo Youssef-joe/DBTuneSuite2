@@ -1,0 +1,23 @@
+dbms,label,iteration,execution_time,response_time
+postgres,Without Denormalization,1,0.454000,0.516000
+postgres,Without Denormalization,2,0.434000,0.486000
+postgres,Without Denormalization,3,0.421000,0.470000
+postgres,Without Denormalization,4,0.414000,0.466000
+postgres,Without Denormalization,5,0.443000,0.501000
+postgres,Without Denormalization,6,0.405000,0.453000
+postgres,Without Denormalization,7,0.432000,0.506000
+postgres,Without Denormalization,8,0.413000,0.461000
+postgres,Without Denormalization,9,0.408000,0.456000
+postgres,Without Denormalization,10,0.414000,0.465000
+postgres,Without Denormalization,11,0.434000,0.481000
+postgres,With Denormalization,1,0.411000,0.464000
+postgres,With Denormalization,2,0.455000,0.517000
+postgres,With Denormalization,3,0.497000,0.561000
+postgres,With Denormalization,4,0.467000,0.530000
+postgres,With Denormalization,5,0.499000,0.561000
+postgres,With Denormalization,6,0.501000,0.567000
+postgres,With Denormalization,7,0.502000,0.568000
+postgres,With Denormalization,8,0.453000,0.551000
+postgres,With Denormalization,9,0.461000,0.563000
+postgres,With Denormalization,10,0.480000,0.594000
+postgres,With Denormalization,11,0.483000,0.581000

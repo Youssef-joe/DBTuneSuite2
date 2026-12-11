@@ -1,0 +1,97 @@
+postgres covering_index                           run_postgres.sh        exit 0
+          non-clustered non-covering         0.0295 s
+          ordered covering                   0.0327 s
+          unordered covering                 0.4671 s
+postgres hash_vs_btree_point                      run_postgres.sh        exit 0
+          btree_index                        0.0286 s
+          hash_index                         0.0289 s
+          no_index                           0.2715 s
+postgres hash_vs_btree_multipoint                 run_postgres.sh        exit 0
+          btree_index                        0.0290 s
+          hash_index                         0.0293 s
+          no_index                           0.0325 s
+postgres hash_vs_btree_range                      run_postgres.sh        exit 0
+          btree_index                        0.4337 s
+          hash_index                         1.1891 s
+          no_index                           0.4171 s
+postgres clustered_nonclustered_noIndex/point     run_postgres.sh        exit 0
+          clustered                          0.0308 s
+          noindex                            0.2958 s
+          non-clustered                      0.0369 s
+postgres clustered_nonclustered_noIndex/range     run_postgres.sh        exit 0
+          clustered                          0.0341 s
+          noindex                            0.3225 s
+          non-clustered                      0.0382 s
+postgres fraction_scan_win/multipoint             run_postgres.sh        exit 0
+          noindex_10pct                      5.5272 s
+          noindex_1pct                       0.6430 s
+          noindex_20pct                      8.6639 s
+          noindex_5pct                       2.1718 s
+          non-clustered_10pct                5.1246 s
+          non-clustered_1pct                 0.6076 s
+          non-clustered_20pct                8.3648 s
+          non-clustered_5pct                 3.2169 s
+postgres fraction_scan_win/range                  run_postgres.sh        exit 0
+          noindex_10pct                      5.6520 s
+          noindex_1pct                       1.0872 s
+          noindex_20pct                      9.3916 s
+          noindex_40pct                      16.8787 s
+          noindex_5pct                       2.5248 s
+          non-clustered_10pct                4.4502 s
+          non-clustered_1pct                 0.5237 s
+          non-clustered_20pct                9.0574 s
+          non-clustered_40pct                18.8374 s
+          non-clustered_5pct                 2.2671 s
+postgres correlated_subquery                      run_postgres.sh        exit 0
+          Correlated Subquery                8.8388 s
+          Using Temporary Table              0.0326 s
+          Using WITH Clause                  0.0321 s
+postgres unneeded_distinct_eliminate              run_postgres.sh        exit 0
+          With Distinct                      0.0380 s
+          Without Distinct                   0.0360 s
+postgres retrieve_needed_columns                  run_postgres.sh        exit 0
+          All Columns                        76.5404 s
+          Needed Columns                     23.5824 s
+postgres looping_in_stored_procedures             run_postgres.sh        exit 0
+          With Loop                          51.5369 s
+          Without Loop                       0.7131 s
+postgres loop_with_cursor                         run_postgres.sh        exit 0
+          With cursor                        7.8735 s
+          Without cursor                     39.7042 s
+postgres denormalization                          run_postgres.sh        exit 0
+          With Denormalization               17.0054 s
+          Without Denormalization            19.0219 s
+postgres Aggregate_Maintenance_triggers /postgres run_postgres.sh        exit 0
+          with_trigger_store                 0.0321 s
+          with_trigger_vendor                0.0311 s
+          without_trigger_store              0.0630 s
+          without_trigger_vendor             0.0654 s
+postgres vertical_partition_scan                  run_postgres_small.sh  exit 0
+          SELECT * FROM account;             12.3912 s
+postgres vertical_partition_scan                  run_postgres_big.sh    exit 0
+          SELECT * FROM account;             123.5507 s
+postgres vertical_partition_point                 run_postgres_small.sh  exit 0
+           balance FROM account where id = 77237; 0.0391 s
+           balance FROM account where id = 91989; 0.0460 s
+           balance FROM account1 where id = 77237; 0.0417 s
+           balance FROM account1 where id = 91989; 0.0473 s
+postgres vertical_partition_point                 run_postgres_big.sh    exit 0
+           balance FROM account where id = 77237; 0.0405 s
+           balance FROM account where id = 91989; 0.0467 s
+           balance FROM account1 where id = 77237; 0.0371 s
+           balance FROM account1 where id = 91989; 0.0515 s
+python  index_on_small_table                     update/postgres/small_2process.py exit 0
+          clustered                          0.2083 s
+          nonclustered                       0.2013 s
+          scan                               0.2185 s
+python  index_on_small_table                     update/postgres/big_10process.sh exit 0
+          clustered                          0.3128 s
+          nonclustered                       0.3127 s
+          scan                               0.5373 s
+python  index_on_small_table                     search/postgres/small_2prcoess.py exit 0
+          nonclustered                       0.1502 s
+          scan                               0.1671 s
+python  index_on_small_table                     search/postgres/big_10process.py exit 0
+          clustered                          0.2593 s
+          nonclustered                       0.2576 s
+          scan                               0.4768 s

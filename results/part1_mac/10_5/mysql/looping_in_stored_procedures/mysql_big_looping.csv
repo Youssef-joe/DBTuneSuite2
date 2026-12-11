@@ -1,0 +1,23 @@
+dbms,label,iteration,execution_time,response_time
+mysql,Without Loop,1,0.041000,0.100000
+mysql,Without Loop,2,0.041000,0.099000
+mysql,Without Loop,3,0.042000,0.100000
+mysql,Without Loop,4,0.041000,0.101000
+mysql,Without Loop,5,0.042000,0.098000
+mysql,Without Loop,6,0.043000,0.101000
+mysql,Without Loop,7,0.047000,0.106000
+mysql,Without Loop,8,0.050000,0.123000
+mysql,Without Loop,9,0.042000,0.101000
+mysql,Without Loop,10,0.042000,0.099000
+mysql,Without Loop,11,0.043000,0.102000
+mysql,With Loop,1,0.048000,10.816000
+mysql,With Loop,2,0.048000,10.818000
+mysql,With Loop,3,0.051000,11.156000
+mysql,With Loop,4,0.050000,11.098000
+mysql,With Loop,5,0.049000,11.114000
+mysql,With Loop,6,0.048000,11.094000
+mysql,With Loop,7,0.048000,11.149000
+mysql,With Loop,8,0.049000,11.190000
+mysql,With Loop,9,0.049000,11.090000
+mysql,With Loop,10,0.049000,11.077000
+mysql,With Loop,11,0.049000,11.169000

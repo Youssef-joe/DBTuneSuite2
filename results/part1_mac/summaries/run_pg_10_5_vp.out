@@ -1,0 +1,14 @@
+postgres vertical_partition_scan                  run_postgres_small.sh  exit 0
+          SELECT * FROM account;             14.2490 s
+postgres vertical_partition_scan                  run_postgres_big.sh    exit 0
+          SELECT * FROM account;             15.2181 s
+postgres vertical_partition_point                 run_postgres_small.sh  exit 0
+           balance FROM account where id = 77237; 0.0481 s
+           balance FROM account where id = 91989; 0.0551 s
+           balance FROM account1 where id = 77237; 0.0489 s
+           balance FROM account1 where id = 91989; 0.0718 s
+postgres vertical_partition_point                 run_postgres_big.sh    exit 0
+           balance FROM account where id = 77237; 0.0414 s
+           balance FROM account where id = 91989; 0.0457 s
+           balance FROM account1 where id = 77237; 0.0367 s
+           balance FROM account1 where id = 91989; 0.0866 s

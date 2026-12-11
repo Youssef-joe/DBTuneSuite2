@@ -1,0 +1,140 @@
+
+[Run 1/10] Running experiment with NO INDEX (MySQL)...
+Process 2 completed 100 queries.
+Process 1 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.2549 seconds
+  Execution Time (CPU):   0.0302 seconds
+
+[Run 2/10] Running experiment with NO INDEX (MySQL)...
+Process 1 completed 100 queries.
+Process 2 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.2536 seconds
+  Execution Time (CPU):   0.0261 seconds
+
+[Run 3/10] Running experiment with NO INDEX (MySQL)...
+Process 2 completed 100 queries.
+Process 1 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.2416 seconds
+  Execution Time (CPU):   0.0282 seconds
+
+[Run 4/10] Running experiment with NO INDEX (MySQL)...
+Process 1 completed 100 queries.
+Process 2 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.3304 seconds
+  Execution Time (CPU):   0.0309 seconds
+
+[Run 5/10] Running experiment with NO INDEX (MySQL)...
+Process 1 completed 100 queries.
+Process 2 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.3144 seconds
+  Execution Time (CPU):   0.0409 seconds
+
+[Run 6/10] Running experiment with NO INDEX (MySQL)...
+Process 2 completed 100 queries.
+Process 1 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.2751 seconds
+  Execution Time (CPU):   0.0293 seconds
+
+[Run 7/10] Running experiment with NO INDEX (MySQL)...
+Process 1 completed 100 queries.
+Process 2 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.3131 seconds
+  Execution Time (CPU):   0.0457 seconds
+
+[Run 8/10] Running experiment with NO INDEX (MySQL)...
+Process 2 completed 100 queries.
+Process 1 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.3701 seconds
+  Execution Time (CPU):   0.0411 seconds
+
+[Run 9/10] Running experiment with NO INDEX (MySQL)...
+Process 1 completed 100 queries.
+Process 2 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.3768 seconds
+  Execution Time (CPU):   0.0478 seconds
+
+[Run 10/10] Running experiment with NO INDEX (MySQL)...
+Process 2 completed 100 queries.
+Process 1 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.3133 seconds
+  Execution Time (CPU):   0.0345 seconds
+
+[Run 1/10] Running experiment with INDEX (MySQL)...
+Process 2 completed 100 queries.
+Process 1 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.2851 seconds
+  Execution Time (CPU):   0.0361 seconds
+
+[Run 2/10] Running experiment with INDEX (MySQL)...
+Process 2 completed 100 queries.
+Process 1 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.2658 seconds
+  Execution Time (CPU):   0.0260 seconds
+
+[Run 3/10] Running experiment with INDEX (MySQL)...
+Process 1 completed 100 queries.
+Process 2 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.2498 seconds
+  Execution Time (CPU):   0.0253 seconds
+
+[Run 4/10] Running experiment with INDEX (MySQL)...
+Process 1 completed 100 queries.
+Process 2 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.2983 seconds
+  Execution Time (CPU):   0.0431 seconds
+
+[Run 5/10] Running experiment with INDEX (MySQL)...
+Process 1 completed 100 queries.
+Process 2 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.2818 seconds
+  Execution Time (CPU):   0.0425 seconds
+
+[Run 6/10] Running experiment with INDEX (MySQL)...
+Process 2 completed 100 queries.
+Process 1 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.2638 seconds
+  Execution Time (CPU):   0.0227 seconds
+
+[Run 7/10] Running experiment with INDEX (MySQL)...
+Process 1 completed 100 queries.
+Process 2 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.2078 seconds
+  Execution Time (CPU):   0.0269 seconds
+
+[Run 8/10] Running experiment with INDEX (MySQL)...
+Process 1 completed 100 queries.
+Process 2 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.2438 seconds
+  Execution Time (CPU):   0.0338 seconds
+
+[Run 9/10] Running experiment with INDEX (MySQL)...
+Process 1 completed 100 queries.
+Process 2 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.2692 seconds
+  Execution Time (CPU):   0.0281 seconds
+
+[Run 10/10] Running experiment with INDEX (MySQL)...
+Process 1 completed 100 queries.
+Process 2 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.2059 seconds
+  Execution Time (CPU):   0.0217 seconds

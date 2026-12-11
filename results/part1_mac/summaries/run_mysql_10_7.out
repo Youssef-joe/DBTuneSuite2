@@ -1,0 +1,82 @@
+mysql   covering_index                           run_mysql.sh           exit 0
+          non-clustered non-covering         0.0157 s
+          ordered covering                   0.0144 s
+          unordered covering                 4.7850 s
+mysql   hash_vs_btree_point                      run_mysql.sh           exit 0
+          btree_index                        0.0183 s
+          hash_index                         0.0176 s
+          no_index                           1.6532 s
+mysql   hash_vs_btree_multipoint                 run_mysql.sh           exit 0
+          btree_index                        0.0183 s
+          hash_index                         0.0190 s
+          no_index                           0.0173 s
+mysql   hash_vs_btree_range                      run_mysql.sh           exit 0
+          btree_index                        0.2279 s
+          hash_index                         2.0804 s
+          no_index                           1.8722 s
+mysql   clustered_nonclustered_noIndex/point     run_mysql.sh           exit 0
+          clustered                          0.0156 s
+          noindex                            3.2982 s
+          non-clustered                      0.0160 s
+mysql   clustered_nonclustered_noIndex/range     run_mysql.sh           exit 0
+          clustered                          0.0174 s
+          noindex                            3.2464 s
+          non-clustered                      0.0206 s
+mysql   fraction_scan_win/multipoint             run_mysql.sh           exit 0
+          noindex_10pct                      6.3244 s
+          noindex_1pct                       5.3295 s
+          noindex_20pct                      7.4118 s
+          noindex_5pct                       5.8379 s
+          non-clustered_10pct                3.0916 s
+          non-clustered_1pct                 0.6725 s
+          non-clustered_20pct                5.8058 s
+          non-clustered_5pct                 1.7536 s
+mysql   fraction_scan_win/range                  run_mysql.sh           exit 0
+          noindex_10pct                      6.3990 s
+          noindex_1pct                       4.9847 s
+          noindex_20pct                      8.3115 s
+          noindex_40pct                      12.0254 s
+          noindex_5pct                       5.6612 s
+          non-clustered_10pct                6.3819 s
+          non-clustered_1pct                 0.4581 s
+          non-clustered_20pct                8.2331 s
+          non-clustered_40pct                12.9105 s
+          non-clustered_5pct                 1.9052 s
+mysql   correlated_subquery                      run_mysql.sh           exit 0
+          Correlated Subquery                40.7655 s
+          Using Temporary Table              0.0346 s
+          Using WITH Clause                  0.0345 s
+mysql   unneeded_distinct_eliminate              run_mysql.sh           exit 0
+          With Distinct                      0.0231 s
+          Without Distinct                   0.0219 s
+mysql   retrieve_needed_columns                  run_mysql.sh           exit 0
+          All Columns                        37.2535 s
+          Needed Columns                     12.2264 s
+mysql   looping_in_stored_procedures             run_mysql.sh           exit 0
+          With Loop                          918.6468 s
+          Without Loop                       3.8954 s
+mysql   loop_with_cursor                         run_mysql.sh           exit 0
+          With cursor                        123.0485 s
+          Without cursor                     23.4470 s
+mysql   denormalization                          run_mysql.sh           exit 0
+          With Denormalization               14.2080 s
+          Without Denormalization            26.3325 s
+mysql   Aggregate_Maintenance_triggers /mysql    run_mysql.sh           exit 0
+          with_trigger_store                 0.0160 s
+          with_trigger_vendor                0.0161 s
+          without_trigger_store              0.0689 s
+          without_trigger_vendor             0.0871 s
+mysql   vertical_partition_scan                  run_mysql_small.sh     exit 0
+          SELECT * FROM account;             10.2064 s
+mysql   vertical_partition_scan                  run_mysql_big.sh       exit 0
+          SELECT * FROM account;             102.2878 s
+mysql   vertical_partition_point                 run_mysql_small.sh     exit 0
+           balance FROM account where id = 77237; 0.0231 s
+           balance FROM account where id = 91989; 0.0268 s
+           balance FROM account1 where id = 77237; 0.0222 s
+           balance FROM account1 where id = 91989; 0.0255 s
+mysql   vertical_partition_point                 run_mysql_big.sh       exit 0
+           balance FROM account where id = 77237; 0.0210 s
+           balance FROM account where id = 91989; 0.0254 s
+           balance FROM account1 where id = 77237; 0.0229 s
+           balance FROM account1 where id = 91989; 0.0270 s

@@ -1,0 +1,15 @@
+python  bulk_loading_data                        duckdb/path.py               exit 0
+          Results for COPY FROM (LOAD DATA):
+            Response Times: [0.21029090881347656, 0.2620842456817627, 0.17799592018127441, 0.24214506149291992, 0.17563104629516602, 0.249100923538208, 0.1743092536926269
+          Results for batch insert (batch_size=100):
+            Response Times: [120.67326402664185, 122.56979393959045, 122.52760982513428, 124.89421010017395, 122.8451521396637, 130.84896397590637, 128.70481514930725, 12
+python  bulk_loading_data                        duckdb/batch.py              exit 1
+          Traceback (most recent call last):
+          OSError: [Errno 7] Argument list too long: 'rm'
+          Real Time: 161.131025s
+          Real Time: 170.681645s
+          Real Time: 173.686151s
+          Real Time: 186.679511s
+          Real Time: 181.453612s
+          Real Time: 177.913029s
+ALL DONE

@@ -1,0 +1,19 @@
+python  index_on_small_table                     update/mysql/small_2process.py exit 0
+          clustered                          0.1733 s
+          nonclustered                       0.1760 s
+          scan                               0.3125 s
+python  index_on_small_table                     update/mysql/big_10process.py exit 0
+          clustered                          0.2890 s
+          nonclustered                       0.2925 s
+          scan                               6.6899 s
+python  index_on_small_table                     search/mysql/small_2process.py exit 0
+          nonclustered                       0.1542 s
+          scan                               0.1641 s
+python  index_on_small_table                     search/mysql/big_10process.py exit 0
+          clustered                          0.2607 s
+          nonclustered                       0.2619 s
+          scan                               0.5144 s
+python  bulk_loading_data                        mysql/run_path_direct_small.py exit 0
+python  bulk_loading_data                        mysql/run_batch_small.py     exit 0
+python  bulk_loading_data                        mysql/run_path_direct_big.py exit 0
+python  bulk_loading_data                        mysql/run_batch_big.py       exit 0

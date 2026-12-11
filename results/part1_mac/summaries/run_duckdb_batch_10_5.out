@@ -1,0 +1,8 @@
+python  bulk_loading_data                        duckdb/batch.py              exit 0
+          Real Time: 191.825722s
+          Real Time: 215.18844s
+          Real Time: 193.414731s
+          Real Time: 174.251164s
+          Real Time: 175.76791s
+          Real Time: 187.281611s
+ALL DONE

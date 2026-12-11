@@ -1,0 +1,19 @@
+python  index_on_small_table                     update/postgres/small_2process.py exit 0
+          clustered                          3.7990 s
+          nonclustered                       5.0072 s
+          scan                               6.2329 s
+python  index_on_small_table                     update/postgres/big_10process.sh exit 0
+          clustered                          5.0574 s
+          nonclustered                       5.3450 s
+          scan                               6.6544 s
+python  index_on_small_table                     search/postgres/small_2prcoess.py exit 0
+          nonclustered                       0.1623 s
+          scan                               0.3449 s
+python  index_on_small_table                     search/postgres/big_10process.py exit 0
+          clustered                          0.2850 s
+          nonclustered                       0.2967 s
+          scan                               0.4297 s
+python  bulk_loading_data                        postgres/run_direct_path_small.py exit 0
+python  bulk_loading_data                        postgres/run_batch_small.py  exit 0
+python  bulk_loading_data                        postgres/run_direct_path_big.py exit 0
+python  bulk_loading_data                        postgres/run_batch_big.py    exit 0

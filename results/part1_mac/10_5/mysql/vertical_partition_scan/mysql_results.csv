@@ -1,0 +1,45 @@
+dbms,label,iteration,execution_time,response_time
+mysql,SELECT * FROM account;,1,9.532000,9.761000
+mysql,SELECT * FROM account;,2,9.543000,9.767000
+mysql,SELECT * FROM account;,3,9.558000,9.796000
+mysql,SELECT * FROM account;,4,9.480000,9.718000
+mysql,SELECT * FROM account;,5,9.411000,9.621000
+mysql,SELECT * FROM account;,6,9.425000,9.656000
+mysql,SELECT * FROM account;,7,9.563000,9.797000
+mysql,SELECT * FROM account;,8,9.453000,9.684000
+mysql,SELECT * FROM account;,9,9.480000,9.689000
+mysql,SELECT * FROM account;,10,9.478000,9.694000
+mysql,SELECT * FROM account;,11,9.497000,9.734000
+mysql,SELECT id, balance FROM account;,1,0.075000,0.294000
+mysql,SELECT id, balance FROM account;,2,0.083000,0.339000
+mysql,SELECT id, balance FROM account;,3,0.076000,0.292000
+mysql,SELECT id, balance FROM account;,4,0.075000,0.309000
+mysql,SELECT id, balance FROM account;,5,0.077000,0.310000
+mysql,SELECT id, balance FROM account;,6,0.072000,0.291000
+mysql,SELECT id, balance FROM account;,7,0.072000,0.295000
+mysql,SELECT id, balance FROM account;,8,0.074000,0.307000
+mysql,SELECT id, balance FROM account;,9,0.074000,0.301000
+mysql,SELECT id, balance FROM account;,10,0.074000,0.302000
+mysql,SELECT id, balance FROM account;,11,0.072000,0.298000
+mysql,Select account1.id, balance, homeaddress from account1, account2 where account1.id = account2.id;,1,9.531000,9.896000
+mysql,Select account1.id, balance, homeaddress from account1, account2 where account1.id = account2.id;,2,9.612000,9.977000
+mysql,Select account1.id, balance, homeaddress from account1, account2 where account1.id = account2.id;,3,9.439000,9.790000
+mysql,Select account1.id, balance, homeaddress from account1, account2 where account1.id = account2.id;,4,9.513000,9.872000
+mysql,Select account1.id, balance, homeaddress from account1, account2 where account1.id = account2.id;,5,9.564000,9.908000
+mysql,Select account1.id, balance, homeaddress from account1, account2 where account1.id = account2.id;,6,9.506000,9.855000
+mysql,Select account1.id, balance, homeaddress from account1, account2 where account1.id = account2.id;,7,9.491000,9.854000
+mysql,Select account1.id, balance, homeaddress from account1, account2 where account1.id = account2.id;,8,9.478000,9.827000
+mysql,Select account1.id, balance, homeaddress from account1, account2 where account1.id = account2.id;,9,9.430000,9.780000
+mysql,Select account1.id, balance, homeaddress from account1, account2 where account1.id = account2.id;,10,9.547000,9.907000
+mysql,Select account1.id, balance, homeaddress from account1, account2 where account1.id = account2.id;,11,9.468000,9.833000
+mysql,SELECT id, balance FROM account1;,1,0.074000,0.120000
+mysql,SELECT id, balance FROM account1;,2,0.078000,0.118000
+mysql,SELECT id, balance FROM account1;,3,0.076000,0.122000
+mysql,SELECT id, balance FROM account1;,4,0.074000,0.117000
+mysql,SELECT id, balance FROM account1;,5,0.072000,0.114000
+mysql,SELECT id, balance FROM account1;,6,0.072000,0.115000
+mysql,SELECT id, balance FROM account1;,7,0.071000,0.113000
+mysql,SELECT id, balance FROM account1;,8,0.075000,0.115000
+mysql,SELECT id, balance FROM account1;,9,0.071000,0.110000
+mysql,SELECT id, balance FROM account1;,10,0.073000,0.111000
+mysql,SELECT id, balance FROM account1;,11,0.072000,0.111000
