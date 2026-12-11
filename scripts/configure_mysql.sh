@@ -1,9 +1,14 @@
 #!/bin/bash
 TIMEFORMAT='%R %U %S'
-MYSQL_USER="root"
-MYSQL_PASSWORD="pwd"
-MYSQL_HOST="localhost"
-MYSQL_PORT=3306
+MYSQL_USER="${MYSQL_USER:-root}"
+MYSQL_PASSWORD="${MYSQL_PASSWORD-pwd}"
+MYSQL_HOST="${MYSQL_HOST:-localhost}"
+MYSQL_PORT="${MYSQL_PORT:-3306}"
+# DBTuneSuite2: connection settings from the environment (same variables as base_mysql.sh); a socket,
+# when MYSQL_SOCKET is set, is used instead of host and port, and an empty password is not passed.
+MYSQL_CONN=(-u "$MYSQL_USER")
+[[ -n "$MYSQL_PASSWORD" ]] && MYSQL_CONN+=(-p"$MYSQL_PASSWORD")
+if [[ -n "${MYSQL_SOCKET:-}" ]]; then MYSQL_CONN+=(-S "$MYSQL_SOCKET"); else MYSQL_CONN+=(-h "$MYSQL_HOST" -P "$MYSQL_PORT"); fi
 MYSQL_DATABASE="$1"
 QUERY="$2"
 # MySQL has no DROP INDEX IF EXISTS / CREATE INDEX IF NOT EXISTS (MariaDB does).
@@ -18,8 +23,7 @@ QUERY=$(printf '%s' "$QUERY" | perl -0pe '
 ')
 echo "MYSQL QUERY STARTED"
        "${MYSQL_BIN:-/data/aa10733/mysql/bin/mysql}" \
-      -u "$MYSQL_USER" -p"$MYSQL_PASSWORD" \
-      -h "$MYSQL_HOST" -P "$MYSQL_PORT" "$MYSQL_DATABASE" -e "$QUERY"
+      "${MYSQL_CONN[@]}" "$MYSQL_DATABASE" -e "$QUERY"
 
       if [ $? -ne 0 ]; then
         echo "Error: Connection to MySQL server failed."

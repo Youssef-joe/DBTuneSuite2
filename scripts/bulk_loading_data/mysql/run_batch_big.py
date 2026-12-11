@@ -76,7 +76,7 @@ for batch_size in BATCH_SIZES:
 
     # Clean previous batch files and split anew
     subprocess.run(["rm", "-f"] + list(map(str, Path(TEMP_DIR).glob("batch_*"))))
-    subprocess.run(["split", "-l", str(batch_size), DATA_FILE, f"{TEMP_DIR}/batch_"], check=True)
+    subprocess.run(["split", "-a", "5", "-l", str(batch_size), DATA_FILE, f"{TEMP_DIR}/batch_"], check=True)
 
     for run in range(1, RUNS_PER_BATCH + 1):
         print(f"Run #{run} with batch size {batch_size}")

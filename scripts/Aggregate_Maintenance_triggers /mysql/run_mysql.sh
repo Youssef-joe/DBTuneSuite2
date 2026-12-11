@@ -19,14 +19,18 @@ mkdir -p "$(dirname "$query_output_csv")"
 rm -f "$query_output_csv"
 
 # --- Capture initial max ordernum before all experiments (for restoration) ---
-MYSQL_USER="root"        # keep in sync with scripts/configure_mysql.sh
-MYSQL_PASSWORD="pwd"
-MYSQL_HOST="localhost"
-MYSQL_PORT=3306          # change if your MySQL is on a different port
+MYSQL_USER="${MYSQL_USER:-root}"        # keep in sync with scripts/configure_mysql.sh
+MYSQL_PASSWORD="${MYSQL_PASSWORD-pwd}"
+MYSQL_HOST="${MYSQL_HOST:-localhost}"
+MYSQL_PORT="${MYSQL_PORT:-3306}"          # change if your MySQL is on a different port
+# DBTuneSuite2: connection settings from the environment (same variables as base_mysql.sh); a socket,
+# when MYSQL_SOCKET is set, is used instead of host and port, and an empty password is not passed.
+MYSQL_CONN=(-u "$MYSQL_USER")
+[[ -n "$MYSQL_PASSWORD" ]] && MYSQL_CONN+=(-p"$MYSQL_PASSWORD")
+if [[ -n "${MYSQL_SOCKET:-}" ]]; then MYSQL_CONN+=(-S "$MYSQL_SOCKET"); else MYSQL_CONN+=(-h "$MYSQL_HOST" -P "$MYSQL_PORT"); fi
 
 initial_max_ordernum=$(
-  mysql -u "$MYSQL_USER" -p"$MYSQL_PASSWORD" \
-    -h "$MYSQL_HOST" -P "$MYSQL_PORT" -N -D "$database_name" \
+  "${MYSQL_BIN:-mysql}" "${MYSQL_CONN[@]}" -N -D "$database_name" \
     -e "SELECT COALESCE(MAX(ordernum), 0) FROM orders;" \
   || echo 0
 )

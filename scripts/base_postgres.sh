@@ -8,9 +8,10 @@ set -euo pipefail
 TIMEFORMAT='%R %U %S'
 
 # --- PostgreSQL Connection settings ---
-PGUSER="tw3090"
-PGHOST="localhost"
-PGPORT=10001
+PGUSER="${PGUSER:-tw3090}"
+PGHOST="${PGHOST:-localhost}"
+PGPORT="${PGPORT:-10001}"
+PSQL_BIN="${PSQL_BIN:-/usr/bin/psql}"
 # --------------------------------------
 
 PG_DB="$1"         # PostgreSQL database name
@@ -62,7 +63,7 @@ for i in $(seq 1 11); do
   CURRENT_QUERY="${CURRENT_QUERY//\{v2\}/$value2}"
 
   # Time the execution
-  { time /usr/bin/psql \
+  { time "$PSQL_BIN" \
       -U "$PGUSER" \
       -h "$PGHOST" \
       -p "$PGPORT" \

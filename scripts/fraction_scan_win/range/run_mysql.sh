@@ -17,11 +17,15 @@ echo "dbms,label,iteration,execution_time,response_time" > "$output_csv"
 
 MYSQL_USER="${MYSQL_USER:-username}"    # should match base_mysql.sh
 MYSQL_PASSWORD="${MYSQL_PASSWORD:-}"
-MYSQL_HOST="localhost"
-MYSQL_PORT=3306
+MYSQL_HOST="${MYSQL_HOST:-localhost}"
+MYSQL_PORT="${MYSQL_PORT:-3306}"
+# DBTuneSuite2: connection settings from the environment (same variables as base_mysql.sh); a socket,
+# when MYSQL_SOCKET is set, is used instead of host and port, and an empty password is not passed.
+MYSQL_CONN=(-u "$MYSQL_USER")
+[[ -n "$MYSQL_PASSWORD" ]] && MYSQL_CONN+=(-p"$MYSQL_PASSWORD")
+if [[ -n "${MYSQL_SOCKET:-}" ]]; then MYSQL_CONN+=(-S "$MYSQL_SOCKET"); else MYSQL_CONN+=(-h "$MYSQL_HOST" -P "$MYSQL_PORT"); fi
 
-max_value=$(mysql -u "$MYSQL_USER" -p"$MYSQL_PASSWORD" \
-  -h "$MYSQL_HOST" -P "$MYSQL_PORT" -N -D "$database_name" \
+max_value=$("${MYSQL_BIN:-mysql}" "${MYSQL_CONN[@]}" -N -D "$database_name" \
   -e "SELECT COALESCE(MAX(hundreds2), 0) FROM employee;" | tail -n 1)
 
 if [[ -z "$max_value" || "$max_value" -le 100 ]]; then

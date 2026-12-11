@@ -4,13 +4,16 @@ from pathlib import Path
 import psycopg2
 
 # ==== Config (PostgreSQL) ====
-PG_USER = "aa10733"
+# DBTuneSuite2: optional overrides from the environment (PGHOST, PGPORT, PGUSER; password via PGPASSWORD/.pgpass)
+import os as _os
+PG_USER = _os.environ.get("PGUSER", "aa10733")
 PG_DATABASE = "TPC_H1"
-PG_HOST = "localhost"
-PG_PORT = 10000
+PG_HOST = _os.environ.get("PGHOST", "localhost")
+PG_PORT = int(_os.environ.get("PGPORT", 10000))
 
 # Path to your data and batching
-DATA_FILE = "/data/aa10733/database1/lineitem.tbl"
+DATA_FILE = _os.environ.get("BULK_LINEITEM_SMALL", "/data/aa10733/database1/lineitem.tbl")
+EXPECTED_TOTAL_ROWS = sum(1 for _ in open(DATA_FILE)) if _os.path.exists(DATA_FILE) else 120515  # rows in the data file
 TEMP_DIR = "./batches"
 BATCH_SIZES = [100, 1000, 10000, 50000, 100000]
 RUNS_PER_BATCH = 10
@@ -47,7 +50,7 @@ def count_lines(path, nonempty=False):
 def copy_batch(cur, batch_path):
     copy_sql = f"""
         COPY lineitem {LINEITEM_COLUMNS}
-        FROM '{'/data/aa10733/'+batch_path}' DELIMITER '|';
+        FROM '{_os.path.abspath(batch_path)}' DELIMITER '|';
     """
     try:
         cur.execute(copy_sql)
@@ -59,7 +62,7 @@ for batch_size in BATCH_SIZES:
     print(f"=== Testing with BATCH_SIZE={batch_size} ===")
 
     subprocess.run(["rm", "-f"] + list(map(str, Path(TEMP_DIR).glob("batch_*"))))
-    subprocess.run(["split", "-l", str(batch_size), DATA_FILE, f"{TEMP_DIR}/batch_"], check=True)
+    subprocess.run(["split", "-a", "5", "-l", str(batch_size), DATA_FILE, f"{TEMP_DIR}/batch_"], check=True)
 
     for run in range(1, RUNS_PER_BATCH + 1):
         print(f"Run #{run} with batch size {batch_size}")
@@ -89,4 +92,4 @@ for batch_size in BATCH_SIZES:
         real_time = round(end_time - start_time, 6)
         cpu_time = round(cpu_end - cpu_start, 6)
 
-        print(f"{cpu_time} {real_time} {'OK' if actual_count==120515 else 'MISMATCH'}")
+        print(f"{cpu_time} {real_time} {'OK' if actual_count==EXPECTED_TOTAL_ROWS else 'MISMATCH'}")

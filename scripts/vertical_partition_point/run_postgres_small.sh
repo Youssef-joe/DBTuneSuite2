@@ -1,3 +1,5 @@
+#!/bin/bash
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 output_file="$SCRIPT_DIR/../results/postgres_small_vp_point.txt"
 database_name="generated1" #change name
 

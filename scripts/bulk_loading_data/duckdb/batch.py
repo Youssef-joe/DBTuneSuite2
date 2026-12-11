@@ -23,8 +23,9 @@ for batch_size in BATCH_SIZES:
     print(f"=== Testing with BATCH_SIZE={batch_size} ===")
 
     # Split original file
-    subprocess.run(["rm", "-f"] + list(Path(TEMP_DIR).glob("batch_*")))
-    subprocess.run(["split", "-l", str(batch_size), DATA_FILE, f"{TEMP_DIR}/batch_"])
+    for f in Path(TEMP_DIR).glob("batch_*"):  # one by one: "rm" with ~10^5 names exceeds macOS's argument limit
+        f.unlink()
+    subprocess.run(["split", "-a", "5", "-l", str(batch_size), DATA_FILE, f"{TEMP_DIR}/batch_"])
 
     for run in range(1, RUNS_PER_BATCH + 1):
         print(f"Run #{run} with batch size {batch_size}")

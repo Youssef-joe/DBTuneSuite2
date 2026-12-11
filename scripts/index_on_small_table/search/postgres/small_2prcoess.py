@@ -14,12 +14,19 @@ POSTGRES_DB_PARAMS = {
     "dbname": "employees_small",  # change DB name if needed
 }
 
+# --- DBTuneSuite2: optional overrides from the environment (PGHOST, PGPORT, PGUSER, PGPASSWORD) ---
+import os as _os
+POSTGRES_DB_PARAMS["host"] = _os.environ.get("PGHOST", POSTGRES_DB_PARAMS["host"])
+POSTGRES_DB_PARAMS["port"] = int(_os.environ.get("PGPORT", POSTGRES_DB_PARAMS["port"]))
+POSTGRES_DB_PARAMS["user"] = _os.environ.get("PGUSER", POSTGRES_DB_PARAMS["user"])
+POSTGRES_DB_PARAMS["password"] = _os.environ.get("PGPASSWORD", POSTGRES_DB_PARAMS["password"])
+
 random.seed(42)
 
-CSV_FILE = "/data/tw3090/employee/employeesindex_small.csv"  # Path to your CSV file
+CSV_FILE = _os.path.join(_os.environ.get("SMALLTABLE_DATA_DIR", "/data/tw3090/employee"), "employeesindex_small.csv")  # Path to your CSV file
 
 # Results CSV (change path/name if needed)
-ROOT_DIR = Path(__file__).resolve().parents[5]  # repo root
+ROOT_DIR = Path(__file__).resolve().parents[4]  # repo root (scripts/index_on_small_table/<op>/postgres/x.py)
 RESULTS_DIR = ROOT_DIR / "results"
 RESULTS_DIR.mkdir(parents=True, exist_ok=True)
 RESULTS_CSV = RESULTS_DIR / "postgres_index_small_search_2process.csv"

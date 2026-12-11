@@ -12,11 +12,11 @@ output_csv="$SCRIPT_DIR/../../results/postgres_big_fraction_scan_win_range.csv" 
 mkdir -p "$(dirname "$output_csv")"
 echo "dbms,label,iteration,execution_time,response_time" > "$output_csv"
 
-PGUSER="username"       # should match base_postgres.sh
-PGHOST="localhost"
-PGPORT=5432
+PGUSER="${PGUSER:-username}"       # should match base_postgres.sh
+PGHOST="${PGHOST:-localhost}"
+PGPORT="${PGPORT:-5432}"
 
-max_value=$(psql -U "$PGUSER" -h "$PGHOST" -p "$PGPORT" -d "$database_name" -t -A \
+max_value=$("${PSQL_BIN:-psql}" -U "$PGUSER" -h "$PGHOST" -p "$PGPORT" -d "$database_name" -t -A \
   -c "SELECT COALESCE(MAX(hundreds2), 0) FROM employee;" 2>/dev/null | tail -n 1)
 
 if [[ -z "$max_value" || "$max_value" -le 100 ]]; then

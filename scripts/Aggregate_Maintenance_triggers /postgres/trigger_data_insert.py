@@ -15,6 +15,12 @@ POSTGRES_CONFIG = {
     "password": "pwd",      # change to your Postgres password
     "dbname": "store_new_10_5",
 }
+# Optional overrides from the environment (PGHOST, PGPORT, PGUSER, PGPASSWORD).
+import os
+POSTGRES_CONFIG["host"] = os.environ.get("PGHOST", POSTGRES_CONFIG["host"])
+POSTGRES_CONFIG["port"] = int(os.environ.get("PGPORT", POSTGRES_CONFIG["port"]))
+POSTGRES_CONFIG["user"] = os.environ.get("PGUSER", POSTGRES_CONFIG["user"])
+POSTGRES_CONFIG["password"] = os.environ.get("PGPASSWORD", POSTGRES_CONFIG["password"])
 
 # Default path to the CSV file with order rows (adjust if needed)
 DEFAULT_TBL_FILE_PATH = "/data/tw3090/store/triggers_input.csv"

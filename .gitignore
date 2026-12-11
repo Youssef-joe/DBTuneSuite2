@@ -2,3 +2,16 @@ __pycache__/
 *.pyc
 .DS_Store
 scripts/dbt2/logs/
+# per-run scratch output of the experiment scripts (archived copies are under results/part1_mac)
+scripts/*/results/
+scripts/*/*/results/
+scripts/Aggregate_Maintenance_triggers */results/
+scripts/results/
+scripts/bulk_loading_data/*/batches/
+scripts/vertical_partition_point/duckdb_output.txt
+scripts/vertical_partition_scan/postgres_time_output.log
+scripts/**/mysql_time_output.log
+results/*_index_small_*.csv
+!scripts/caracal/sql/results/
+!scripts/l/results/
+!scripts/caracal/results/

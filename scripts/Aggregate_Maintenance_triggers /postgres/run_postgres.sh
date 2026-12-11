@@ -8,7 +8,7 @@ set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
 database_name="store_new_10_5"  # change if needed
-tbl_file_path="/data/tw3090/store/triggers_input.csv"  # change if needed
+tbl_file_path="${TRIGGER_INPUT:-/data/tw3090/store/triggers_input.csv}"  # change if needed
 
 # CSV for query timings (all base_postgres.sh runs)
 query_output_csv="$SCRIPT_DIR/../results/postgres_aggregate_triggers_queries.csv"  # change if needed
@@ -19,13 +19,13 @@ mkdir -p "$(dirname "$query_output_csv")"
 rm -f "$query_output_csv"
 
 # --- Capture initial max ordernum before all experiments (for restoration) ---
-PG_USER="postgres"      # change if needed
-PG_PASSWORD="pwd"       # change if needed
-PG_HOST="localhost"
-PG_PORT=5432            # change if your Postgres is on a different port
+PG_USER="${PGUSER:-postgres}"      # change if needed
+PG_PASSWORD="${PGPASSWORD:-pwd}"       # change if needed
+PG_HOST="${PGHOST:-localhost}"
+PG_PORT="${PGPORT:-5432}"            # change if your Postgres is on a different port
 
 initial_max_ordernum=$(
-  PGPASSWORD="$PG_PASSWORD" psql \
+  PGPASSWORD="$PG_PASSWORD" "${PSQL_BIN:-psql}" \
     -U "$PG_USER" \
     -h "$PG_HOST" \
     -p "$PG_PORT" \
@@ -44,7 +44,7 @@ echo "=== Aggregate Maintenance experiment on PostgreSQL ==="
 echo ">>> Setting up triggers (WITH triggers)..."
 
 # NOTE: CREATE INDEX IF NOT EXISTS is supported on PostgreSQL 9.5+.
-read -r -d '' TRIGGER_SQL <<'SQL'
+read -r -d '' TRIGGER_SQL <<'SQL' || true  # read -d '' returns 1 at end of input
 CREATE INDEX IF NOT EXISTS i_item ON item(itemnum);
 
 -- Function to maintain vendorOutstanding
@@ -137,7 +137,7 @@ bash "$SCRIPT_DIR/../../configure_postgres.sh" \
 
 echo ">>> Dropping triggers and functions (WITHOUT triggers)..."
 
-read -r -d '' DROP_TRIGGERS_SQL <<'SQL'
+read -r -d '' DROP_TRIGGERS_SQL <<'SQL' || true  # read -d '' returns 1 at end of input
 DROP TRIGGER IF EXISTS updateVendorOutstanding ON orders;
 DROP TRIGGER IF EXISTS updateStoreOutstanding ON orders;
 DROP FUNCTION IF EXISTS update_vendor_outstanding();
