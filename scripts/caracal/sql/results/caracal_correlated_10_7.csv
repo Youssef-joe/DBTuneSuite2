@@ -1,0 +1,34 @@
+dbms,label,iteration,execution_time,response_time
+caracal,Correlated,1,6.762723,6.762968
+caracal,Correlated,2,6.849704,6.850353
+caracal,Correlated,3,6.909037,6.910471
+caracal,Correlated,4,6.942719,6.943095
+caracal,Correlated,5,6.947715,6.948276
+caracal,Correlated,6,7.000756,7.000512
+caracal,Correlated,7,7.017673,7.018877
+caracal,Correlated,8,7.019700,7.019688
+caracal,Correlated,9,7.023664,7.024191
+caracal,Correlated,10,7.028692,7.028769
+caracal,Correlated,11,7.071648,7.071836
+caracal,Join with derived table,1,0.007000,0.006671
+caracal,Join with derived table,2,0.006000,0.006417
+caracal,Join with derived table,3,0.006000,0.006247
+caracal,Join with derived table,4,0.007000,0.006303
+caracal,Join with derived table,5,0.006001,0.006275
+caracal,Join with derived table,6,0.006000,0.006260
+caracal,Join with derived table,7,0.007000,0.006274
+caracal,Join with derived table,8,0.005999,0.006230
+caracal,Join with derived table,9,0.006000,0.006264
+caracal,Join with derived table,10,0.006000,0.006323
+caracal,Join with derived table,11,0.007000,0.006267
+caracal,WITH clause,1,0.006000,0.006258
+caracal,WITH clause,2,0.006000,0.006267
+caracal,WITH clause,3,0.007001,0.006216
+caracal,WITH clause,4,0.006000,0.006258
+caracal,WITH clause,5,0.006000,0.006328
+caracal,WITH clause,6,0.006000,0.006318
+caracal,WITH clause,7,0.007000,0.006285
+caracal,WITH clause,8,0.006000,0.006252
+caracal,WITH clause,9,0.006006,0.006290
+caracal,WITH clause,10,0.006995,0.006268
+caracal,WITH clause,11,0.005999,0.006246

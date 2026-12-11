@@ -1,0 +1,23 @@
+dbms,label,iteration,execution_time,response_time
+caracal,All Columns,1,0.096000,0.096260
+caracal,All Columns,2,0.102996,0.102581
+caracal,All Columns,3,0.132979,0.133416
+caracal,All Columns,4,0.098979,0.098096
+caracal,All Columns,5,0.096988,0.097406
+caracal,All Columns,6,0.096000,0.096449
+caracal,All Columns,7,0.096996,0.096902
+caracal,All Columns,8,0.096994,0.097080
+caracal,All Columns,9,0.096995,0.096757
+caracal,All Columns,10,0.098000,0.097455
+caracal,All Columns,11,0.096996,0.097223
+caracal,Needed Columns,1,0.022001,0.021843
+caracal,Needed Columns,2,0.022000,0.022189
+caracal,Needed Columns,3,0.022993,0.022597
+caracal,Needed Columns,4,0.022001,0.022195
+caracal,Needed Columns,5,0.022000,0.022192
+caracal,Needed Columns,6,0.022000,0.022060
+caracal,Needed Columns,7,0.023000,0.022718
+caracal,Needed Columns,8,0.022000,0.021981
+caracal,Needed Columns,9,0.022000,0.022060
+caracal,Needed Columns,10,0.022000,0.022039
+caracal,Needed Columns,11,0.023000,0.022688

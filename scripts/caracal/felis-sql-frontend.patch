@@ -1,0 +1,889 @@
+diff --git a/SConstruct b/SConstruct
+index f1adb06..934cbc2 100644
+--- a/SConstruct
++++ b/SConstruct
+@@ -59,6 +59,10 @@ ycsb_srcs = [
+     'benchmark/ycsb/ycsb_workload.cc',
+ ]
+ 
++dbtune_srcs = [
++    'benchmark/dbtune/dbtune.cc',
++]
++
+ db_headers = [
+     'console.h', 'felis_probes.h', 'epoch.h', 'routine_sched.h', 'gc.h', 'index.h', 'index_common.h',
+     'log.h', 'mem.h', 'module.h', 'opts.h', 'node_config.h', 'probe_utils.h', 'piece.h', 'piece_cc.h',
+@@ -209,13 +213,18 @@ print('sconstruct: using %d number of parallel jobs' % GetOption('num_jobs'))
+ 
+ tpcc = build.StaticLibrary(target=build_conf + '/tpcc', source=[build_src(s) for s in tpcc_srcs])
+ ycsb = build.StaticLibrary(target=build_conf + '/ycsb', source=[build_src(s) for s in ycsb_srcs])
++# SQLite (amalgamation) for the dbtune SQL front end: plain -O2, without -ffast-math or LTO.
++sqlite_env = env.Clone()
++sqlite_env.Append(CCFLAGS=['-O2'], CPPDEFINES=['SQLITE_THREADSAFE=0', 'SQLITE_OMIT_LOAD_EXTENSION', 'SQLITE_DEFAULT_MEMSTATUS=0'])
++sqlite_obj = sqlite_env.Object(build_conf + '/benchmark/dbtune/sqlite/sqlite3.o', 'benchmark/dbtune/sqlite/sqlite3.c')
++dbtune = build.StaticLibrary(target=build_conf + '/dbtune', source=[build_src(s) for s in dbtune_srcs] + [sqlite_obj])
+ 
+ full_srcs = [build_src(s) for s in db_srcs + ['main.cc', 'module.cc']]
+ full_srcs += [
+     build.Object(build_src(s), CXXFLAGS=['-include', 'masstree/build/config.h', '-Wno-deprecated-declarations'] + build['CXXFLAGS'])
+     for s in masstree_srcs
+ ]
+-full_srcs += env.Command('-Wl,--whole-archive', [], '') + [tpcc, ycsb] + env.Command('-Wl,--no-whole-archive', [], '')
++full_srcs += env.Command('-Wl,--whole-archive', [], '') + [tpcc, ycsb, dbtune] + env.Command('-Wl,--no-whole-archive', [], '')
+ 
+ build.Program(target=build_conf + '/db', source=full_srcs)
+ 
+diff --git a/benchmark/dbtune/dbtune.cc b/benchmark/dbtune/dbtune.cc
+new file mode 100644
+index 0000000..276045a
+--- /dev/null
++++ b/benchmark/dbtune/dbtune.cc
+@@ -0,0 +1,831 @@
++// DBTuneSuite 2: a SQL front end for Caracal (workload "dbtune").
++//
++// Loads the first paper's tables from CSV files into Caracal tables (Masstree primary-key
++// index, one VHandle per row, rows encoded as tagged fields), then runs SQL queries over them
++// with SQLite's executor through a virtual-table module. Primary-key equality and range
++// predicates are pushed down to Caracal's index (Search / IndexSearchIterator); every other
++// predicate is evaluated by SQLite after a full scan of the table's rows.
++//
++// Reads are single-user and run on a quiescent database after loading (no epochs run), so they
++// measure query processing over Caracal's storage, not its concurrency control.
++//
++// Options:
++//   -XDbtuneSpec<file>     tables to load (see below)
++//   -XDbtuneQueries<file>  queries to time: blocks that start with a line "-- label: <name>"
++//                          followed by one or more SQL statements; {v1} and {v2} are replaced
++//                          as in the first paper's base scripts (v1 = 800 + run - 1, v2 = v1 + 1000)
++//   -XDbtuneOut<file>      CSV to append "caracal,label,iteration,execution_time,response_time"
++//   -XDbtuneRuns<n>        runs per block (default 11; the first is dropped in the analysis)
++//
++// Spec file, one table per line, fields separated by '|' ('#' starts a comment):
++//   TABLE|<name>|<csv file>|<separator, or "tab" or "pipe">|<header lines to skip>|<primary key>|<col:TYPE,...>
++//   DERIVED|<name>|<primary key>|<col:TYPE,...>|<SELECT over tables declared above>
++// TYPE is INT, REAL or TEXT. <primary key> is a comma-separated list of columns, optionally
++// ending in "_rowid" (a hidden load sequence number, for keys that are not unique), or just
++// "_rowid" for a table without a key (then every query on it is a scan).
++
++#include <cmath>
++#include <cstdio>
++#include <cstring>
++#include <ctime>
++#include <fstream>
++#include <sstream>
++#include <string>
++#include <vector>
++#include <sys/resource.h>
++#include <unistd.h>
++
++#include "module.h"
++#include "opts.h"
++#include "log.h"
++#include "epoch.h"
++#include "index.h"
++#include "masstree_index_impl.h"
++#include "vhandle.h"
++#include "varstr.h"
++#include "mem.h"
++#include "gopp/gopp.h"
++
++#include "sqlite/sqlite3.h"
++
++namespace dbtune {
++
++using felis::VHandle;
++using felis::VarStr;
++using felis::VarStrView;
++
++enum ColType : uint8_t { kInt, kReal, kText };
++enum Tag : uint8_t { kNull = 0, kTagInt = 1, kTagReal = 2, kTagText = 3 };
++
++struct Column {
++  std::string name;
++  ColType type;
++};
++
++struct TableDef {
++  std::string name;
++  std::vector<Column> cols;
++  std::vector<int> pk;      // column indexes of the primary key, in order
++  bool rowid_suffix = false;
++  felis::MasstreeIndex *index = nullptr;
++  std::vector<VHandle *> rows;  // every row, in load order (full scans)
++  uint64_t next_rowid = 0;
++};
++
++static std::vector<TableDef *> g_tables;
++static int g_nr_threads = 1;
++
++static TableDef *FindTable(const std::string &name)
++{
++  for (auto t: g_tables)
++    if (strcasecmp(t->name.c_str(), name.c_str()) == 0) return t;
++  return nullptr;
++}
++
++static std::vector<std::string> Split(const std::string &s, char sep)
++{
++  std::vector<std::string> out;
++  std::string cur;
++  for (char c: s) {
++    if (c == sep) { out.push_back(cur); cur.clear(); } else cur.push_back(c);
++  }
++  out.push_back(cur);
++  return out;
++}
++
++static std::string Trim(const std::string &s)
++{
++  size_t b = s.find_first_not_of(" \t\r\n"), e = s.find_last_not_of(" \t\r\n");
++  return b == std::string::npos ? "" : s.substr(b, e - b + 1);
++}
++
++// CSV fields, with double quotes around a field and "" inside it.
++static void SplitCsv(const std::string &line, char sep, std::vector<std::string> &out)
++{
++  out.clear();
++  std::string cur;
++  bool quoted = false;
++  for (size_t i = 0; i < line.size(); i++) {
++    char c = line[i];
++    if (quoted) {
++      if (c == '"' && i + 1 < line.size() && line[i + 1] == '"') { cur.push_back('"'); i++; }
++      else if (c == '"') quoted = false;
++      else cur.push_back(c);
++    } else if (c == '"' && cur.empty()) {
++      quoted = true;
++    } else if (c == sep) {
++      out.push_back(cur); cur.clear();
++    } else if (c != '\r') {
++      cur.push_back(c);
++    }
++  }
++  out.push_back(cur);
++}
++
++// ---------------------------------------------------------------- encoding
++
++// A field value as SQLite sees it.
++struct Value {
++  Tag tag = kNull;
++  int64_t i = 0;
++  double r = 0;
++  std::string s;
++};
++
++static Value ParseField(const std::string &f, ColType t)
++{
++  Value v;
++  if (f.empty() || f == "NULL" || f == "\\N") return v;
++  switch (t) {
++    case kInt: v.tag = kTagInt; v.i = strtoll(f.c_str(), nullptr, 10); break;
++    case kReal: v.tag = kTagReal; v.r = strtod(f.c_str(), nullptr); break;
++    case kText: v.tag = kTagText; v.s = f; break;
++  }
++  return v;
++}
++
++static Value FromSqlite(sqlite3_value *sv, ColType t)
++{
++  Value v;
++  int st = sqlite3_value_type(sv);
++  if (st == SQLITE_NULL) return v;
++  switch (t) {
++    case kInt:
++      if (st == SQLITE_FLOAT) { v.tag = kTagReal; v.r = sqlite3_value_double(sv); }
++      else { v.tag = kTagInt; v.i = sqlite3_value_int64(sv); }
++      break;
++    case kReal: v.tag = kTagReal; v.r = sqlite3_value_double(sv); break;
++    case kText:
++      v.tag = kTagText;
++      v.s.assign((const char *) sqlite3_value_text(sv), sqlite3_value_bytes(sv));
++      break;
++  }
++  return v;
++}
++
++// Row: for each column a tag byte, then 8 bytes (int, real) or a 2-byte length and the bytes (text).
++static void EncodeRow(const std::vector<Value> &vals, std::string &buf)
++{
++  buf.clear();
++  for (auto &v: vals) {
++    buf.push_back((char) v.tag);
++    if (v.tag == kTagInt) buf.append((const char *) &v.i, 8);
++    else if (v.tag == kTagReal) buf.append((const char *) &v.r, 8);
++    else if (v.tag == kTagText) {
++      uint16_t l = std::min<size_t>(v.s.size(), 60000);
++      buf.append((const char *) &l, 2);
++      buf.append(v.s.data(), l);
++    }
++  }
++}
++
++static void PutBE64(std::string &k, uint64_t x)
++{
++  for (int i = 7; i >= 0; i--) k.push_back((char) ((x >> (8 * i)) & 0xff));
++}
++
++// Key bytes sort like the values: integers big-endian with the sign bit flipped, text as its
++// bytes followed by a 0 byte (SQLite's BINARY collation is memcmp).
++static void EncodeKeyPart(std::string &k, const Value &v, ColType t)
++{
++  if (t == kText) {
++    k.append(v.s);
++    k.push_back('\0');
++  } else {
++    int64_t x = (v.tag == kTagReal) ? (int64_t) std::floor(v.r) : v.i;
++    PutBE64(k, ((uint64_t) x) ^ (1ULL << 63));
++  }
++}
++
++// Offsets of the fields of an encoded row.
++static void ParseRow(const uint8_t *p, size_t len, size_t nr_cols, std::vector<uint32_t> &off)
++{
++  off.resize(nr_cols);
++  size_t pos = 0;
++  for (size_t c = 0; c < nr_cols; c++) {
++    off[c] = pos;
++    if (pos >= len) continue;
++    uint8_t tag = p[pos++];
++    if (tag == kTagInt || tag == kTagReal) pos += 8;
++    else if (tag == kTagText) { uint16_t l; memcpy(&l, p + pos, 2); pos += 2 + l; }
++  }
++}
++
++static Value FieldAt(const uint8_t *p, size_t len, uint32_t off)
++{
++  Value v;
++  if (off >= len) return v;
++  v.tag = (Tag) p[off];
++  if (v.tag == kTagInt) memcpy(&v.i, p + off + 1, 8);
++  else if (v.tag == kTagReal) memcpy(&v.r, p + off + 1, 8);
++  else if (v.tag == kTagText) { uint16_t l; memcpy(&l, p + off + 1, 2); v.s.assign((const char *) p + off + 3, l); }
++  return v;
++}
++
++static VarStr *ReadRow(VHandle *h)
++{
++  // Loaded rows have exactly one version (serial id 0) and no epoch has run.
++  return h->ReadExactVersion(0);
++}
++
++// ---------------------------------------------------------------- loading
++
++static int g_load_aff = 0;
++static uint64_t g_load_count = 0;
++
++// Spread allocations over the per-core pools, as the YCSB and TPC-C loaders do.
++static void NextLoadAffinity()
++{
++  if ((++g_load_count % 65536) == 0) {
++    g_load_aff = (g_load_aff + 1) % g_nr_threads;
++    mem::ParallelPool::SetCurrentAffinity(g_load_aff);
++  }
++}
++
++static void InsertRow(TableDef *t, const std::vector<Value> &vals, std::string &kbuf, std::string &vbuf)
++{
++  kbuf.clear();
++  for (int c: t->pk) EncodeKeyPart(kbuf, vals[c], t->cols[c].type);
++  if (t->rowid_suffix) PutBE64(kbuf, t->next_rowid);
++  t->next_rowid++;
++  abort_if(kbuf.size() >= 250, "dbtune: key of table {} too long ({} bytes)", t->name, kbuf.size());
++
++  EncodeRow(vals, vbuf);
++  abort_if(vbuf.size() > 65000, "dbtune: row of table {} too long", t->name);
++
++  bool created = false;
++  auto handle = t->index->SearchOrCreate(VarStrView(kbuf.size(), (const uint8_t *) kbuf.data()), &created);
++  if (!created) return;  // duplicate primary key: keep the first row, as a PRIMARY KEY would refuse the second
++  auto obj = VarStr::New(vbuf.size());
++  memcpy(obj->data(), vbuf.data(), vbuf.size());
++  felis::InitVersion(handle, obj);
++  t->rows.push_back(handle);
++  NextLoadAffinity();
++}
++
++static TableDef *NewTable(const std::string &name, const std::string &pkspec, const std::string &colspec)
++{
++  auto t = new TableDef();
++  t->name = name;
++  for (auto &c: Split(colspec, ',')) {
++    auto nt = Split(Trim(c), ':');
++    abort_if(nt.size() != 2, "dbtune: bad column '{}' in table {}", c, name);
++    Column col{Trim(nt[0]), kText};
++    auto ty = Trim(nt[1]);
++    if (strcasecmp(ty.c_str(), "INT") == 0) col.type = kInt;
++    else if (strcasecmp(ty.c_str(), "REAL") == 0) col.type = kReal;
++    else col.type = kText;
++    t->cols.push_back(col);
++  }
++  for (auto &p: Split(pkspec, ',')) {
++    auto n = Trim(p);
++    if (n == "_rowid") { t->rowid_suffix = true; continue; }
++    int found = -1;
++    for (size_t i = 0; i < t->cols.size(); i++)
++      if (strcasecmp(t->cols[i].name.c_str(), n.c_str()) == 0) found = i;
++    abort_if(found < 0, "dbtune: key column {} not in table {}", n, name);
++    t->pk.push_back(found);
++  }
++  if (t->pk.empty()) t->rowid_suffix = true;
++  t->index = new felis::MasstreeIndex(std::make_tuple(false));
++  g_tables.push_back(t);
++  return t;
++}
++
++static void LoadCsv(TableDef *t, const std::string &path, char sep, int skip)
++{
++  std::ifstream in(path);
++  abort_if(!in, "dbtune: cannot open {}", path);
++  std::string line, kbuf, vbuf;
++  std::vector<std::string> fields;
++  std::vector<Value> vals(t->cols.size());
++  int ln = 0;
++  while (std::getline(in, line)) {
++    if (ln++ < skip) continue;
++    if (line.empty() || line == "\r") continue;
++    SplitCsv(line, sep, fields);
++    for (size_t c = 0; c < t->cols.size(); c++)
++      vals[c] = c < fields.size() ? ParseField(fields[c], t->cols[c].type) : Value();
++    InsertRow(t, vals, kbuf, vbuf);
++  }
++}
++
++// ---------------------------------------------------------------- virtual table
++
++struct VTab {
++  sqlite3_vtab base;
++  TableDef *t;
++};
++
++struct Cursor {
++  sqlite3_vtab_cursor base;
++  TableDef *t;
++  int mode;                   // 0 scan, 1 point, 2 key range
++  size_t scan_pos;
++  VHandle *point;
++  felis::Table::Iterator *it;
++  bool eof;
++  // key-range bounds: values of the leading key columns that must be equal, then optional
++  // bounds on the next key column (checked on each row; rows are in key order)
++  std::vector<Value> eq;
++  bool has_hi;
++  Value hi;
++  // current row
++  VHandle *cur;
++  const uint8_t *data;
++  size_t len;
++  std::vector<uint32_t> off;
++  bool parsed;
++  int64_t rowid;
++};
++
++static int xConnect(sqlite3 *db, void *aux, int argc, const char *const *argv, sqlite3_vtab **out, char **err)
++{
++  // CREATE VIRTUAL TABLE x USING caracal(<caracal table name>)
++  std::string name = argc > 3 ? argv[3] : argv[2];
++  auto t = FindTable(name);
++  if (!t) { *err = sqlite3_mprintf("no Caracal table %s", name.c_str()); return SQLITE_ERROR; }
++  std::string ddl = "CREATE TABLE x(";
++  for (size_t i = 0; i < t->cols.size(); i++) {
++    if (i) ddl += ", ";
++    ddl += "\"" + t->cols[i].name + "\" " +
++        (t->cols[i].type == kInt ? "INTEGER" : t->cols[i].type == kReal ? "REAL" : "TEXT");
++  }
++  ddl += ")";
++  int rc = sqlite3_declare_vtab(db, ddl.c_str());
++  if (rc != SQLITE_OK) return rc;
++  auto v = (VTab *) sqlite3_malloc(sizeof(VTab));
++  memset(v, 0, sizeof(VTab));
++  v->t = t;
++  *out = &v->base;
++  return SQLITE_OK;
++}
++
++static int xDisconnect(sqlite3_vtab *v) { sqlite3_free(v); return SQLITE_OK; }
++
++// idxNum = 1 point lookup (all key columns equal, no hidden rowid);
++//          2 key range: idxStr is "<number of equal leading key columns><L if lower bound><H if upper bound>";
++//          0 full scan.
++// The constraints are not omitted, so SQLite checks them again on every row it gets.
++static int xBestIndex(sqlite3_vtab *vt, sqlite3_index_info *info)
++{
++  auto t = ((VTab *) vt)->t;
++  double n = std::max<double>(t->rows.size(), 1);
++  int argn = 1;
++  int nr_eq = 0;
++  for (size_t k = 0; k < t->pk.size(); k++) {
++    int col = t->pk[k], found = -1;
++    for (int i = 0; i < info->nConstraint; i++) {
++      auto &c = info->aConstraint[i];
++      if (c.usable && c.iColumn == col && c.op == SQLITE_INDEX_CONSTRAINT_EQ) { found = i; break; }
++    }
++    if (found < 0) break;
++    info->aConstraintUsage[found].argvIndex = argn++;
++    nr_eq++;
++  }
++  if (nr_eq == (int) t->pk.size() && !t->rowid_suffix && nr_eq > 0) {
++    info->idxNum = 1;
++    info->estimatedCost = 10;
++    info->estimatedRows = 1;
++    info->idxFlags = SQLITE_INDEX_SCAN_UNIQUE;
++    return SQLITE_OK;
++  }
++  std::string plan = std::to_string(nr_eq);
++  double est = n;
++  for (int k = 0; k < nr_eq; k++) est /= 10;
++  if (nr_eq < (int) t->pk.size()) {
++    int col = t->pk[nr_eq], lo = -1, hi = -1;
++    for (int i = 0; i < info->nConstraint; i++) {
++      auto &c = info->aConstraint[i];
++      if (!c.usable || c.iColumn != col) continue;
++      if ((c.op == SQLITE_INDEX_CONSTRAINT_GT || c.op == SQLITE_INDEX_CONSTRAINT_GE) && lo < 0) lo = i;
++      if ((c.op == SQLITE_INDEX_CONSTRAINT_LT || c.op == SQLITE_INDEX_CONSTRAINT_LE) && hi < 0) hi = i;
++    }
++    if (lo >= 0) { info->aConstraintUsage[lo].argvIndex = argn++; plan += "L"; est /= 4; }
++    if (hi >= 0) { info->aConstraintUsage[hi].argvIndex = argn++; plan += "H"; est /= 4; }
++  }
++  if (plan == "0") {
++    info->idxNum = 0;
++    info->estimatedCost = n * 2;
++    info->estimatedRows = (sqlite3_int64) n;
++    return SQLITE_OK;
++  }
++  info->idxNum = 2;
++  info->idxStr = sqlite3_mprintf("%s", plan.c_str());
++  info->needToFreeIdxStr = 1;
++  info->estimatedCost = 10 + est * 2;
++  info->estimatedRows = (sqlite3_int64) std::max(est, 1.0);
++  return SQLITE_OK;
++}
++
++static int xOpen(sqlite3_vtab *vt, sqlite3_vtab_cursor **out)
++{
++  auto c = new Cursor();
++  memset(&c->base, 0, sizeof(c->base));
++  c->t = ((VTab *) vt)->t;
++  c->it = nullptr;
++  *out = &c->base;
++  return SQLITE_OK;
++}
++
++static int xClose(sqlite3_vtab_cursor *cur)
++{
++  delete (Cursor *) cur;  // iterators live in the routine's arena, reset between statements
++  return SQLITE_OK;
++}
++
++static void SetRow(Cursor *c, VHandle *h)
++{
++  c->cur = h;
++  auto obj = ReadRow(h);
++  c->data = obj ? obj->data() : nullptr;
++  c->len = obj ? obj->length() : 0;
++  c->parsed = false;
++  c->rowid++;
++}
++
++static int CompareKeyValue(const Value &row, const Value &bound, ColType t)
++{
++  if (row.tag == kNull) return -1;
++  if (t == kText) return row.s.compare(bound.s) < 0 ? -1 : (row.s == bound.s ? 0 : 1);
++  double a = row.tag == kTagReal ? row.r : (double) row.i;
++  double b = bound.tag == kTagReal ? bound.r : (double) bound.i;
++  return a < b ? -1 : (a == b ? 0 : 1);
++}
++
++// In key-range mode: does the current row still belong to the range (rows come in key order)?
++static bool InRange(Cursor *c)
++{
++  auto t = c->t;
++  ParseRow(c->data, c->len, t->cols.size(), c->off);
++  c->parsed = true;
++  for (size_t k = 0; k < c->eq.size(); k++) {
++    int col = t->pk[k];
++    if (CompareKeyValue(FieldAt(c->data, c->len, c->off[col]), c->eq[k], t->cols[col].type) != 0) return false;
++  }
++  if (c->has_hi) {
++    int col = t->pk[c->eq.size()];
++    if (CompareKeyValue(FieldAt(c->data, c->len, c->off[col]), c->hi, t->cols[col].type) > 0) return false;
++  }
++  return true;
++}
++
++static void AdvanceRange(Cursor *c, bool first)
++{
++  if (!first) c->it->Next();
++  if (!c->it->IsValid()) { c->eof = true; return; }
++  SetRow(c, c->it->row());
++  if (!InRange(c)) c->eof = true;
++}
++
++static int xFilter(sqlite3_vtab_cursor *cur, int idxNum, const char *idxStr, int argc, sqlite3_value **argv)
++{
++  auto c = (Cursor *) cur;
++  auto t = c->t;
++  c->mode = idxNum;
++  c->eof = false;
++  c->rowid = 0;
++  c->eq.clear();
++  c->has_hi = false;
++  if (idxNum == 0) {
++    c->scan_pos = 0;
++    if (t->rows.empty()) c->eof = true; else SetRow(c, t->rows[0]);
++    return SQLITE_OK;
++  }
++  std::string key;
++  if (idxNum == 1) {
++    for (size_t k = 0; k < t->pk.size(); k++) {
++      auto v = FromSqlite(argv[k], t->cols[t->pk[k]].type);
++      if (v.tag == kNull || (v.tag == kTagReal && t->cols[t->pk[k]].type == kInt && v.r != std::floor(v.r))) {
++        c->eof = true;
++        return SQLITE_OK;
++      }
++      EncodeKeyPart(key, v, t->cols[t->pk[k]].type);
++    }
++    auto h = t->index->Search(VarStrView(key.size(), (const uint8_t *) key.data()));
++    if (!h) c->eof = true; else SetRow(c, h);
++    return SQLITE_OK;
++  }
++  // key range
++  int nr_eq = atoi(idxStr);
++  bool has_lo = strchr(idxStr, 'L') != nullptr, has_hi = strchr(idxStr, 'H') != nullptr;
++  int a = 0;
++  for (int k = 0; k < nr_eq; k++) {
++    auto v = FromSqlite(argv[a++], t->cols[t->pk[k]].type);
++    if (v.tag == kNull) { c->eof = true; return SQLITE_OK; }
++    EncodeKeyPart(key, v, t->cols[t->pk[k]].type);
++    c->eq.push_back(v);
++  }
++  if (has_lo) {
++    auto ct = t->cols[t->pk[nr_eq]].type;
++    auto v = FromSqlite(argv[a++], ct);
++    if (v.tag == kNull) { c->eof = true; return SQLITE_OK; }
++    EncodeKeyPart(key, v, ct);
++    if (ct == kText) key.pop_back();  // a prefix of the key, not the key itself
++  }
++  if (has_hi) {
++    auto v = FromSqlite(argv[a++], t->cols[t->pk[nr_eq]].type);
++    if (v.tag == kNull) { c->eof = true; return SQLITE_OK; }
++    c->has_hi = true;
++    c->hi = v;
++  }
++  c->it = t->index->IndexSearchIterator(VarStrView(key.size(), (const uint8_t *) key.data()));
++  AdvanceRange(c, true);
++  return SQLITE_OK;
++}
++
++static int xNext(sqlite3_vtab_cursor *cur)
++{
++  auto c = (Cursor *) cur;
++  if (c->mode == 0) {
++    if (++c->scan_pos >= c->t->rows.size()) c->eof = true; else SetRow(c, c->t->rows[c->scan_pos]);
++  } else if (c->mode == 1) {
++    c->eof = true;
++  } else {
++    AdvanceRange(c, false);
++  }
++  return SQLITE_OK;
++}
++
++static int xEof(sqlite3_vtab_cursor *cur) { return ((Cursor *) cur)->eof; }
++
++static int xColumn(sqlite3_vtab_cursor *cur, sqlite3_context *ctx, int i)
++{
++  auto c = (Cursor *) cur;
++  if (!c->data) { sqlite3_result_null(ctx); return SQLITE_OK; }
++  if (!c->parsed) { ParseRow(c->data, c->len, c->t->cols.size(), c->off); c->parsed = true; }
++  uint32_t o = c->off[i];
++  if (o >= c->len) { sqlite3_result_null(ctx); return SQLITE_OK; }
++  const uint8_t *p = c->data + o;
++  switch (p[0]) {
++    case kTagInt: { int64_t x; memcpy(&x, p + 1, 8); sqlite3_result_int64(ctx, x); break; }
++    case kTagReal: { double x; memcpy(&x, p + 1, 8); sqlite3_result_double(ctx, x); break; }
++    case kTagText: { uint16_t l; memcpy(&l, p + 1, 2); sqlite3_result_text(ctx, (const char *) p + 3, l, SQLITE_STATIC); break; }
++    default: sqlite3_result_null(ctx);
++  }
++  return SQLITE_OK;
++}
++
++static int xRowid(sqlite3_vtab_cursor *cur, sqlite3_int64 *out)
++{
++  *out = ((Cursor *) cur)->rowid;
++  return SQLITE_OK;
++}
++
++static sqlite3_module g_module = {
++  0, xConnect, xConnect, xBestIndex, xDisconnect, xDisconnect,
++  xOpen, xClose, xFilter, xNext, xEof, xColumn, xRowid,
++};
++
++// ---------------------------------------------------------------- running
++
++static mem::Brk *g_brk = nullptr;
++
++static void ResetArena() { if (g_brk) g_brk->Reset(); }
++
++static void Exec(sqlite3 *db, const std::string &sql)
++{
++  char *err = nullptr;
++  if (sqlite3_exec(db, sql.c_str(), nullptr, nullptr, &err) != SQLITE_OK) {
++    fprintf(stderr, "dbtune: SQL error: %s\n  in: %s\n", err, sql.c_str());
++    std::_Exit(1);
++  }
++}
++
++static void Attach(sqlite3 *db, TableDef *t)
++{
++  Exec(db, "CREATE VIRTUAL TABLE \"" + t->name + "\" USING caracal(" + t->name + ")");
++}
++
++// Run every statement of sql, reading every column of every row; returns the rows of the last one.
++static uint64_t RunStatements(sqlite3 *db, const std::string &sql, std::vector<std::vector<Value>> *keep = nullptr)
++{
++  const char *tail = sql.c_str();
++  uint64_t rows = 0;
++  while (tail && *tail) {
++    sqlite3_stmt *st = nullptr;
++    if (sqlite3_prepare_v2(db, tail, -1, &st, &tail) != SQLITE_OK) {
++      fprintf(stderr, "dbtune: SQL error: %s\n  in: %s\n", sqlite3_errmsg(db), tail);
++      std::_Exit(1);
++    }
++    if (!st) continue;  // whitespace or comment
++    rows = 0;
++    int n = sqlite3_column_count(st), rc;
++    volatile size_t sink = 0;
++    while ((rc = sqlite3_step(st)) == SQLITE_ROW) {
++      rows++;
++      std::vector<Value> row;
++      for (int i = 0; i < n; i++) {
++        if (keep) {
++          Value v;
++          switch (sqlite3_column_type(st, i)) {
++            case SQLITE_INTEGER: v.tag = kTagInt; v.i = sqlite3_column_int64(st, i); break;
++            case SQLITE_FLOAT: v.tag = kTagReal; v.r = sqlite3_column_double(st, i); break;
++            case SQLITE_NULL: break;
++            default: v.tag = kTagText; v.s = (const char *) sqlite3_column_text(st, i);
++          }
++          row.push_back(v);
++        } else {
++          // what a client does with each value: get it as text
++          sink += sqlite3_column_bytes(st, i) + (sqlite3_column_text(st, i) ? 1 : 0);
++        }
++      }
++      if (keep) keep->push_back(std::move(row));
++    }
++    if (rc != SQLITE_DONE) {
++      fprintf(stderr, "dbtune: SQL error: %s\n", sqlite3_errmsg(db));
++      std::_Exit(1);
++    }
++    sqlite3_finalize(st);
++    ResetArena();
++  }
++  return rows;
++}
++
++// Rows are inserted as the SELECT produces them (the result of a 10^7-row join does not fit in memory twice).
++static void Derive(sqlite3 *db, TableDef *t, const std::string &select)
++{
++  sqlite3_stmt *st = nullptr;
++  if (sqlite3_prepare_v2(db, select.c_str(), -1, &st, nullptr) != SQLITE_OK || !st) {
++    fprintf(stderr, "dbtune: SQL error: %s\n  in: %s\n", sqlite3_errmsg(db), select.c_str());
++    std::_Exit(1);
++  }
++  std::string kbuf, vbuf;
++  std::vector<Value> r(t->cols.size());
++  int n = std::min<int>(sqlite3_column_count(st), t->cols.size()), rc;
++  while ((rc = sqlite3_step(st)) == SQLITE_ROW) {
++    for (size_t c = 0; c < t->cols.size(); c++) {  // read as the declared type
++      auto &v = r[c];
++      v = Value();
++      if ((int) c >= n || sqlite3_column_type(st, c) == SQLITE_NULL) continue;
++      switch (t->cols[c].type) {
++        case kInt: v.tag = kTagInt; v.i = sqlite3_column_int64(st, c); break;
++        case kReal: v.tag = kTagReal; v.r = sqlite3_column_double(st, c); break;
++        case kText: v.tag = kTagText; v.s = (const char *) sqlite3_column_text(st, c); break;
++      }
++    }
++    InsertRow(t, r, kbuf, vbuf);
++  }
++  if (rc != SQLITE_DONE) {
++    fprintf(stderr, "dbtune: SQL error: %s\n", sqlite3_errmsg(db));
++    std::_Exit(1);
++  }
++  sqlite3_finalize(st);
++  ResetArena();
++}
++
++static double Now()
++{
++  timespec ts;
++  clock_gettime(CLOCK_MONOTONIC, &ts);
++  return ts.tv_sec + ts.tv_nsec * 1e-9;
++}
++
++static double CpuTime()
++{
++  rusage ru;
++  getrusage(RUSAGE_THREAD, &ru);
++  return ru.ru_utime.tv_sec + ru.ru_utime.tv_usec * 1e-6 + ru.ru_stime.tv_sec + ru.ru_stime.tv_usec * 1e-6;
++}
++
++static std::string Replace(std::string s, const std::string &from, const std::string &to)
++{
++  size_t p = 0;
++  while ((p = s.find(from, p)) != std::string::npos) { s.replace(p, from.size(), to); p += to.size(); }
++  return s;
++}
++
++struct Block {
++  std::string label, sql;
++};
++
++static std::vector<Block> ReadQueries(const std::string &path)
++{
++  std::ifstream in(path);
++  abort_if(!in, "dbtune: cannot open {}", path);
++  std::vector<Block> out;
++  std::string line;
++  while (std::getline(in, line)) {
++    auto tl = Trim(line);
++    if (tl.rfind("-- label:", 0) == 0) { out.push_back(Block{Trim(tl.substr(9)), ""}); continue; }
++    if (out.empty() || tl.empty() || tl.rfind("--", 0) == 0) continue;
++    out.back().sql += line + "\n";
++  }
++  return out;
++}
++
++class Runner : public go::Routine {
++  std::atomic_bool done = false;
++ public:
++  void Run() override final;
++  void Wait() { while (!done) usleep(100000); }
++};
++
++void Runner::Run()
++{
++  // Iterators of Caracal's index allocate from the routine's arena.
++  size_t brk_size = 512UL << 20;
++  g_brk = mem::Brk::New(malloc(brk_size), brk_size);
++  go::Scheduler::Current()->current_routine()->set_userdata(g_brk);
++
++  felis::MasstreeIndex::ResetThreadInfo();
++  mem::ParallelPool::SetCurrentAffinity(0);
++
++  sqlite3 *db = nullptr;
++  sqlite3_open(":memory:", &db);
++  sqlite3_create_module(db, "caracal", &g_module, nullptr);
++
++  std::ifstream spec(felis::Options::kDbtuneSpec.Get());
++  abort_if(!spec, "dbtune: cannot open spec {}", felis::Options::kDbtuneSpec.Get());
++  std::string line;
++  while (std::getline(spec, line)) {
++    auto tl = Trim(line);
++    if (tl.empty() || tl[0] == '#') continue;
++    auto f = Split(tl, '|');
++    double t0 = Now();
++    if (f[0] == "TABLE" && f.size() >= 7) {
++      // the column list may contain no '|', the separator field may be "|" itself: rejoin if so
++      std::string sep = f[3];
++      size_t shift = 0;
++      if (sep.empty() && f.size() >= 8) { sep = "|"; shift = 1; }
++      auto t = NewTable(f[1], f[5 + shift], f[6 + shift]);
++      char sc = sep == "tab" ? '\t' : sep == "pipe" ? '|' : sep[0];
++      LoadCsv(t, f[2], sc, atoi(f[4 + shift].c_str()));
++      Attach(db, t);
++      logger->info("dbtune: loaded {} ({} rows) in {:.1f} s", t->name, t->rows.size(), Now() - t0);
++    } else if (f[0] == "DERIVED" && f.size() >= 5) {
++      auto t = NewTable(f[1], f[2], f[3]);
++      std::string select = f[4];
++      for (size_t i = 5; i < f.size(); i++) select += "|" + f[i];
++      Derive(db, t, select);
++      Attach(db, t);
++      logger->info("dbtune: derived {} ({} rows) in {:.1f} s", t->name, t->rows.size(), Now() - t0);
++    } else {
++      abort_if(true, "dbtune: bad spec line: {}", tl);
++    }
++  }
++  mem::ParallelPool::SetCurrentAffinity(-1);
++
++  if (felis::Options::kDbtuneQueries) {
++    auto blocks = ReadQueries(felis::Options::kDbtuneQueries.Get());
++    int runs = felis::Options::kDbtuneRuns.ToInt("11");
++    FILE *out = stdout;
++    if (felis::Options::kDbtuneOut) {
++      std::string path = felis::Options::kDbtuneOut.Get();
++      bool fresh = access(path.c_str(), F_OK) != 0;
++      out = fopen(path.c_str(), "a");
++      abort_if(!out, "dbtune: cannot write {}", path);
++      if (fresh) fprintf(out, "dbms,label,iteration,execution_time,response_time\n");
++    }
++    for (auto &b: blocks) {
++      uint64_t rows = 0;
++      for (int i = 1; i <= runs; i++) {
++        int v1 = 800 + i - 1;
++        std::string sql = Replace(Replace(b.sql, "{v1}", std::to_string(v1)), "{v2}", std::to_string(v1 + 1000));
++        double c0 = CpuTime(), w0 = Now();
++        rows = RunStatements(db, sql);
++        double w = Now() - w0, c = CpuTime() - c0;
++        fprintf(out, "caracal,%s,%d,%.6f,%.6f\n", b.label.c_str(), i, c, w);
++        fflush(out);
++      }
++      logger->info("dbtune: {}: {} rows in the last statement", b.label, rows);
++    }
++    if (out != stdout) fclose(out);
++  }
++  sqlite3_close(db);
++  done = true;
++}
++
++}  // namespace dbtune
++
++namespace felis {
++
++class DbtuneModule : public Module<WorkloadModule> {
++ public:
++  DbtuneModule() {
++    info = {
++      .name = "dbtune",
++      .description = "DBTuneSuite 2: first paper's tables and SELECT queries through SQLite over Caracal storage",
++    };
++  }
++  void Init() override final {
++    Module<CoreModule>::InitModule("node-server");
++    Module<CoreModule>::InitModule("allocator");
++    abort_if(!Options::kDbtuneSpec, "dbtune: -XDbtuneSpec<file> is required");
++    dbtune::g_nr_threads = NodeConfiguration::g_nr_threads;
++
++    auto runner = new dbtune::Runner();
++    go::GetSchedulerFromPool(1)->WakeUp(runner);
++    runner->Wait();
++
++    // Query mode only: no epochs are run.
++    logger->info("dbtune: done");
++    fflush(stdout);
++    fflush(stderr);
++    std::_Exit(0);
++  }
++};
++
++static DbtuneModule dbtune_module;
++
++}
+diff --git a/opts.h b/opts.h
+index c0bc0aa..1375db0 100644
+--- a/opts.h
++++ b/opts.h
+@@ -93,6 +93,12 @@ struct Options {
+   static inline const auto kInputLogPath = Option("InputLogPath");
+   static inline const auto kNoSyncInputLog = Option("NoSyncInputLog", false);
+ 
++  // dbtune workload (SQL front end)
++  static inline const auto kDbtuneSpec = Option("DbtuneSpec");
++  static inline const auto kDbtuneQueries = Option("DbtuneQueries");
++  static inline const auto kDbtuneOut = Option("DbtuneOut");
++  static inline const auto kDbtuneRuns = Option("DbtuneRuns");
++
+   static inline const auto kEnableGranola = Option("EnableGranola", false);
+   static inline const auto kEnablePWV = Option("EnablePWV", false);
+   static inline const auto kPWVGraphAlloc = Option("PWVGraphAlloc");
