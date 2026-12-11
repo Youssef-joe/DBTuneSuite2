@@ -8,3 +8,9 @@ export DUCKDB_DIR=$HOME/dbt/duckdb DUCKDB_BIN=$HOME/dbt/bin/duckdb
 export MYSQL_BIN=$HOME/dbt/mysql-9.7.4/bin/mysql MYSQL_SOCKET=$HOME/dbt/mysql/mysql.sock MYSQL_HOST=localhost \
   MYSQL_PORT=3307 MYSQL_USER=root MYSQL_PASSWORD=pwd
 export MYSQL="$MYSQL_BIN --defaults-file=$HOME/dbt/mysql/my.cnf"
+
+# run_all_systems.sh settings
+export DATA5=$HOME/dbt/mdata5 DATA7=$HOME/dbt/mdata7 OUT=$HOME/dbt/mint_results
+export HUGE_CMD="sudo -n /usr/sbin/sysctl -w vm.nr_hugepages=" HUGE_PAGES=2816 CARACAL_MEM=3G
+export CARACAL_CONTROLLER=$HOME/caracal/start-controller.sh FELIS=$HOME/caracal/felis L_HOME=$HOME/l
+export MYSQL_START=$HOME/dbt/mysql/start.sh MYSQL_STOP=$HOME/dbt/mysql/stop.sh
