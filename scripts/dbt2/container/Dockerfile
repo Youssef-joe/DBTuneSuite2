@@ -11,6 +11,9 @@ RUN pip3 install --break-system-packages -q mysql-connector-python pymysql psyco
 COPY mysql-9.7.4 /root/dbt/mysql-9.7.4
 COPY my.cnf /root/dbt/my.cnf
 COPY dbtune.cc /root/caracal/felis/benchmark/dbtune/dbtune.cc
-RUN cd /root/caracal/felis && (grep -q DbtuneNative opts.h || sed -i 's|  static inline const auto kDbtuneRuns = Option("DbtuneRuns");|&\n  static inline const auto kDbtuneNative = Option("DbtuneNative", false);|' opts.h) \
+COPY felis-ignore-mbind.patch /tmp/
+# The Docker VM has no mbind: without this patch Caracal aborts at start ("Fail to mbind").
+RUN cd /root/caracal/felis && (grep -q FELIS_IGNORE_MBIND mem.cc || git apply -p1 /tmp/felis-ignore-mbind.patch) \
+    && (grep -q DbtuneNative opts.h || sed -i 's|  static inline const auto kDbtuneRuns = Option("DbtuneRuns");|&\n  static inline const auto kDbtuneNative = Option("DbtuneNative", false);|' opts.h) \
     && scons . -j8 BUILD_TYPE=release CCFLAGS="-D_LIBCPP_ENABLE_CXX17_REMOVED_UNARY_BINARY_FUNCTION" \
       CXXFLAGS="-fno-pie" LINKFLAGS="-no-pie" > /tmp/build.log 2>&1 || (tail -40 /tmp/build.log; false)
