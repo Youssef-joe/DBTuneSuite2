@@ -4,7 +4,7 @@
 # Build context (see build.sh): mysql-9.7.4/ (the Linux x86_64 tarball, unpacked), dbtune.cc (felis
 # benchmark/dbtune/dbtune.cc with native mode), this folder's my.cnf.
 FROM dbtune-linux
-RUN apt-get update && apt-get install -y --no-install-recommends python3-pip libaio1t64 libnuma1 \
+RUN apt-get update && apt-get install -y --no-install-recommends python3-pip libaio1t64 libnuma1 libncurses6 \
     && ln -sf /usr/lib/x86_64-linux-gnu/libaio.so.1t64 /usr/lib/x86_64-linux-gnu/libaio.so.1 \
     && rm -rf /var/lib/apt/lists/*
 RUN pip3 install --break-system-packages -q mysql-connector-python pymysql psycopg2-binary sqlalchemy tqdm duckdb==2.0.1
