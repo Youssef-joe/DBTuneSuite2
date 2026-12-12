@@ -93,7 +93,10 @@ for E in $SIZES; do
   if step mysql; then
   say "10^$E: MySQL"
   $MYSQL_START > /dev/null 2>&1
-  TIMEOUT=$T LOG_DIR=$L/mysql ARCHIVE_DIR=$A bash run_mysql_duckdb.sh mysql > $L/run_mysql.out 2>&1
+  # at 10^7 hash_vs_btree turns the 10^7-row employees table into a MEMORY table (limit 16 GB):
+  # mysqld grew to 7 GB on Mint and 21.7 GB in the container and was killed. Not a Part I experiment.
+  [[ $E == 7 ]] && MSKIP="hash_vs_btree_point hash_vs_btree_multipoint hash_vs_btree_range" || MSKIP=""
+  SKIP_DIRS="$MSKIP" TIMEOUT=$T LOG_DIR=$L/mysql ARCHIVE_DIR=$A bash run_mysql_duckdb.sh mysql > $L/run_mysql.out 2>&1
   env $BULK TIMEOUT=$T LOG_DIR=$L/mysql ARCHIVE_DIR=$A bash run_mysql_duckdb.sh python mysql > $L/run_mysql_py.out 2>&1
   $MYSQL_STOP > /dev/null 2>&1; sleep 3
   fi

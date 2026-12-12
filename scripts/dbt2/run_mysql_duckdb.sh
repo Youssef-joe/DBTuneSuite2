@@ -92,6 +92,7 @@ run_list() {
   for item in "$@"; do
     IFS='|' read -r dir script arg <<< "$item"
     [[ -n "$FILTER" && "$dir" != *"$FILTER"* ]] && continue
+    [[ -n "${SKIP_DIRS:-}" && " $SKIP_DIRS " == *" $dir "* ]] && continue   # e.g. experiments that do not fit in memory
     log="$LOG_DIR/${sys}_$(echo "$dir" | tr ' /' '__')_${script%.sh}.log"
     ( cd "$S/$dir" && rm -rf results && timeout "$TIMEOUT" bash "$script" ${arg:+"$arg"} ) > "$log" 2>&1
     rc=$?
@@ -137,6 +138,7 @@ run_python() { # run_python <entries...>
   for item in "$@"; do
     IFS='|' read -r dir script csv <<< "$item"
     [[ -n "$FILTER" && "$dir/$script" != *"$FILTER"* ]] && continue
+    [[ -n "${SKIP_DIRS:-}" && " $SKIP_DIRS " == *" $dir "* ]] && continue
     [[ ${SKIP_BULK:-0} == 1 && "$dir" == bulk_loading_data ]] && continue   # row-by-row loading: hours at 10^7
     log="$LOG_DIR/python_$(echo "$dir/$script" | tr ' /' '__').log"
     [[ -n "$csv" ]] && rm -f "$root/results/$csv"
