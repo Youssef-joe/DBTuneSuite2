@@ -5,6 +5,8 @@ set -e
 service postgresql start
 su postgres -c "psql -tc \"SELECT 1 FROM pg_roles WHERE rolname='root'\" | grep -q 1 || createuser -s root"
 mkdir -p /root/dbt/data
-[[ -d /root/dbt/data/mdata5 ]] || cp -a /mac/data /root/dbt/data/mdata5
-[[ -d /root/dbt/data/mdata7 ]] || cp -a /mac/data_10_7 /root/dbt/data/mdata7
+# always copy into the folders: an interrupted copy would otherwise leave one half full
+mkdir -p /root/dbt/data/mdata5 /root/dbt/data/mdata7
+cp -a /mac/data/. /root/dbt/data/mdata5/
+cp -a /mac/data_10_7/. /root/dbt/data/mdata7/
 du -sh /root/dbt/data/mdata5 /root/dbt/data/mdata7
