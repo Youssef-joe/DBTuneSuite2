@@ -1,0 +1,1397 @@
+experiment,machine,size,setting,system,mean_s,sd_s,n
+clustered,mac_container,10_5,"Point, clustered",postgres,0.0312,0.0013165611772087678,10
+clustered,mac_container,10_5,"Point, clustered",mysql,0.0067,0.000674948557710553,10
+clustered,mac_container,10_5,"Point, clustered",duckdb,0.0548,0.0018135294011647274,10
+clustered,mac_container,10_5,"Point, clustered",caracal,1.16e-05,6.239658110292048e-06,10
+clustered,mac_container,10_5,"Point, clustered",caracal_native,2.3e-06,9.48683298050514e-07,10
+clustered,mac_container,10_5,"Point, clustered",l,0.0001752,1.649107502728538e-05,10
+clustered,mac_container,10_5,"Point, non-clustered",postgres,0.0333,0.0038600518131237565,10
+clustered,mac_container,10_5,"Point, non-clustered",mysql,0.0087,0.005034326612809745,10
+clustered,mac_container,10_5,"Point, non-clustered",duckdb,0.055099999999999996,0.0032472210341220153,10
+clustered,mac_container,10_5,"Point, non-clustered",l,0.0001375,7.516648189186448e-06,10
+clustered,mac_container,10_5,"Point, no index",postgres,0.038,0.0023570226039551596,10
+clustered,mac_container,10_5,"Point, no index",mysql,0.041,0.0035276684147527875,10
+clustered,mac_container,10_5,"Point, no index",duckdb,0.0605,0.023109642047326386,10
+clustered,mac_container,10_5,"Point, no index",caracal,0.0043154000000000005,0.00019579762795067534,10
+clustered,mac_container,10_5,"Point, no index",caracal_native,0.0023445,0.00010917900693611183,10
+clustered,mac_container,10_5,"Point, no index",l,0.0003004,3.3032643786950424e-05,10
+clustered,mac_container,10_5,"Range, clustered",postgres,0.033800000000000004,0.0013165611772087665,10
+clustered,mac_container,10_5,"Range, clustered",mysql,0.0083,0.0008232726023485645,10
+clustered,mac_container,10_5,"Range, clustered",duckdb,0.0564,0.006397916327472041,10
+clustered,mac_container,10_5,"Range, clustered",caracal,0.0003932,2.2200100099874425e-05,10
+clustered,mac_container,10_5,"Range, clustered",caracal_native,0.0004228,2.0236380879769758e-05,10
+clustered,mac_container,10_5,"Range, clustered",l,0.0002725,7.702272391963296e-05,10
+clustered,mac_container,10_5,"Range, non-clustered",postgres,0.0356,0.0009660917830792934,10
+clustered,mac_container,10_5,"Range, non-clustered",mysql,0.0098,0.0006324555320336761,10
+clustered,mac_container,10_5,"Range, non-clustered",duckdb,0.0568,0.0021499353995462793,10
+clustered,mac_container,10_5,"Range, no index",postgres,0.0413,0.0021108186931983407,10
+clustered,mac_container,10_5,"Range, no index",mysql,0.0365,0.0017159383568311657,10
+clustered,mac_container,10_5,"Range, no index",duckdb,0.057300000000000004,0.0025407785333546005,10
+clustered,mac_container,10_5,"Range, no index",caracal,0.0049703,0.0002349156113255237,10
+clustered,mac_container,10_5,"Range, no index",caracal_native,0.002751,0.00019025771994849515,10
+clustered,mac_container,10_5,"Range, no index",l,0.0003118,3.193674303299501e-05,10
+clustered,mac_container,10_7,"Point, clustered",postgres,0.034,0.001699673171197595,10
+clustered,mac_container,10_7,"Point, clustered",mysql,0.006500000000000001,0.0008498365855987975,10
+clustered,mac_container,10_7,"Point, clustered",duckdb,0.0572,0.001032795558988644,10
+clustered,mac_container,10_7,"Point, clustered",caracal,1.17e-05,7.149980574954188e-06,10
+clustered,mac_container,10_7,"Point, clustered",caracal_native,1.5e-06,7.071067811865476e-07,10
+clustered,mac_container,10_7,"Point, clustered",l,4.74e-05,3.4574235751174284e-05,10
+clustered,mac_container,10_7,"Point, non-clustered",postgres,0.049,0.028736349416336408,10
+clustered,mac_container,10_7,"Point, non-clustered",mysql,0.0149,0.008569325138733699,10
+clustered,mac_container,10_7,"Point, non-clustered",duckdb,0.0734,0.012903057346570575,10
+clustered,mac_container,10_7,"Point, non-clustered",l,0.0002071,3.804514861757453e-05,10
+clustered,mac_container,10_7,"Point, no index",postgres,0.2911,0.012810152223919891,10
+clustered,mac_container,10_7,"Point, no index",mysql,6.253,2.506776770631517,10
+clustered,mac_container,10_7,"Point, no index",duckdb,0.0618,0.008066391179868893,10
+clustered,mac_container,10_7,"Point, no index",caracal,0.4242959,0.004018996432223113,10
+clustered,mac_container,10_7,"Point, no index",caracal_native,0.2398888,0.0024128084972588333,10
+clustered,mac_container,10_7,"Point, no index",l,0.0023914,6.88302259185599e-05,10
+clustered,mac_container,10_7,"Range, clustered",postgres,0.0397,0.005638163609624049,10
+clustered,mac_container,10_7,"Range, clustered",mysql,0.0073,0.0009486832980505136,10
+clustered,mac_container,10_7,"Range, clustered",duckdb,0.0563,0.0010593499054713813,10
+clustered,mac_container,10_7,"Range, clustered",caracal,0.0003814,1.408071967857704e-05,10
+clustered,mac_container,10_7,"Range, clustered",caracal_native,0.0004173,2.326680993270122e-05,10
+clustered,mac_container,10_7,"Range, clustered",l,0.0003666,0.0003737810410744058,10
+clustered,mac_container,10_7,"Range, non-clustered",postgres,0.0386,0.0014298407059684824,10
+clustered,mac_container,10_7,"Range, non-clustered",mysql,0.0099,0.0003162277660168382,10
+clustered,mac_container,10_7,"Range, non-clustered",duckdb,0.0936,0.01075174404457249,10
+clustered,mac_container,10_7,"Range, no index",postgres,0.3091,0.009803060746521985,10
+clustered,mac_container,10_7,"Range, no index",mysql,3.5016000000000003,0.14727464894618567,10
+clustered,mac_container,10_7,"Range, no index",duckdb,0.0825,0.007820912137766712,10
+clustered,mac_container,10_7,"Range, no index",caracal,0.4555532,0.0022859944979033695,10
+clustered,mac_container,10_7,"Range, no index",caracal_native,0.2363891,0.007773837625866216,10
+clustered,mac_container,10_7,"Range, no index",l,0.0032298,0.0003421889666381559,10
+clustered,mint_laptop,10_5,"Point, clustered",postgres,0.0265,0.0007071067811865473,10
+clustered,mint_laptop,10_5,"Point, clustered",mysql,0.0107,0.0012516655570345724,10
+clustered,mint_laptop,10_5,"Point, clustered",duckdb,0.0382,0.00042163702135578426,10
+clustered,mint_laptop,10_5,"Point, clustered",caracal,4.2999999999999995e-06,9.486832980505139e-07,10
+clustered,mint_laptop,10_5,"Point, clustered",caracal_native,1e-06,0.0,10
+clustered,mint_laptop,10_5,"Point, clustered",l,2.47e-05,2.6687491868330792e-06,10
+clustered,mint_laptop,10_5,"Point, non-clustered",postgres,0.0265,0.0005270462766947304,10
+clustered,mint_laptop,10_5,"Point, non-clustered",mysql,0.0115,0.0007071067811865477,10
+clustered,mint_laptop,10_5,"Point, non-clustered",duckdb,0.037899999999999996,0.0003162277660168382,10
+clustered,mint_laptop,10_5,"Point, non-clustered",l,2.38e-05,7.888106377466159e-07,10
+clustered,mint_laptop,10_5,"Point, no index",postgres,0.0322,0.0011352924243950944,10
+clustered,mint_laptop,10_5,"Point, no index",mysql,0.0274,0.0005163977794943227,10
+clustered,mint_laptop,10_5,"Point, no index",duckdb,0.0376,0.0005163977794943227,10
+clustered,mint_laptop,10_5,"Point, no index",caracal,0.0029091,0.00010536650321615503,10
+clustered,mint_laptop,10_5,"Point, no index",caracal_native,0.0013652,1.8140194780284647e-05,10
+clustered,mint_laptop,10_5,"Point, no index",l,4.49e-05,4.3063260959249744e-06,10
+clustered,mint_laptop,10_5,"Range, clustered",postgres,0.029,0.0,10
+clustered,mint_laptop,10_5,"Range, clustered",mysql,0.0114,0.0012649110640673515,10
+clustered,mint_laptop,10_5,"Range, clustered",duckdb,0.0389,0.001370320319406299,10
+clustered,mint_laptop,10_5,"Range, clustered",caracal,0.0003276,1.285992915135142e-05,10
+clustered,mint_laptop,10_5,"Range, clustered",caracal_native,0.0003153,1.0165846961490442e-05,10
+clustered,mint_laptop,10_5,"Range, clustered",l,5.75e-05,2.121320343559643e-06,10
+clustered,mint_laptop,10_5,"Range, non-clustered",postgres,0.0296,0.0009660917830792953,10
+clustered,mint_laptop,10_5,"Range, non-clustered",mysql,0.0125,0.002758824226207808,10
+clustered,mint_laptop,10_5,"Range, non-clustered",duckdb,0.0399,0.0003162277660168382,10
+clustered,mint_laptop,10_5,"Range, no index",postgres,0.0342,0.00042163702135578426,10
+clustered,mint_laptop,10_5,"Range, no index",mysql,0.0278,0.0009189365834726814,10
+clustered,mint_laptop,10_5,"Range, no index",duckdb,0.0398,0.00042163702135578426,10
+clustered,mint_laptop,10_5,"Range, no index",caracal,0.0035601,4.026150629185258e-05,10
+clustered,mint_laptop,10_5,"Range, no index",caracal_native,0.0016949,1.4137813755237355e-05,10
+clustered,mint_laptop,10_5,"Range, no index",l,0.0001154,5.460972644339305e-06,10
+clustered,mint_laptop,10_7,"Point, clustered",postgres,0.0274,0.0016465452046971296,10
+clustered,mint_laptop,10_7,"Point, clustered",mysql,0.0108,0.0006324555320336757,10
+clustered,mint_laptop,10_7,"Point, clustered",duckdb,0.0397,0.0004830458915396484,10
+clustered,mint_laptop,10_7,"Point, clustered",caracal,4.8e-06,1.5491933384829669e-06,10
+clustered,mint_laptop,10_7,"Point, clustered",caracal_native,1.1e-06,3.162277660168379e-07,10
+clustered,mint_laptop,10_7,"Point, clustered",l,3.78e-05,3.4576806613039853e-06,10
+clustered,mint_laptop,10_7,"Point, non-clustered",postgres,0.0271,0.0003162277660168382,10
+clustered,mint_laptop,10_7,"Point, non-clustered",mysql,0.010199999999999999,0.002043961295567452,10
+clustered,mint_laptop,10_7,"Point, non-clustered",duckdb,0.0434,0.004195235392680605,10
+clustered,mint_laptop,10_7,"Point, non-clustered",l,3.75e-05,2.013840995599096e-06,10
+clustered,mint_laptop,10_7,"Point, no index",postgres,0.8519,0.5088183369337234,10
+clustered,mint_laptop,10_7,"Point, no index",mysql,2.9911,0.12497595324256941,10
+clustered,mint_laptop,10_7,"Point, no index",duckdb,0.0425,0.002677063067368168,10
+clustered,mint_laptop,10_7,"Point, no index",caracal,0.3437327,0.00040115833670897427,10
+clustered,mint_laptop,10_7,"Point, no index",caracal_native,0.14823809999999998,0.00037905040708474604,10
+clustered,mint_laptop,10_7,"Point, no index",l,0.0020758,5.599563475049744e-05,10
+clustered,mint_laptop,10_7,"Range, clustered",postgres,0.0295,0.0005270462766947285,10
+clustered,mint_laptop,10_7,"Range, clustered",mysql,0.0097,0.002162817093001111,10
+clustered,mint_laptop,10_7,"Range, clustered",duckdb,0.0422,0.0010327955589886433,10
+clustered,mint_laptop,10_7,"Range, clustered",caracal,0.00038449999999999997,8.784455968736287e-06,10
+clustered,mint_laptop,10_7,"Range, clustered",caracal_native,0.0003766,1.7199483196370237e-05,10
+clustered,mint_laptop,10_7,"Range, clustered",l,7.609999999999999e-05,8.184674024595538e-06,10
+clustered,mint_laptop,10_7,"Range, non-clustered",postgres,0.0301,0.0005676462121975464,10
+clustered,mint_laptop,10_7,"Range, non-clustered",mysql,0.0146,0.005399588461684424,10
+clustered,mint_laptop,10_7,"Range, non-clustered",duckdb,0.0606,0.0005163977794943227,10
+clustered,mint_laptop,10_7,"Range, no index",postgres,0.2899,0.0075196040084863774,10
+clustered,mint_laptop,10_7,"Range, no index",mysql,3.0807,0.08792553667734988,10
+clustered,mint_laptop,10_7,"Range, no index",duckdb,0.061399999999999996,0.0006992058987801016,10
+clustered,mint_laptop,10_7,"Range, no index",caracal,0.3706349,0.00038858416791674776,10
+clustered,mint_laptop,10_7,"Range, no index",caracal_native,0.1469548,0.00038509156198378135,10
+clustered,mint_laptop,10_7,"Range, no index",l,0.003056,4.115283168331875e-05,10
+covering,mac_container,10_5,"Covering, key columns in query order",postgres,0.0319,0.0016633299933166213,10
+covering,mac_container,10_5,"Covering, key columns in query order",mysql,0.0071,0.0005676462121975467,10
+covering,mac_container,10_5,"Covering, key columns in query order",duckdb,0.0558,0.004779586221049314,10
+covering,mac_container,10_5,"Covering, key columns in another order",postgres,0.0345,0.0015811388300841893,10
+covering,mac_container,10_5,"Covering, key columns in another order",mysql,0.041,0.0021081851067789197,10
+covering,mac_container,10_5,"Covering, key columns in another order",duckdb,0.0548,0.003326659986633241,10
+covering,mac_container,10_5,"Non-covering, non-clustered",postgres,0.0311,0.001100504934614613,10
+covering,mac_container,10_5,"Non-covering, non-clustered",mysql,0.0069,0.0005676462121975467,10
+covering,mac_container,10_5,"Non-covering, non-clustered",duckdb,0.0572,0.006160808027812224,10
+covering,mac_container,10_7,"Covering, key columns in query order",postgres,0.0336,0.00201108041719978,10
+covering,mac_container,10_7,"Covering, key columns in query order",mysql,0.0071,0.0005676462121975467,10
+covering,mac_container,10_7,"Covering, key columns in query order",duckdb,0.069,0.0060184900284225955,10
+covering,mac_container,10_7,"Covering, key columns in another order",postgres,0.4404,0.010013324456276588,10
+covering,mac_container,10_7,"Covering, key columns in another order",mysql,4.3365,0.11656304922420499,10
+covering,mac_container,10_7,"Covering, key columns in another order",duckdb,0.0711,0.008006247560499235,10
+covering,mac_container,10_7,"Non-covering, non-clustered",postgres,0.0336,0.0029514591494904873,10
+covering,mac_container,10_7,"Non-covering, non-clustered",mysql,0.007,0.0004714045207910317,10
+covering,mac_container,10_7,"Non-covering, non-clustered",duckdb,0.0588,0.00042163702135578134,10
+covering,mint_laptop,10_5,"Covering, key columns in query order",postgres,0.026699999999999998,0.0004830458915396484,10
+covering,mint_laptop,10_5,"Covering, key columns in query order",mysql,0.0108,0.0011352924243950933,10
+covering,mint_laptop,10_5,"Covering, key columns in query order",duckdb,0.037899999999999996,0.0007378647873726225,10
+covering,mint_laptop,10_5,"Covering, key columns in another order",postgres,0.0287,0.0006749485577105527,10
+covering,mint_laptop,10_5,"Covering, key columns in another order",mysql,0.033600000000000005,0.0005163977794943227,10
+covering,mint_laptop,10_5,"Covering, key columns in another order",duckdb,0.038,0.0,10
+covering,mint_laptop,10_5,"Non-covering, non-clustered",postgres,0.0268,0.00042163702135578426,10
+covering,mint_laptop,10_5,"Non-covering, non-clustered",mysql,0.010199999999999999,0.001229272594305718,10
+covering,mint_laptop,10_5,"Non-covering, non-clustered",duckdb,0.0386,0.001074967699773141,10
+covering,mint_laptop,10_7,"Covering, key columns in query order",postgres,0.027,0.0,10
+covering,mint_laptop,10_7,"Covering, key columns in query order",mysql,0.0104,0.002011080417199781,10
+covering,mint_laptop,10_7,"Covering, key columns in query order",duckdb,0.0514,0.0012649110640673505,10
+covering,mint_laptop,10_7,"Covering, key columns in another order",postgres,0.3251,0.009433392225964584,10
+covering,mint_laptop,10_7,"Covering, key columns in another order",mysql,4.3124,1.6575568500389697,10
+covering,mint_laptop,10_7,"Covering, key columns in another order",duckdb,0.0509,0.0008755950357709107,10
+covering,mint_laptop,10_7,"Non-covering, non-clustered",postgres,0.0281,0.0029608557321603264,10
+covering,mint_laptop,10_7,"Non-covering, non-clustered",mysql,0.0126,0.0031340424729448427,10
+covering,mint_laptop,10_7,"Non-covering, non-clustered",duckdb,0.0431,0.0007378647873726202,10
+hash,mac_container,10_5,"Point, no index",postgres,0.0378,0.002485513584307633,10
+hash,mac_container,10_5,"Point, no index",mysql,0.0239,0.001100504934614613,10
+hash,mac_container,10_5,"Point, hash",postgres,0.0336,0.002319003617456811,10
+hash,mac_container,10_5,"Point, hash",mysql,0.0068000000000000005,0.00042163702135578394,10
+hash,mac_container,10_5,"Point, B+tree",postgres,0.030699999999999998,0.0010593499054713806,10
+hash,mac_container,10_5,"Point, B+tree",mysql,0.0069,0.00031622776601683794,10
+hash,mac_container,10_5,"Multipoint, no index",postgres,0.0332,0.003190262963734773,10
+hash,mac_container,10_5,"Multipoint, no index",mysql,0.0069,0.0008755950357709129,10
+hash,mac_container,10_5,"Multipoint, hash",postgres,0.0328,0.0017511900715418264,10
+hash,mac_container,10_5,"Multipoint, hash",mysql,0.006500000000000001,0.0005270462766947299,10
+hash,mac_container,10_5,"Multipoint, B+tree",postgres,0.0316,0.0011737877907772682,10
+hash,mac_container,10_5,"Multipoint, B+tree",mysql,0.007,0.0004714045207910317,10
+hash,mac_container,10_5,"Range, no index",postgres,0.09809999999999999,0.005646040894093645,10
+hash,mac_container,10_5,"Range, no index",mysql,0.0724,0.013809819372863321,10
+hash,mac_container,10_5,"Range, hash",postgres,0.1847,0.007071853442423082,10
+hash,mac_container,10_5,"Range, hash",mysql,0.0675,0.0034399612400917144,10
+hash,mac_container,10_5,"Range, B+tree",postgres,0.0977,0.005034326612809745,10
+hash,mac_container,10_5,"Range, B+tree",mysql,0.0919,0.002183269719175044,10
+hash,mac_container,10_7,"Point, no index",postgres,0.2553,0.006945022198188672,10
+hash,mac_container,10_7,"Point, no index",mysql,,,0
+hash,mac_container,10_7,"Point, hash",postgres,0.0356,0.0035962943891363125,10
+hash,mac_container,10_7,"Point, hash",mysql,,,0
+hash,mac_container,10_7,"Point, B+tree",postgres,0.0329,0.0009944289260117541,10
+hash,mac_container,10_7,"Point, B+tree",mysql,,,0
+hash,mac_container,10_7,"Multipoint, no index",postgres,0.0344,0.0030623157540948923,10
+hash,mac_container,10_7,"Multipoint, no index",mysql,,,0
+hash,mac_container,10_7,"Multipoint, hash",postgres,0.0348,0.0043919117578668275,10
+hash,mac_container,10_7,"Multipoint, hash",mysql,,,0
+hash,mac_container,10_7,"Multipoint, B+tree",postgres,0.035,0.002788866755113585,10
+hash,mac_container,10_7,"Multipoint, B+tree",mysql,,,0
+hash,mac_container,10_7,"Range, no index",postgres,0.3035,0.0064334196885396,10
+hash,mac_container,10_7,"Range, no index",mysql,,,0
+hash,mac_container,10_7,"Range, hash",postgres,0.845,0.04112582319338221,10
+hash,mac_container,10_7,"Range, hash",mysql,,,0
+hash,mac_container,10_7,"Range, B+tree",postgres,0.3292,0.020373184990733935,10
+hash,mac_container,10_7,"Range, B+tree",mysql,,,0
+hash,mint_laptop,10_5,"Point, no index",postgres,0.030699999999999998,0.0008232726023485653,10
+hash,mint_laptop,10_5,"Point, no index",mysql,0.014199999999999999,0.0012292725943057186,10
+hash,mint_laptop,10_5,"Point, hash",postgres,0.0268,0.0006324555320336764,10
+hash,mint_laptop,10_5,"Point, hash",mysql,0.0081,0.002330951164939612,10
+hash,mint_laptop,10_5,"Point, B+tree",postgres,0.0268,0.00042163702135578426,10
+hash,mint_laptop,10_5,"Point, B+tree",mysql,0.0093,0.0019465068427541906,10
+hash,mint_laptop,10_5,"Multipoint, no index",postgres,0.0269,0.0003162277660168382,10
+hash,mint_laptop,10_5,"Multipoint, no index",mysql,0.0086,0.0024585451886114363,10
+hash,mint_laptop,10_5,"Multipoint, hash",postgres,0.0269,0.0005676462121975472,10
+hash,mint_laptop,10_5,"Multipoint, hash",mysql,0.011,0.0006666666666666666,10
+hash,mint_laptop,10_5,"Multipoint, B+tree",postgres,0.0268,0.00042163702135578426,10
+hash,mint_laptop,10_5,"Multipoint, B+tree",mysql,0.011,0.0006666666666666666,10
+hash,mint_laptop,10_5,"Range, no index",postgres,0.0789,0.0016633299933166213,10
+hash,mint_laptop,10_5,"Range, no index",mysql,0.044199999999999996,0.0009189365834726823,10
+hash,mint_laptop,10_5,"Range, hash",postgres,0.151,0.0014142135623730963,10
+hash,mint_laptop,10_5,"Range, hash",mysql,0.0445,0.001433720877840439,10
+hash,mint_laptop,10_5,"Range, B+tree",postgres,0.0788,0.001751190071541828,10
+hash,mint_laptop,10_5,"Range, B+tree",mysql,0.061399999999999996,0.0005163977794943227,10
+hash,mint_laptop,10_7,"Point, no index",postgres,0.2636,0.1271378953909669,10
+hash,mint_laptop,10_7,"Point, no index",mysql,,,0
+hash,mint_laptop,10_7,"Point, hash",postgres,0.0269,0.0003162277660168382,10
+hash,mint_laptop,10_7,"Point, hash",mysql,,,0
+hash,mint_laptop,10_7,"Point, B+tree",postgres,0.027,0.0,10
+hash,mint_laptop,10_7,"Point, B+tree",mysql,,,0
+hash,mint_laptop,10_7,"Multipoint, no index",postgres,0.0272,0.00042163702135578426,10
+hash,mint_laptop,10_7,"Multipoint, no index",mysql,,,0
+hash,mint_laptop,10_7,"Multipoint, hash",postgres,0.0281,0.002469817807045695,10
+hash,mint_laptop,10_7,"Multipoint, hash",mysql,,,0
+hash,mint_laptop,10_7,"Multipoint, B+tree",postgres,0.0271,0.0003162277660168382,10
+hash,mint_laptop,10_7,"Multipoint, B+tree",mysql,,,0
+hash,mint_laptop,10_7,"Range, no index",postgres,0.2294,0.0069474215840602755,10
+hash,mint_laptop,10_7,"Range, no index",mysql,,,0
+hash,mint_laptop,10_7,"Range, hash",postgres,0.7333,0.02017726993976695,10
+hash,mint_laptop,10_7,"Range, hash",mysql,,,0
+hash,mint_laptop,10_7,"Range, B+tree",postgres,0.2587,0.0049001133773731356,10
+hash,mint_laptop,10_7,"Range, B+tree",mysql,,,0
+scanrange,mac_container,10_5,"1\%, index",postgres,0.035300000000000005,0.0021628170930011108,10
+scanrange,mac_container,10_5,"1\%, index",mysql,0.0086,0.0012649110640673515,10
+scanrange,mac_container,10_5,"1\%, index",duckdb,0.0576,0.0017763883459298952,10
+scanrange,mac_container,10_5,"1\%, index",caracal,0.0002808,3.2327490881085506e-05,10
+scanrange,mac_container,10_5,"1\%, index",caracal_native,0.0002554,2.4985329028585284e-05,10
+scanrange,mac_container,10_5,"1\%, index",l,0.0002856,0.0001281008283432321,10
+scanrange,mac_container,10_5,"1\%, scan",postgres,0.0412,0.002347575581554534,10
+scanrange,mac_container,10_5,"1\%, scan",mysql,0.0417,0.0012516655570345705,10
+scanrange,mac_container,10_5,"1\%, scan",duckdb,0.0566,0.0029514591494904873,10
+scanrange,mac_container,10_5,"1\%, scan",caracal,0.0036668,0.0001441933886602757,10
+scanrange,mac_container,10_5,"1\%, scan",caracal_native,0.001972,0.0001513215854470942,10
+scanrange,mac_container,10_5,"1\%, scan",l,0.0003358,3.996887678070415e-05,10
+scanrange,mac_container,10_5,"5\%, index",postgres,0.0453,0.003301514803843835,10
+scanrange,mac_container,10_5,"5\%, index",mysql,0.0166,0.000843274042711568,10
+scanrange,mac_container,10_5,"5\%, index",duckdb,0.0603,0.003831158803518563,10
+scanrange,mac_container,10_5,"5\%, index",caracal,0.0017492,8.19631353448339e-05,10
+scanrange,mac_container,10_5,"5\%, index",caracal_native,0.0013909999999999999,0.00012207374820165064,10
+scanrange,mac_container,10_5,"5\%, index",l,0.000579,4.8716869083853615e-05,10
+scanrange,mac_container,10_5,"5\%, scan",postgres,0.0488,0.0026161889160464776,10
+scanrange,mac_container,10_5,"5\%, scan",mysql,0.0436,0.0017763883459298972,10
+scanrange,mac_container,10_5,"5\%, scan",duckdb,0.058,0.0037118429085533484,10
+scanrange,mac_container,10_5,"5\%, scan",caracal,0.0046597,0.0007547610438631112,10
+scanrange,mac_container,10_5,"5\%, scan",caracal_native,0.0029281,0.0002064544340365044,10
+scanrange,mac_container,10_5,"5\%, scan",l,0.0007818,0.00010465583808103802,10
+scanrange,mac_container,10_5,"10\%, index",postgres,0.0558,0.0026583202716502522,10
+scanrange,mac_container,10_5,"10\%, index",mysql,0.025,0.0008164965809277253,10
+scanrange,mac_container,10_5,"10\%, index",duckdb,0.0626,0.002065591117977291,10
+scanrange,mac_container,10_5,"10\%, index",caracal,0.0029417,0.00027165012219560825,10
+scanrange,mac_container,10_5,"10\%, index",caracal_native,0.0029222,0.00019337114572758786,10
+scanrange,mac_container,10_5,"10\%, index",l,0.0008841000000000001,0.0001341222079547853,10
+scanrange,mac_container,10_5,"10\%, scan",postgres,0.0597,0.0025841396591085738,10
+scanrange,mac_container,10_5,"10\%, scan",mysql,0.0455,0.0012692955176439858,10
+scanrange,mac_container,10_5,"10\%, scan",duckdb,0.0616,0.004695151163109069,10
+scanrange,mac_container,10_5,"10\%, scan",caracal,0.0055575,0.0005009141088494558,10
+scanrange,mac_container,10_5,"10\%, scan",caracal_native,0.003986,0.0002149537417936963,10
+scanrange,mac_container,10_5,"10\%, scan",l,0.0012885,0.00014953204784705294,10
+scanrange,mac_container,10_5,"20\%, index",postgres,0.0775,0.003439961240091715,10
+scanrange,mac_container,10_5,"20\%, index",mysql,0.0503,0.0018885620632287045,10
+scanrange,mac_container,10_5,"20\%, index",duckdb,0.0665,0.0023213980461973516,10
+scanrange,mac_container,10_5,"20\%, index",caracal,0.0064326,0.0008908136355789204,10
+scanrange,mac_container,10_5,"20\%, index",caracal_native,0.0075298,0.0017377721881126356,10
+scanrange,mac_container,10_5,"20\%, index",l,0.001692,0.0002481513874857666,10
+scanrange,mac_container,10_5,"20\%, scan",postgres,0.0841,0.009503800409426862,10
+scanrange,mac_container,10_5,"20\%, scan",mysql,0.0513,0.0027908580918579303,10
+scanrange,mac_container,10_5,"20\%, scan",duckdb,0.0674,0.005146735750831676,10
+scanrange,mac_container,10_5,"20\%, scan",caracal,0.0088127,0.001320372426417806,10
+scanrange,mac_container,10_5,"20\%, scan",caracal_native,0.0064417,0.0002693123135362031,10
+scanrange,mac_container,10_5,"20\%, scan",l,0.0022054,0.0003111238410094033,10
+scanrange,mac_container,10_5,"40\%, index",postgres,0.1206,0.007136759301905406,10
+scanrange,mac_container,10_5,"40\%, index",mysql,0.0591,0.0016633299933166185,10
+scanrange,mac_container,10_5,"40\%, index",duckdb,0.0767,0.0024966644414765363,10
+scanrange,mac_container,10_5,"40\%, index",caracal,0.018156600000000002,0.001481924814407113,10
+scanrange,mac_container,10_5,"40\%, index",caracal_native,0.0187515,0.002627416950796606,10
+scanrange,mac_container,10_5,"40\%, index",l,0.0030838000000000003,0.000189352581181245,10
+scanrange,mac_container,10_5,"40\%, scan",postgres,0.1212,0.009199033765685517,10
+scanrange,mac_container,10_5,"40\%, scan",mysql,0.0596,0.0020110804171997797,10
+scanrange,mac_container,10_5,"40\%, scan",duckdb,0.0771,0.004228212125447088,10
+scanrange,mac_container,10_5,"40\%, scan",caracal,0.011529600000000001,0.0002470533905409473,10
+scanrange,mac_container,10_5,"40\%, scan",caracal_native,0.0127167,0.001352958080158682,10
+scanrange,mac_container,10_5,"40\%, scan",l,0.0037184,0.0002000828717195841,10
+scanrange,mac_container,10_7,"1\%, index",postgres,0.3336,0.015777621282478966,10
+scanrange,mac_container,10_7,"1\%, index",mysql,0.3771,0.152965827701629,10
+scanrange,mac_container,10_7,"1\%, index",duckdb,0.1315,0.00899691305084385,10
+scanrange,mac_container,10_7,"1\%, index",caracal,0.0451982,0.0018375641364468222,10
+scanrange,mac_container,10_7,"1\%, index",caracal_native,0.0497144,0.0007955794813286174,10
+scanrange,mac_container,10_7,"1\%, index",l,0.0548328,0.05101830246272192,10
+scanrange,mac_container,10_7,"1\%, scan",postgres,0.48569999999999997,0.01527561600867359,10
+scanrange,mac_container,10_7,"1\%, scan",mysql,4.1126000000000005,0.07787340153522698,10
+scanrange,mac_container,10_7,"1\%, scan",duckdb,0.126,0.010413666234542204,10
+scanrange,mac_container,10_7,"1\%, scan",caracal,0.4125026,0.006257330229418944,10
+scanrange,mac_container,10_7,"1\%, scan",caracal_native,0.2242048,0.001507210137970149,10
+scanrange,mac_container,10_7,"1\%, scan",l,0.0383521,0.021166449087858096,10
+scanrange,mac_container,10_7,"5\%, index",postgres,1.4289,0.01723336557056948,10
+scanrange,mac_container,10_7,"5\%, index",mysql,1.0929,0.05131698873992246,10
+scanrange,mac_container,10_7,"5\%, index",duckdb,0.3218,0.012281874630708638,10
+scanrange,mac_container,10_7,"5\%, index",caracal,0.2496398,0.0017201459757176906,10
+scanrange,mac_container,10_7,"5\%, index",caracal_native,0.2485519,0.0021978256654146978,10
+scanrange,mac_container,10_7,"5\%, index",l,0.1991159,0.11519462547016293,10
+scanrange,mac_container,10_7,"5\%, scan",postgres,1.4445,0.03015975979863086,10
+scanrange,mac_container,10_7,"5\%, scan",mysql,4.3355,0.05379436153848599,10
+scanrange,mac_container,10_7,"5\%, scan",duckdb,0.3136,0.007919034733546205,10
+scanrange,mac_container,10_7,"5\%, scan",caracal,0.4913097,0.010798827694091006,10
+scanrange,mac_container,10_7,"5\%, scan",caracal_native,0.3190121,0.0073793307352360855,10
+scanrange,mac_container,10_7,"5\%, scan",l,0.0584162,0.010831572285581525,10
+scanrange,mac_container,10_7,"10\%, index",postgres,3.3649,1.156947943705526,10
+scanrange,mac_container,10_7,"10\%, index",mysql,4.7969,0.32264271605325634,10
+scanrange,mac_container,10_7,"10\%, index",duckdb,0.5879,0.021814623026258723,10
+scanrange,mac_container,10_7,"10\%, index",caracal,0.501776,0.020938795142032406,10
+scanrange,mac_container,10_7,"10\%, index",caracal_native,0.4855552,0.0013754612802014201,10
+scanrange,mac_container,10_7,"10\%, index",l,0.241034,0.004920330025064941,10
+scanrange,mac_container,10_7,"10\%, scan",postgres,3.0772,0.47925840860878194,10
+scanrange,mac_container,10_7,"10\%, scan",mysql,4.77,0.37447177612085947,10
+scanrange,mac_container,10_7,"10\%, scan",duckdb,0.5369,0.010805862606320093,10
+scanrange,mac_container,10_7,"10\%, scan",caracal,0.5849359000000001,0.011287108521081333,10
+scanrange,mac_container,10_7,"10\%, scan",caracal_native,0.4268378,0.008896501369764541,10
+scanrange,mac_container,10_7,"10\%, scan",l,0.0894983,0.012785755485869597,10
+scanrange,mac_container,10_7,"20\%, index",postgres,6.1761,0.6201283827653038,10
+scanrange,mac_container,10_7,"20\%, index",mysql,5.2468,0.32143179680921435,10
+scanrange,mac_container,10_7,"20\%, index",duckdb,1.1138,0.05782502341835526,10
+scanrange,mac_container,10_7,"20\%, index",caracal,0.9918934,0.006119217255680848,10
+scanrange,mac_container,10_7,"20\%, index",caracal_native,0.9804145,0.007701219041309119,10
+scanrange,mac_container,10_7,"20\%, index",l,0.521428,0.01922938891962568,10
+scanrange,mac_container,10_7,"20\%, scan",postgres,5.3275,0.17970546890830988,10
+scanrange,mac_container,10_7,"20\%, scan",mysql,5.2251,0.25395207334368347,10
+scanrange,mac_container,10_7,"20\%, scan",duckdb,1.086,0.04203173404306164,10
+scanrange,mac_container,10_7,"20\%, scan",caracal,0.7838553,0.01563836893349175,10
+scanrange,mac_container,10_7,"20\%, scan",caracal_native,0.6716532000000001,0.010444543762175556,10
+scanrange,mac_container,10_7,"20\%, scan",l,0.1936704,0.04378929714033378,10
+scanrange,mac_container,10_7,"40\%, index",postgres,12.2612,0.6488399562980759,10
+scanrange,mac_container,10_7,"40\%, index",mysql,6.3698,0.28459554146581806,10
+scanrange,mac_container,10_7,"40\%, index",duckdb,2.1342,0.08703868871561277,10
+scanrange,mac_container,10_7,"40\%, index",caracal,1.9767163,0.007662996325053117,10
+scanrange,mac_container,10_7,"40\%, index",caracal_native,1.9679958,0.013287119809968037,10
+scanrange,mac_container,10_7,"40\%, index",l,1.0014968,0.06781922991764373,10
+scanrange,mac_container,10_7,"40\%, scan",postgres,10.4928,0.8148961488026147,10
+scanrange,mac_container,10_7,"40\%, scan",mysql,6.538,0.46583401908118865,10
+scanrange,mac_container,10_7,"40\%, scan",duckdb,2.1236,0.10898236350692508,10
+scanrange,mac_container,10_7,"40\%, scan",caracal,1.2080831,0.028005247676700443,10
+scanrange,mac_container,10_7,"40\%, scan",caracal_native,1.1659184,0.04829746583920208,10
+scanrange,mac_container,10_7,"40\%, scan",l,0.3769108,0.2834774328516783,10
+scanrange,mint_laptop,10_5,"1\%, index",postgres,0.029,0.00047140452079103126,10
+scanrange,mint_laptop,10_5,"1\%, index",mysql,0.013600000000000001,0.0006992058987801012,10
+scanrange,mint_laptop,10_5,"1\%, index",duckdb,0.0415,0.0005270462766947304,10
+scanrange,mint_laptop,10_5,"1\%, index",caracal,0.0002519,2.84349159387617e-05,10
+scanrange,mint_laptop,10_5,"1\%, index",caracal_native,0.00022019999999999999,2.7679916505975547e-05,10
+scanrange,mint_laptop,10_5,"1\%, index",l,5.38e-05,3.1552425509864616e-06,10
+scanrange,mint_laptop,10_5,"1\%, scan",postgres,0.0335,0.000971825315807551,10
+scanrange,mint_laptop,10_5,"1\%, scan",mysql,0.0361,0.0005676462121975458,10
+scanrange,mint_laptop,10_5,"1\%, scan",duckdb,0.0399,0.001595131481867386,10
+scanrange,mint_laptop,10_5,"1\%, scan",caracal,0.0030581,3.5189802815904167e-05,10
+scanrange,mint_laptop,10_5,"1\%, scan",caracal_native,0.0013668,2.8533800619226588e-05,10
+scanrange,mint_laptop,10_5,"1\%, scan",l,9.58e-05,7.177124153246279e-06,10
+scanrange,mint_laptop,10_5,"5\%, index",postgres,0.0358,0.00042163702135578134,10
+scanrange,mint_laptop,10_5,"5\%, index",mysql,0.0155,0.0015811388300841897,10
+scanrange,mint_laptop,10_5,"5\%, index",duckdb,0.0429,0.0009944289260117513,10
+scanrange,mint_laptop,10_5,"5\%, index",caracal,0.0013843,6.619676057868022e-05,10
+scanrange,mint_laptop,10_5,"5\%, index",caracal_native,0.0012637,4.123658030869627e-05,10
+scanrange,mint_laptop,10_5,"5\%, index",l,0.0003762,4.9138805665402796e-05,10
+scanrange,mint_laptop,10_5,"5\%, scan",postgres,0.04,0.0004714045207910321,10
+scanrange,mint_laptop,10_5,"5\%, scan",mysql,0.037,0.0004714045207910321,10
+scanrange,mint_laptop,10_5,"5\%, scan",duckdb,0.0416,0.0010749676997731381,10
+scanrange,mint_laptop,10_5,"5\%, scan",caracal,0.0040324,6.999714279883145e-05,10
+scanrange,mint_laptop,10_5,"5\%, scan",caracal_native,0.00232,0.00011319697679512271,10
+scanrange,mint_laptop,10_5,"5\%, scan",l,0.0005388,3.993550355816794e-05,10
+scanrange,mint_laptop,10_5,"10\%, index",postgres,0.045,0.0,10
+scanrange,mint_laptop,10_5,"10\%, index",mysql,0.0211,0.0011972189997378647,10
+scanrange,mint_laptop,10_5,"10\%, index",duckdb,0.0452,0.00042163702135578426,10
+scanrange,mint_laptop,10_5,"10\%, index",caracal,0.0035061,0.00011302747945128698,10
+scanrange,mint_laptop,10_5,"10\%, index",caracal_native,0.0031183,9.037459082433883e-05,10
+scanrange,mint_laptop,10_5,"10\%, index",l,0.0007739,3.5363037828281164e-05,10
+scanrange,mint_laptop,10_5,"10\%, scan",postgres,0.0485,0.0005270462766947304,10
+scanrange,mint_laptop,10_5,"10\%, scan",mysql,0.0377,0.0004830458915396484,10
+scanrange,mint_laptop,10_5,"10\%, scan",duckdb,0.0435,0.0005270462766947304,10
+scanrange,mint_laptop,10_5,"10\%, scan",caracal,0.0051509,8.786409960842943e-05,10
+scanrange,mint_laptop,10_5,"10\%, scan",caracal_native,0.0035813,1.2710887721424678e-05,10
+scanrange,mint_laptop,10_5,"10\%, scan",l,0.0011541,7.179515613496807e-05,10
+scanrange,mint_laptop,10_5,"20\%, index",postgres,0.0624,0.0014298407059684824,10
+scanrange,mint_laptop,10_5,"20\%, index",mysql,0.041100000000000005,0.0005676462121975472,10
+scanrange,mint_laptop,10_5,"20\%, index",duckdb,0.0505,0.0009718253158075478,10
+scanrange,mint_laptop,10_5,"20\%, index",caracal,0.0074154,0.00020191868550373333,10
+scanrange,mint_laptop,10_5,"20\%, index",caracal_native,0.0067085,0.00013005319424502166,10
+scanrange,mint_laptop,10_5,"20\%, index",l,0.0015751,4.3324229812991344e-05,10
+scanrange,mint_laptop,10_5,"20\%, scan",postgres,0.06420000000000001,0.0013165611772087678,10
+scanrange,mint_laptop,10_5,"20\%, scan",mysql,0.0412,0.00042163702135578426,10
+scanrange,mint_laptop,10_5,"20\%, scan",duckdb,0.049100000000000005,0.0009944289260117526,10
+scanrange,mint_laptop,10_5,"20\%, scan",caracal,0.0074058,0.0001045443021456029,10
+scanrange,mint_laptop,10_5,"20\%, scan",caracal_native,0.0059829,0.00010238321259963597,10
+scanrange,mint_laptop,10_5,"20\%, scan",l,0.0021925,3.0522305140849176e-05,10
+scanrange,mint_laptop,10_5,"40\%, index",postgres,0.1016,0.00397771570404701,10
+scanrange,mint_laptop,10_5,"40\%, index",mysql,0.0494,0.0009660917830792942,10
+scanrange,mint_laptop,10_5,"40\%, index",duckdb,0.0607,0.0014181364924121778,10
+scanrange,mint_laptop,10_5,"40\%, index",caracal,0.0152331,0.0002719846605151762,10
+scanrange,mint_laptop,10_5,"40\%, index",caracal_native,0.0142192,0.0001802453882905193,10
+scanrange,mint_laptop,10_5,"40\%, index",l,0.003796,0.0001799172649364765,10
+scanrange,mint_laptop,10_5,"40\%, scan",postgres,0.1033,0.004001388647846032,10
+scanrange,mint_laptop,10_5,"40\%, scan",mysql,0.0488,0.0006324555320336764,10
+scanrange,mint_laptop,10_5,"40\%, scan",duckdb,0.0579,0.0007378647873726202,10
+scanrange,mint_laptop,10_5,"40\%, scan",caracal,0.0119553,8.676283126367471e-05,10
+scanrange,mint_laptop,10_5,"40\%, scan",caracal_native,0.0108098,0.0001487800763244565,10
+scanrange,mint_laptop,10_5,"40\%, scan",l,0.0038318000000000002,0.00012399892472652078,10
+scanrange,mint_laptop,10_7,"1\%, index",postgres,0.2611,0.008659612513784264,10
+scanrange,mint_laptop,10_7,"1\%, index",mysql,0.3671,0.10169065290816502,10
+scanrange,mint_laptop,10_7,"1\%, index",duckdb,0.11510000000000001,0.005300943312279427,10
+scanrange,mint_laptop,10_7,"1\%, index",caracal,0.0436081,0.00022556469877472654,10
+scanrange,mint_laptop,10_7,"1\%, index",caracal_native,0.0409725,0.00022387310393762443,10
+scanrange,mint_laptop,10_7,"1\%, index",l,0.0157875,0.0001634681416464176,10
+scanrange,mint_laptop,10_7,"1\%, scan",postgres,0.4704,0.01399364935326814,10
+scanrange,mint_laptop,10_7,"1\%, scan",mysql,4.2047,0.1832612282447592,10
+scanrange,mint_laptop,10_7,"1\%, scan",duckdb,0.1164,0.004695151163109067,10
+scanrange,mint_laptop,10_7,"1\%, scan",caracal,0.3603557,0.0023580748762968146,10
+scanrange,mint_laptop,10_7,"1\%, scan",caracal_native,0.1527669,0.0001768253689692477,10
+scanrange,mint_laptop,10_7,"1\%, scan",l,0.0233258,0.0002039470519522166,10
+scanrange,mint_laptop,10_7,"5\%, index",postgres,1.2484,0.05991697960048091,10
+scanrange,mint_laptop,10_7,"5\%, index",mysql,1.0474,0.03827444752486097,10
+scanrange,mint_laptop,10_7,"5\%, index",duckdb,0.3425,0.0251274528929792,10
+scanrange,mint_laptop,10_7,"5\%, index",caracal,0.2197596,0.0006977511813756471,10
+scanrange,mint_laptop,10_7,"5\%, index",caracal_native,0.2068846,0.00042556895250162936,10
+scanrange,mint_laptop,10_7,"5\%, index",l,0.076583,0.0013549214819399016,10
+scanrange,mint_laptop,10_7,"5\%, scan",postgres,1.3387,0.06276596742396844,10
+scanrange,mint_laptop,10_7,"5\%, scan",mysql,4.1813,0.12326669370830773,10
+scanrange,mint_laptop,10_7,"5\%, scan",duckdb,0.3285,0.01567907310185564,10
+scanrange,mint_laptop,10_7,"5\%, scan",caracal,0.4607139,0.000721648029012607,10
+scanrange,mint_laptop,10_7,"5\%, scan",caracal_native,0.2598117,0.0004305296608700608,10
+scanrange,mint_laptop,10_7,"5\%, scan",l,0.050215499999999996,0.0004871945196736101,10
+scanrange,mint_laptop,10_7,"10\%, index",postgres,2.5724,0.05734340996720262,10
+scanrange,mint_laptop,10_7,"10\%, index",mysql,4.5659,0.21686936672158708,10
+scanrange,mint_laptop,10_7,"10\%, index",duckdb,0.6129,0.02592489151375568,10
+scanrange,mint_laptop,10_7,"10\%, index",caracal,0.4392253,0.0009574433606688643,10
+scanrange,mint_laptop,10_7,"10\%, index",caracal_native,0.4163918,0.0020063867911137034,10
+scanrange,mint_laptop,10_7,"10\%, index",l,0.1531456,0.003335357825214891,10
+scanrange,mint_laptop,10_7,"10\%, scan",postgres,2.7151,0.10384438143470033,10
+scanrange,mint_laptop,10_7,"10\%, scan",mysql,4.4874,0.21356248109940404,10
+scanrange,mint_laptop,10_7,"10\%, scan",duckdb,0.5891,0.03271238297648155,10
+scanrange,mint_laptop,10_7,"10\%, scan",caracal,0.5683485,0.0007907608502083491,10
+scanrange,mint_laptop,10_7,"10\%, scan",caracal_native,0.3712055,0.00046628800113235146,10
+scanrange,mint_laptop,10_7,"10\%, scan",l,0.0757669,0.0006578207202574265,10
+scanrange,mint_laptop,10_7,"20\%, index",postgres,5.1426,0.22907359322084925,10
+scanrange,mint_laptop,10_7,"20\%, index",mysql,5.0753,0.11829628528027036,10
+scanrange,mint_laptop,10_7,"20\%, index",duckdb,1.1871,0.06812480377137892,10
+scanrange,mint_laptop,10_7,"20\%, index",caracal,0.8738456,0.0025126692845126608,10
+scanrange,mint_laptop,10_7,"20\%, index",caracal_native,0.8338124,0.0022395623679638847,10
+scanrange,mint_laptop,10_7,"20\%, index",l,0.3026079,0.0014012796096584178,10
+scanrange,mint_laptop,10_7,"20\%, scan",postgres,4.8223,0.14687791604670258,10
+scanrange,mint_laptop,10_7,"20\%, scan",mysql,4.9384999999999994,0.1876777675816837,10
+scanrange,mint_laptop,10_7,"20\%, scan",duckdb,1.1685,0.06967743138523722,10
+scanrange,mint_laptop,10_7,"20\%, scan",caracal,0.7959974,0.0027597884057377385,10
+scanrange,mint_laptop,10_7,"20\%, scan",caracal_native,0.6207537,0.0008516178133411708,10
+scanrange,mint_laptop,10_7,"20\%, scan",l,0.1427845,0.0009886626489017075,10
+scanrange,mint_laptop,10_7,"40\%, index",postgres,10.4299,0.4776257135270485,10
+scanrange,mint_laptop,10_7,"40\%, index",mysql,6.074,0.09386160024205849,10
+scanrange,mint_laptop,10_7,"40\%, index",duckdb,2.3086,0.13238009249463797,10
+scanrange,mint_laptop,10_7,"40\%, index",caracal,1.7358729,0.005166345462058602,10
+scanrange,mint_laptop,10_7,"40\%, index",caracal_native,1.6630317,0.005105343693947909,10
+scanrange,mint_laptop,10_7,"40\%, index",l,0.6056303000000001,0.002928584756802796,10
+scanrange,mint_laptop,10_7,"40\%, scan",postgres,9.3886,0.3543373157505901,10
+scanrange,mint_laptop,10_7,"40\%, scan",mysql,5.9934,0.16516940798263258,10
+scanrange,mint_laptop,10_7,"40\%, scan",duckdb,2.2923999999999998,0.11488951214101313,10
+scanrange,mint_laptop,10_7,"40\%, scan",caracal,1.2509535,0.00479361063755124,10
+scanrange,mint_laptop,10_7,"40\%, scan",caracal_native,1.110749,0.0018851759128055404,10
+scanrange,mint_laptop,10_7,"40\%, scan",l,0.28065819999999997,0.004368939200004194,10
+multipoint,mac_container,10_5,"1\%, index",postgres,0.03522,0.0020232324107119027,50
+multipoint,mac_container,10_5,"1\%, index",mysql,0.008539999999999999,0.0006455499158682857,50
+multipoint,mac_container,10_5,"1\%, index",duckdb,0.05674,0.0022113805827203635,50
+multipoint,mac_container,10_5,"1\%, index",caracal,0.0004648,7.124691185574006e-05,50
+multipoint,mac_container,10_5,"1\%, index",caracal_native,0.00051204,4.508584102824844e-05,50
+multipoint,mac_container,10_5,"1\%, index",l,0.00020748,5.9958570730810727e-05,50
+multipoint,mac_container,10_5,"1\%, scan",postgres,0.03966,0.0025762652924617175,50
+multipoint,mac_container,10_5,"1\%, scan",mysql,0.04716,0.003829850532597953,50
+multipoint,mac_container,10_5,"1\%, scan",duckdb,0.05736,0.002946876589315043,50
+multipoint,mac_container,10_5,"1\%, scan",caracal,0.00498298,0.000510607660797707,50
+multipoint,mac_container,10_5,"1\%, scan",caracal_native,0.00411628,0.0036957142031034283,50
+multipoint,mac_container,10_5,"1\%, scan",l,0.00021976,5.5786239251233975e-05,50
+multipoint,mac_container,10_5,"5\%, index",postgres,0.04322,0.0021973081862374515,50
+multipoint,mac_container,10_5,"5\%, index",mysql,0.01604,0.0013844618788097964,50
+multipoint,mac_container,10_5,"5\%, index",duckdb,0.06008,0.002406114659591692,50
+multipoint,mac_container,10_5,"5\%, index",caracal,0.00178508,0.00032444280902268525,50
+multipoint,mac_container,10_5,"5\%, index",caracal_native,0.00209836,0.0003564335104152509,50
+multipoint,mac_container,10_5,"5\%, index",l,0.0002899,5.188065189274636e-05,50
+multipoint,mac_container,10_5,"5\%, scan",postgres,0.04834,0.003061345575836528,50
+multipoint,mac_container,10_5,"5\%, scan",mysql,0.04716,0.002435787598393957,50
+multipoint,mac_container,10_5,"5\%, scan",duckdb,0.05982,0.0031473344731239306,50
+multipoint,mac_container,10_5,"5\%, scan",caracal,0.00507468,0.0005704792271164907,50
+multipoint,mac_container,10_5,"5\%, scan",caracal_native,0.00402386,0.00037411686540383585,50
+multipoint,mac_container,10_5,"5\%, scan",l,0.00034092,6.271114212752607e-05,50
+multipoint,mac_container,10_5,"10\%, index",postgres,0.05448,0.003459621307576415,50
+multipoint,mac_container,10_5,"10\%, index",mysql,0.02414,0.0018736627884702094,50
+multipoint,mac_container,10_5,"10\%, index",duckdb,0.06362,0.002641041847607935,50
+multipoint,mac_container,10_5,"10\%, index",caracal,0.00327138,0.0003196326903411068,50
+multipoint,mac_container,10_5,"10\%, index",caracal_native,0.00434432,0.0008106827669140553,50
+multipoint,mac_container,10_5,"10\%, index",l,0.00045576,0.00013285169881319177,50
+multipoint,mac_container,10_5,"10\%, scan",postgres,0.06006,0.0037055391521563052,50
+multipoint,mac_container,10_5,"10\%, scan",mysql,0.0495,0.002643822217617392,50
+multipoint,mac_container,10_5,"10\%, scan",duckdb,0.06256,0.0030247954897979533,50
+multipoint,mac_container,10_5,"10\%, scan",caracal,0.0064601,0.0003084529038241511,50
+multipoint,mac_container,10_5,"10\%, scan",caracal_native,0.00559952,0.00037951016979732155,50
+multipoint,mac_container,10_5,"10\%, scan",l,0.00057088,0.0002963018069744539,50
+multipoint,mac_container,10_5,"20\%, index",postgres,0.07955999999999999,0.007974858453097384,50
+multipoint,mac_container,10_5,"20\%, index",mysql,0.0387,0.0017756861278080084,50
+multipoint,mac_container,10_5,"20\%, index",duckdb,0.07034,0.003799086893516623,50
+multipoint,mac_container,10_5,"20\%, index",caracal,0.0080882,0.00154263322449185,50
+multipoint,mac_container,10_5,"20\%, index",caracal_native,0.00979284,0.001668227023653849,50
+multipoint,mac_container,10_5,"20\%, index",l,0.000894,0.0009388628162597037,50
+multipoint,mac_container,10_5,"20\%, scan",postgres,0.08234,0.006826150198363074,50
+multipoint,mac_container,10_5,"20\%, scan",mysql,0.05436,0.003503700667486729,50
+multipoint,mac_container,10_5,"20\%, scan",duckdb,0.07138,0.010476192640692416,50
+multipoint,mac_container,10_5,"20\%, scan",caracal,0.00904982,0.0005698956470893847,50
+multipoint,mac_container,10_5,"20\%, scan",caracal_native,0.0099227,0.0014125206048704825,50
+multipoint,mac_container,10_5,"20\%, scan",l,0.0007421,4.3341194995909716e-05,50
+multipoint,mac_container,10_7,"1\%, index",postgres,0.50646,0.15148478875613153,50
+multipoint,mac_container,10_7,"1\%, index",mysql,2.036,0.34202124292541375,50
+multipoint,mac_container,10_7,"1\%, index",duckdb,0.28978,0.011362828765365615,50
+multipoint,mac_container,10_7,"1\%, index",caracal,0.05310514,0.00369229139081599,50
+multipoint,mac_container,10_7,"1\%, index",caracal_native,0.06117046,0.0026686811403724485,50
+multipoint,mac_container,10_7,"1\%, index",l,0.00369564,0.0002771485831514517,50
+multipoint,mac_container,10_7,"1\%, scan",postgres,0.4695,0.09729615005911862,50
+multipoint,mac_container,10_7,"1\%, scan",mysql,4.63206,0.3754835472903098,50
+multipoint,mac_container,10_7,"1\%, scan",duckdb,0.29084,0.016879355824830057,50
+multipoint,mac_container,10_7,"1\%, scan",caracal,0.4428074,0.021765491743977274,50
+multipoint,mac_container,10_7,"1\%, scan",caracal_native,0.27212936,0.012571173110651175,50
+multipoint,mac_container,10_7,"1\%, scan",l,0.00543952,0.00038061755619208184,50
+multipoint,mac_container,10_7,"5\%, index",postgres,1.749,0.42222104666264326,50
+multipoint,mac_container,10_7,"5\%, index",mysql,2.3372,0.42489725048461746,50
+multipoint,mac_container,10_7,"5\%, index",duckdb,0.5764,0.0194736871135365,50
+multipoint,mac_container,10_7,"5\%, index",caracal,0.2511892,0.0070078823084423715,50
+multipoint,mac_container,10_7,"5\%, index",caracal_native,0.30808326,0.04075212764186901,50
+multipoint,mac_container,10_7,"5\%, index",l,0.0119494,0.001154624508271863,50
+multipoint,mac_container,10_7,"5\%, scan",postgres,1.19838,0.32650711090171947,50
+multipoint,mac_container,10_7,"5\%, scan",mysql,4.68856,0.24728122963664712,50
+multipoint,mac_container,10_7,"5\%, scan",duckdb,0.5669,0.02294736657337961,50
+multipoint,mac_container,10_7,"5\%, scan",caracal,0.57766872,0.01219624806817278,50
+multipoint,mac_container,10_7,"5\%, scan",caracal_native,0.44883394,0.04002882026404252,50
+multipoint,mac_container,10_7,"5\%, scan",l,0.01316932,0.000988488527490123,50
+multipoint,mac_container,10_7,"10\%, index",postgres,2.8987600000000002,0.5573105813472705,50
+multipoint,mac_container,10_7,"10\%, index",mysql,3.4014,0.34199588253876595,50
+multipoint,mac_container,10_7,"10\%, index",duckdb,0.93604,0.027968612144797626,50
+multipoint,mac_container,10_7,"10\%, index",caracal,0.48426748000000003,0.0052977555326067394,50
+multipoint,mac_container,10_7,"10\%, index",caracal_native,0.58568138,0.007208567374128302,50
+multipoint,mac_container,10_7,"10\%, index",l,0.02575922,0.0035771540180679377,50
+multipoint,mac_container,10_7,"10\%, scan",postgres,2.87214,0.36766727471718125,50
+multipoint,mac_container,10_7,"10\%, scan",mysql,4.98606,0.3396626423559779,50
+multipoint,mac_container,10_7,"10\%, scan",duckdb,0.9348,0.03012355509279358,50
+multipoint,mac_container,10_7,"10\%, scan",caracal,0.6982678,0.05271613596481844,50
+multipoint,mac_container,10_7,"10\%, scan",caracal_native,0.6304075,0.06885068140704408,50
+multipoint,mac_container,10_7,"10\%, scan",l,0.02833808,0.0038437093045597484,50
+multipoint,mac_container,10_7,"20\%, index",postgres,5.05744,0.5830700997517277,50
+multipoint,mac_container,10_7,"20\%, index",mysql,5.0533,0.36396777442010786,50
+multipoint,mac_container,10_7,"20\%, index",duckdb,1.53124,0.055525893941108094,50
+multipoint,mac_container,10_7,"20\%, index",caracal,0.95286106,0.16435827887226573,50
+multipoint,mac_container,10_7,"20\%, index",caracal_native,1.10998088,0.008009840123350345,50
+multipoint,mac_container,10_7,"20\%, index",l,0.05332426,0.003594436805874958,50
+multipoint,mac_container,10_7,"20\%, scan",postgres,5.04064,0.38623661775906126,50
+multipoint,mac_container,10_7,"20\%, scan",mysql,5.5232,0.40974118261982634,50
+multipoint,mac_container,10_7,"20\%, scan",duckdb,1.53636,0.0632980510387652,50
+multipoint,mac_container,10_7,"20\%, scan",caracal,0.96127,0.0542824863671892,50
+multipoint,mac_container,10_7,"20\%, scan",caracal_native,0.97816918,0.023216075770711733,50
+multipoint,mac_container,10_7,"20\%, scan",l,0.0551453,0.0026775089111686925,50
+multipoint,mint_laptop,10_5,"1\%, index",postgres,0.0288,0.0006388765649999397,50
+multipoint,mint_laptop,10_5,"1\%, index",mysql,0.01352,0.0014032033323209913,50
+multipoint,mint_laptop,10_5,"1\%, index",duckdb,0.0402,0.0007824607964359518,50
+multipoint,mint_laptop,10_5,"1\%, index",caracal,0.00033552,2.1463057963460313e-05,50
+multipoint,mint_laptop,10_5,"1\%, index",caracal_native,0.00035886,1.411036672023771e-05,50
+multipoint,mint_laptop,10_5,"1\%, index",l,6.352e-05,1.2297734983088786e-05,50
+multipoint,mint_laptop,10_5,"1\%, scan",postgres,0.03296,0.0008320125587749171,50
+multipoint,mint_laptop,10_5,"1\%, scan",mysql,0.03776,0.0005174505793221386,50
+multipoint,mint_laptop,10_5,"1\%, scan",duckdb,0.04008,0.0006651683843898751,50
+multipoint,mint_laptop,10_5,"1\%, scan",caracal,0.00337586,8.702333958572871e-05,50
+multipoint,mint_laptop,10_5,"1\%, scan",caracal_native,0.00160426,1.9446220974885627e-05,50
+multipoint,mint_laptop,10_5,"1\%, scan",l,8.296e-05,8.334731855437272e-06,50
+multipoint,mint_laptop,10_5,"5\%, index",postgres,0.03542,0.0004985693819032869,50
+multipoint,mint_laptop,10_5,"5\%, index",mysql,0.01668,0.0026529921498072277,50
+multipoint,mint_laptop,10_5,"5\%, index",duckdb,0.04412,0.001042759290908267,50
+multipoint,mint_laptop,10_5,"5\%, index",caracal,0.00190784,9.848264324442234e-05,50
+multipoint,mint_laptop,10_5,"5\%, index",caracal_native,0.00201012,7.507782085059117e-05,50
+multipoint,mint_laptop,10_5,"5\%, index",l,0.000179,3.297741960920583e-05,50
+multipoint,mint_laptop,10_5,"5\%, scan",postgres,0.03886,0.000756198872449489,50
+multipoint,mint_laptop,10_5,"5\%, scan",mysql,0.03932,0.0005869325309764044,50
+multipoint,mint_laptop,10_5,"5\%, scan",duckdb,0.04276,0.0010214035960982542,50
+multipoint,mint_laptop,10_5,"5\%, scan",caracal,0.00467476,0.000154081552750351,50
+multipoint,mint_laptop,10_5,"5\%, scan",caracal_native,0.0031032,4.5976036349030185e-05,50
+multipoint,mint_laptop,10_5,"5\%, scan",l,0.00019992,5.985833616267049e-06,50
+multipoint,mint_laptop,10_5,"10\%, index",postgres,0.04398,0.0005886685079439009,50
+multipoint,mint_laptop,10_5,"10\%, index",mysql,0.02058,0.0011967643452071854,50
+multipoint,mint_laptop,10_5,"10\%, index",duckdb,0.04672,0.0012942573317607003,50
+multipoint,mint_laptop,10_5,"10\%, index",caracal,0.00413846,0.00013482735899918041,50
+multipoint,mint_laptop,10_5,"10\%, index",caracal_native,0.00441198,9.339984049280619e-05,50
+multipoint,mint_laptop,10_5,"10\%, index",l,0.00036556,5.248718405283254e-05,50
+multipoint,mint_laptop,10_5,"10\%, scan",postgres,0.04696,0.0009026039427960759,50
+multipoint,mint_laptop,10_5,"10\%, scan",mysql,0.04132,0.0005126959555693246,50
+multipoint,mint_laptop,10_5,"10\%, scan",duckdb,0.04582,0.0013656126680664888,50
+multipoint,mint_laptop,10_5,"10\%, scan",caracal,0.00634258,0.0002579831579695046,50
+multipoint,mint_laptop,10_5,"10\%, scan",caracal_native,0.00498862,7.257589693780249e-05,50
+multipoint,mint_laptop,10_5,"10\%, scan",l,0.00043412,4.5440537507599883e-05,50
+multipoint,mint_laptop,10_5,"20\%, index",postgres,0.06064,0.0012898346674623683,50
+multipoint,mint_laptop,10_5,"20\%, index",mysql,0.03252,0.0005046720495044489,50
+multipoint,mint_laptop,10_5,"20\%, index",duckdb,0.05292,0.0009864386572361191,50
+multipoint,mint_laptop,10_5,"20\%, index",caracal,0.00754056,0.00010377038231064754,50
+multipoint,mint_laptop,10_5,"20\%, index",caracal_native,0.00836052,7.020094772312193e-05,50
+multipoint,mint_laptop,10_5,"20\%, index",l,0.0006558,6.203586849228305e-05,50
+multipoint,mint_laptop,10_5,"20\%, scan",postgres,0.06386,0.0015909181022803374,50
+multipoint,mint_laptop,10_5,"20\%, scan",mysql,0.045899999999999996,0.0013887301496588284,50
+multipoint,mint_laptop,10_5,"20\%, scan",duckdb,0.05164,0.0008980704940286693,50
+multipoint,mint_laptop,10_5,"20\%, scan",caracal,0.00925522,0.0002348208426934571,50
+multipoint,mint_laptop,10_5,"20\%, scan",caracal_native,0.00865044,4.88860232101786e-05,50
+multipoint,mint_laptop,10_5,"20\%, scan",l,0.00079462,3.822430576243876e-05,50
+multipoint,mint_laptop,10_7,"1\%, index",postgres,0.37958,0.08841185856373497,50
+multipoint,mint_laptop,10_7,"1\%, index",mysql,0.9196000000000001,0.0075051003066078275,50
+multipoint,mint_laptop,10_7,"1\%, index",duckdb,0.24874,0.005122220500636702,50
+multipoint,mint_laptop,10_7,"1\%, index",caracal,0.04876026,0.0002524202690849094,50
+multipoint,mint_laptop,10_7,"1\%, index",caracal_native,0.05352912,0.00023650720660375296,50
+multipoint,mint_laptop,10_7,"1\%, index",l,0.00313868,0.00022871838490125086,50
+multipoint,mint_laptop,10_7,"1\%, scan",postgres,0.41112,0.013838190279226592,50
+multipoint,mint_laptop,10_7,"1\%, scan",mysql,4.3606,0.24943953502332591,50
+multipoint,mint_laptop,10_7,"1\%, scan",duckdb,0.24612,0.005769872491782521,50
+multipoint,mint_laptop,10_7,"1\%, scan",caracal,0.37723482,0.0025356797316760313,50
+multipoint,mint_laptop,10_7,"1\%, scan",caracal_native,0.18201628,0.0004886395541475841,50
+multipoint,mint_laptop,10_7,"1\%, scan",l,0.0043161,0.0002138977678753119,50
+multipoint,mint_laptop,10_7,"5\%, index",postgres,1.46482,0.0431725016411973,50
+multipoint,mint_laptop,10_7,"5\%, index",mysql,1.59342,0.029345993711898312,50
+multipoint,mint_laptop,10_7,"5\%, index",duckdb,0.52184,0.021450807510607694,50
+multipoint,mint_laptop,10_7,"5\%, index",caracal,0.22910358,0.0006022461728006758,50
+multipoint,mint_laptop,10_7,"5\%, index",caracal_native,0.25521534,0.0005494863876422049,50
+multipoint,mint_laptop,10_7,"5\%, index",l,0.02034768,0.0041803426743631964,50
+multipoint,mint_laptop,10_7,"5\%, scan",postgres,1.06814,0.04053922766397801,50
+multipoint,mint_laptop,10_7,"5\%, scan",mysql,4.52576,0.25141498015213404,50
+multipoint,mint_laptop,10_7,"5\%, scan",duckdb,0.51568,0.022130817003095268,50
+multipoint,mint_laptop,10_7,"5\%, scan",caracal,0.51281834,0.009808948165146483,50
+multipoint,mint_laptop,10_7,"5\%, scan",caracal_native,0.33991264,0.0010145781421510211,50
+multipoint,mint_laptop,10_7,"5\%, scan",l,0.02343764,0.00014421324346895726,50
+multipoint,mint_laptop,10_7,"10\%, index",postgres,2.4236400000000002,0.08167400605643219,50
+multipoint,mint_laptop,10_7,"10\%, index",mysql,2.61194,0.0635235485823155,50
+multipoint,mint_laptop,10_7,"10\%, index",duckdb,0.88268,0.027384965337400258,50
+multipoint,mint_laptop,10_7,"10\%, index",caracal,0.44011164,0.0012245981558312526,50
+multipoint,mint_laptop,10_7,"10\%, index",caracal_native,0.48868416,0.0010959136782630633,50
+multipoint,mint_laptop,10_7,"10\%, index",l,0.04175036,0.0018161201609980754,50
+multipoint,mint_laptop,10_7,"10\%, scan",postgres,2.4590199999999998,0.06312846959549541,50
+multipoint,mint_laptop,10_7,"10\%, scan",mysql,4.7766,0.24384178543992538,50
+multipoint,mint_laptop,10_7,"10\%, scan",duckdb,0.87576,0.02294141607287075,50
+multipoint,mint_laptop,10_7,"10\%, scan",caracal,0.68893548,0.021781220406054912,50
+multipoint,mint_laptop,10_7,"10\%, scan",caracal_native,0.53720354,0.0012545398898010484,50
+multipoint,mint_laptop,10_7,"10\%, scan",l,0.04391044,0.0012854893796940224,50
+multipoint,mint_laptop,10_7,"20\%, index",postgres,4.28858,0.1503617528984479,50
+multipoint,mint_laptop,10_7,"20\%, index",mysql,4.51578,0.5712642724515439,50
+multipoint,mint_laptop,10_7,"20\%, index",duckdb,1.54384,0.06524908631778777,50
+multipoint,mint_laptop,10_7,"20\%, index",caracal,0.81217964,0.0021288890152339215,50
+multipoint,mint_laptop,10_7,"20\%, index",caracal_native,0.89896974,0.002465312215273255,50
+multipoint,mint_laptop,10_7,"20\%, index",l,0.08803794,0.0007280955703696016,50
+multipoint,mint_laptop,10_7,"20\%, scan",postgres,4.30034,0.1298109473072912,50
+multipoint,mint_laptop,10_7,"20\%, scan",mysql,5.2489,0.25839672472177116,50
+multipoint,mint_laptop,10_7,"20\%, scan",duckdb,1.54018,0.07221388017407677,50
+multipoint,mint_laptop,10_7,"20\%, scan",caracal,0.99231474,0.024825330982696053,50
+multipoint,mint_laptop,10_7,"20\%, scan",caracal_native,0.92541084,0.0018636737294376088,50
+multipoint,mint_laptop,10_7,"20\%, scan",l,0.09079809999999999,0.0007772069366963853,50
+smalltable,mac_container,10_5,"Update, 2 processes, scan",postgres,0.09180966666666666,0.002618944014292782,9
+smalltable,mac_container,10_5,"Update, 2 processes, scan",mysql,0.3994187777777778,0.008274345862027072,9
+smalltable,mac_container,10_5,"Update, 2 processes, non-clustered",postgres,0.08766711111111111,0.0031291656813136498,9
+smalltable,mac_container,10_5,"Update, 2 processes, non-clustered",mysql,0.21404277777777778,0.0031137286240847098,9
+smalltable,mac_container,10_5,"Update, 2 processes, clustered",postgres,0.08473244444444444,0.0025018812976993505,9
+smalltable,mac_container,10_5,"Update, 2 processes, clustered",mysql,0.20462255555555556,0.004480091715331033,9
+smalltable,mac_container,10_5,"Update, 10 processes, scan",postgres,0.39215788888888886,0.04541063393205506,9
+smalltable,mac_container,10_5,"Update, 10 processes, scan",mysql,6.048581555555556,0.12398657777165963,9
+smalltable,mac_container,10_5,"Update, 10 processes, non-clustered",postgres,0.13485255555555556,0.00657172509907237,9
+smalltable,mac_container,10_5,"Update, 10 processes, non-clustered",mysql,0.38983344444444445,0.013260230080122197,9
+smalltable,mac_container,10_5,"Update, 10 processes, clustered",postgres,0.133949,0.004149619862107855,9
+smalltable,mac_container,10_5,"Update, 10 processes, clustered",mysql,0.3911907777777778,0.0156171406215877,9
+smalltable,mac_container,10_5,"Search, 2 processes, scan",postgres,0.03601522222222222,0.0014454450679442798,9
+smalltable,mac_container,10_5,"Search, 2 processes, scan",mysql,0.09502022222222223,0.0059658186315412285,9
+smalltable,mac_container,10_5,"Search, 2 processes, non-clustered",postgres,0.030042888888888886,0.001775348166166599,9
+smalltable,mac_container,10_5,"Search, 2 processes, non-clustered",mysql,0.08474911111111111,0.005854451008515754,9
+smalltable,mac_container,10_5,"Search, 10 processes, scan",postgres,0.16300655555555557,0.005118941323924096,9
+smalltable,mac_container,10_5,"Search, 10 processes, scan",mysql,0.33986755555555553,0.015311992204732134,9
+smalltable,mac_container,10_5,"Search, 10 processes, non-clustered",postgres,0.05253411111111111,0.004879295734131219,9
+smalltable,mac_container,10_5,"Search, 10 processes, non-clustered",mysql,0.13246466666666667,0.005669253389997666,9
+smalltable,mac_container,10_5,"Search, 10 processes, clustered",postgres,0.05566588888888889,0.00510209634474998,9
+smalltable,mac_container,10_5,"Search, 10 processes, clustered",mysql,0.1250342222222222,0.008415359614683402,9
+smalltable,mac_container,10_7,"Update, 2 processes, scan",postgres,0.092656,0.002701422865824601,9
+smalltable,mac_container,10_7,"Update, 2 processes, scan",mysql,0.3884421111111111,0.019628183547162763,9
+smalltable,mac_container,10_7,"Update, 2 processes, non-clustered",postgres,0.09066955555555556,0.003558210368679425,9
+smalltable,mac_container,10_7,"Update, 2 processes, non-clustered",mysql,0.2062942222222222,0.006175233007299763,9
+smalltable,mac_container,10_7,"Update, 2 processes, clustered",postgres,0.08684133333333333,0.0022872518991138673,9
+smalltable,mac_container,10_7,"Update, 2 processes, clustered",mysql,0.19561422222222222,0.004606038584775907,9
+smalltable,mac_container,10_7,"Update, 10 processes, scan",postgres,0.34706444444444445,0.04447539195192975,9
+smalltable,mac_container,10_7,"Update, 10 processes, scan",mysql,6.224262777777778,0.4314262432831878,9
+smalltable,mac_container,10_7,"Update, 10 processes, non-clustered",postgres,0.13518866666666668,0.005839346324718204,9
+smalltable,mac_container,10_7,"Update, 10 processes, non-clustered",mysql,0.3979988888888889,0.039626388525969815,9
+smalltable,mac_container,10_7,"Update, 10 processes, clustered",postgres,0.13125222222222221,0.002902130156358328,9
+smalltable,mac_container,10_7,"Update, 10 processes, clustered",mysql,0.3856116666666667,0.007357920120523193,9
+smalltable,mac_container,10_7,"Search, 2 processes, scan",postgres,0.03709933333333333,0.002751410183887528,9
+smalltable,mac_container,10_7,"Search, 2 processes, scan",mysql,0.09414066666666666,0.0024362942145808256,9
+smalltable,mac_container,10_7,"Search, 2 processes, non-clustered",postgres,0.03011222222222222,0.0015940805169264328,9
+smalltable,mac_container,10_7,"Search, 2 processes, non-clustered",mysql,0.08101622222222223,0.0007449321743920341,9
+smalltable,mac_container,10_7,"Search, 10 processes, scan",postgres,0.16229333333333334,0.017284736648268607,9
+smalltable,mac_container,10_7,"Search, 10 processes, scan",mysql,0.3184431111111111,0.013760473451560859,9
+smalltable,mac_container,10_7,"Search, 10 processes, non-clustered",postgres,0.04661255555555556,0.002754757662259564,9
+smalltable,mac_container,10_7,"Search, 10 processes, non-clustered",mysql,0.11915088888888889,0.010950854674915156,9
+smalltable,mac_container,10_7,"Search, 10 processes, clustered",postgres,0.044103444444444445,0.0029178116419292344,9
+smalltable,mac_container,10_7,"Search, 10 processes, clustered",mysql,0.12208955555555556,0.01337138558743176,9
+smalltable,mint_laptop,10_5,"Update, 2 processes, scan",postgres,0.10684211111111111,0.006680242163358386,9
+smalltable,mint_laptop,10_5,"Update, 2 processes, scan",mysql,0.7308778888888889,0.01648465530762203,9
+smalltable,mint_laptop,10_5,"Update, 2 processes, non-clustered",postgres,0.11160022222222223,0.00666015453607831,9
+smalltable,mint_laptop,10_5,"Update, 2 processes, non-clustered",mysql,0.2876331111111111,0.012259871435341838,9
+smalltable,mint_laptop,10_5,"Update, 2 processes, clustered",postgres,0.09652577777777778,0.0018958354871782635,9
+smalltable,mint_laptop,10_5,"Update, 2 processes, clustered",mysql,0.2656441111111111,0.008720314378570938,9
+smalltable,mint_laptop,10_5,"Update, 10 processes, scan",postgres,0.26124555555555556,0.006772030273690288,9
+smalltable,mint_laptop,10_5,"Update, 10 processes, scan",mysql,11.445825,0.5392371574645981,9
+smalltable,mint_laptop,10_5,"Update, 10 processes, non-clustered",postgres,0.1168118888888889,0.001976196311379792,9
+smalltable,mint_laptop,10_5,"Update, 10 processes, non-clustered",mysql,0.5522614444444445,0.03145201375950001,9
+smalltable,mint_laptop,10_5,"Update, 10 processes, clustered",postgres,0.11875444444444444,0.006804712817436002,9
+smalltable,mint_laptop,10_5,"Update, 10 processes, clustered",mysql,3.259600333333333,3.247509464879779,9
+smalltable,mint_laptop,10_5,"Search, 2 processes, scan",postgres,0.016096,0.0006534661429638115,9
+smalltable,mint_laptop,10_5,"Search, 2 processes, scan",mysql,0.059424222222222225,0.0037614231275468666,9
+smalltable,mint_laptop,10_5,"Search, 2 processes, non-clustered",postgres,0.010878666666666667,0.0003945320012369085,9
+smalltable,mint_laptop,10_5,"Search, 2 processes, non-clustered",mysql,0.04825722222222222,0.002000662376425478,9
+smalltable,mint_laptop,10_5,"Search, 10 processes, scan",postgres,0.24358388888888888,0.005477543369167525,9
+smalltable,mint_laptop,10_5,"Search, 10 processes, scan",mysql,0.4575492222222222,0.01654678481441166,9
+smalltable,mint_laptop,10_5,"Search, 10 processes, non-clustered",postgres,0.03627211111111111,0.0016754492266586615,9
+smalltable,mint_laptop,10_5,"Search, 10 processes, non-clustered",mysql,0.1462758888888889,0.003911402416156019,9
+smalltable,mint_laptop,10_5,"Search, 10 processes, clustered",postgres,0.036348222222222226,0.0015797066007472538,9
+smalltable,mint_laptop,10_5,"Search, 10 processes, clustered",mysql,0.1464598888888889,0.0048955338433220065,9
+smalltable,mint_laptop,10_7,"Update, 2 processes, scan",postgres,0.10641122222222223,0.0010807817515319418,9
+smalltable,mint_laptop,10_7,"Update, 2 processes, scan",mysql,0.7351272222222222,0.023728953225847216,9
+smalltable,mint_laptop,10_7,"Update, 2 processes, non-clustered",postgres,0.11088444444444445,0.0061875282042005925,9
+smalltable,mint_laptop,10_7,"Update, 2 processes, non-clustered",mysql,0.29421933333333333,0.04347290038058193,9
+smalltable,mint_laptop,10_7,"Update, 2 processes, clustered",postgres,0.097374,0.0020453698931978052,9
+smalltable,mint_laptop,10_7,"Update, 2 processes, clustered",mysql,0.25081977777777775,0.013473965301441309,9
+smalltable,mint_laptop,10_7,"Update, 10 processes, scan",postgres,0.26619566666666666,0.008185905508860947,9
+smalltable,mint_laptop,10_7,"Update, 10 processes, scan",mysql,14.622010444444443,8.33270269844543,9
+smalltable,mint_laptop,10_7,"Update, 10 processes, non-clustered",postgres,0.11882255555555556,0.002289598879231421,9
+smalltable,mint_laptop,10_7,"Update, 10 processes, non-clustered",mysql,0.45582133333333336,0.014109312846485481,9
+smalltable,mint_laptop,10_7,"Update, 10 processes, clustered",postgres,0.11913033333333334,0.0036076652768792204,9
+smalltable,mint_laptop,10_7,"Update, 10 processes, clustered",mysql,0.4513337777777778,0.006984072894410866,9
+smalltable,mint_laptop,10_7,"Search, 2 processes, scan",postgres,0.01620522222222222,0.0010156354879800355,9
+smalltable,mint_laptop,10_7,"Search, 2 processes, scan",mysql,0.05895288888888889,0.0014065730912793378,9
+smalltable,mint_laptop,10_7,"Search, 2 processes, non-clustered",postgres,0.011040444444444445,0.0006930977764917282,9
+smalltable,mint_laptop,10_7,"Search, 2 processes, non-clustered",mysql,0.04742866666666667,0.002056583392425408,9
+smalltable,mint_laptop,10_7,"Search, 10 processes, scan",postgres,0.23656155555555555,0.003518423301391946,9
+smalltable,mint_laptop,10_7,"Search, 10 processes, scan",mysql,0.475321,0.010581834812545512,9
+smalltable,mint_laptop,10_7,"Search, 10 processes, non-clustered",postgres,0.03723733333333333,0.0019380032894708926,9
+smalltable,mint_laptop,10_7,"Search, 10 processes, non-clustered",mysql,0.15630211111111111,0.003845795120792464,9
+smalltable,mint_laptop,10_7,"Search, 10 processes, clustered",postgres,0.036442777777777775,0.0016862929592583982,9
+smalltable,mint_laptop,10_7,"Search, 10 processes, clustered",mysql,0.15436155555555556,0.005336310689772269,9
+loop,mac_container,10_5,No loop (one statement),postgres,0.0922,0.005329165037789693,10
+loop,mac_container,10_5,No loop (one statement),mysql,0.0697,0.003093002855909875,10
+loop,mac_container,10_5,Loop in a stored procedure,postgres,1.1199,0.027081974324877654,10
+loop,mac_container,10_5,Loop in a stored procedure,mysql,10.1783,0.06559141203948324,10
+loop,mac_container,10_5,Loop on the server,l,0.0058824,0.0005164830211256815,10
+loop,mac_container,10_5,Loop in the client,l,0.0281981,0.009509873400839782,10
+loop,mac_container,10_7,No loop (one statement),postgres,0.2783,0.0036832956257496587,10
+loop,mac_container,10_7,No loop (one statement),mysql,4.8845,1.0912186103414638,10
+loop,mac_container,10_7,Loop in a stored procedure,postgres,38.3279,0.19151411320201933,10
+loop,mac_container,10_7,Loop in a stored procedure,mysql,1082.5015,168.1749352313107,10
+loop,mac_container,10_7,Loop on the server,l,0.25829420000000003,0.005888002260718163,10
+loop,mac_container,10_7,Loop in the client,l,0.2941115,0.04793594310987668,10
+loop,mint_laptop,10_5,No loop (one statement),postgres,0.072,0.002054804667656321,10
+loop,mint_laptop,10_5,No loop (one statement),mysql,0.0593,0.0004830458915396484,10
+loop,mint_laptop,10_5,Loop in a stored procedure,postgres,0.9982,0.062305341308394706,10
+loop,mint_laptop,10_5,Loop in a stored procedure,mysql,9.6371,0.3230842511378931,10
+loop,mint_laptop,10_5,Loop on the server,l,0.0055450000000000004,0.0006004984966213025,10
+loop,mint_laptop,10_5,Loop in the client,l,0.0100121,0.00018518906255200084,10
+loop,mint_laptop,10_7,No loop (one statement),postgres,0.2611,0.0067239208138638274,10
+loop,mint_laptop,10_7,No loop (one statement),mysql,3.4809,0.12629722439107238,10
+loop,mint_laptop,10_7,Loop in a stored procedure,postgres,40.6036,0.29957940887554785,10
+loop,mint_laptop,10_7,Loop in a stored procedure,mysql,728.1494,3.481746056219492,10
+loop,mint_laptop,10_7,Loop on the server,l,0.3615983,0.006302506786104157,10
+loop,mint_laptop,10_7,Loop in the client,l,0.3234024,0.009612458515442918,10
+cursor,mac_container,10_5,Without cursor,postgres,0.2324,0.008329332372872254,10
+cursor,mac_container,10_5,Without cursor,mysql,0.0728,0.0023475755815545313,10
+cursor,mac_container,10_5,With cursor,postgres,0.0718,0.0028596814119369604,10
+cursor,mac_container,10_5,With cursor,mysql,0.6544,0.032000694436909394,10
+cursor,mac_container,10_7,Without cursor,postgres,24.9758,0.21250139868820694,10
+cursor,mac_container,10_7,Without cursor,mysql,10.8073,0.6236425347192981,10
+cursor,mac_container,10_7,With cursor,postgres,4.1559,0.04730151512724854,10
+cursor,mac_container,10_7,With cursor,mysql,77.0213,0.459554627389994,10
+cursor,mint_laptop,10_5,Without cursor,postgres,0.2135,0.00915605446321358,10
+cursor,mint_laptop,10_5,Without cursor,mysql,0.0586,0.0035962943891363146,10
+cursor,mint_laptop,10_5,With cursor,postgres,0.0671,0.0015951314818673879,10
+cursor,mint_laptop,10_5,With cursor,mysql,0.5375,0.029345641357221435,10
+cursor,mint_laptop,10_7,Without cursor,postgres,22.7414,1.2162789519221686,10
+cursor,mint_laptop,10_7,Without cursor,mysql,7.9289,0.12944707198096225,10
+cursor,mint_laptop,10_7,With cursor,postgres,4.3462,0.24717596071534867,10
+cursor,mint_laptop,10_7,With cursor,mysql,69.2516,1.6902168960093706,10
+retrieve,mac_container,10_5,All columns,postgres,0.7853,0.013474667590210416,10
+retrieve,mac_container,10_5,All columns,mysql,0.2319,0.007922541679705231,10
+retrieve,mac_container,10_5,All columns,duckdb,0.2212,0.009114091653405007,10
+retrieve,mac_container,10_5,All columns,caracal,0.0901901,0.0018919146357298682,10
+retrieve,mac_container,10_5,All columns,caracal_native,0.1362564,0.008756554157378983,10
+retrieve,mac_container,10_5,All columns,l,0.1096371,0.17279120862439087,10
+retrieve,mac_container,10_5,Needed columns,postgres,0.25880000000000003,0.011222992272810125,10
+retrieve,mac_container,10_5,Needed columns,mysql,0.0754,0.00668663675633058,10
+retrieve,mac_container,10_5,Needed columns,duckdb,0.1008,0.004157990967870045,10
+retrieve,mac_container,10_5,Needed columns,caracal,0.0217708,0.0009880726244113393,10
+retrieve,mac_container,10_5,Needed columns,caracal_native,0.0166119,0.0005105514339091277,10
+retrieve,mac_container,10_5,Needed columns,l,0.0009094999999999999,0.0002553995780036538,10
+retrieve,mac_container,10_7,All columns,postgres,49.862700000000004,1.5481807280374822,10
+retrieve,mac_container,10_7,All columns,mysql,15.0434,0.30557494079921627,10
+retrieve,mac_container,10_7,All columns,duckdb,11.850200000000001,2.280919298099879,10
+retrieve,mac_container,10_7,All columns,caracal,6.1280509,0.06458081569363731,10
+retrieve,mac_container,10_7,All columns,caracal_native,8.9891795,0.12190186556885267,10
+retrieve,mac_container,10_7,All columns,l,1.397587,0.11529390454351385,10
+retrieve,mac_container,10_7,Needed columns,postgres,15.7844,0.1317136624989562,10
+retrieve,mac_container,10_7,Needed columns,mysql,6.7797,0.743334088190947,10
+retrieve,mac_container,10_7,Needed columns,duckdb,3.1465,0.09754343761741333,10
+retrieve,mac_container,10_7,Needed columns,caracal,1.4949885,0.03547735159929499,10
+retrieve,mac_container,10_7,Needed columns,caracal_native,1.1642868,0.04646153402738421,10
+retrieve,mac_container,10_7,Needed columns,l,0.0817645,0.0025955693124159788,10
+retrieve,mint_laptop,10_5,All columns,postgres,0.7388,0.031622073865506604,10
+retrieve,mint_laptop,10_5,All columns,mysql,0.173,0.005754225500544014,10
+retrieve,mint_laptop,10_5,All columns,duckdb,0.2007,0.008313977521152082,10
+retrieve,mint_laptop,10_5,All columns,caracal,0.0983876,0.000431969186143847,10
+retrieve,mint_laptop,10_5,All columns,caracal_native,0.1138064,0.0006812335543376851,10
+retrieve,mint_laptop,10_5,All columns,l,0.0203964,0.00015270028741877893,10
+retrieve,mint_laptop,10_5,Needed columns,postgres,0.2177,0.010242070103255502,10
+retrieve,mint_laptop,10_5,Needed columns,mysql,0.0564,0.0015055453054181607,10
+retrieve,mint_laptop,10_5,Needed columns,duckdb,0.0879,0.004771442828607155,10
+retrieve,mint_laptop,10_5,Needed columns,caracal,0.0223767,0.0002517543114493441,10
+retrieve,mint_laptop,10_5,Needed columns,caracal_native,0.0164587,0.00015884377370373805,10
+retrieve,mint_laptop,10_5,Needed columns,l,0.0007819,0.00014253143902701293,10
+retrieve,mint_laptop,10_7,All columns,postgres,47.150999999999996,1.1834096688993407,10
+retrieve,mint_laptop,10_7,All columns,mysql,11.707799999999999,0.4928839845462848,10
+retrieve,mint_laptop,10_7,All columns,duckdb,9.9233,0.36057856286806644,10
+retrieve,mint_laptop,10_7,All columns,caracal,6.4829719,0.020680692345223312,10
+retrieve,mint_laptop,10_7,All columns,caracal_native,7.4607498,0.012657097603057877,10
+retrieve,mint_laptop,10_7,All columns,l,1.3971731,0.008183025241315074,10
+retrieve,mint_laptop,10_7,Needed columns,postgres,13.9365,0.345548919193152,10
+retrieve,mint_laptop,10_7,Needed columns,mysql,4.1756,0.11223804068932151,10
+retrieve,mint_laptop,10_7,Needed columns,duckdb,3.2198,0.22548949224101575,10
+retrieve,mint_laptop,10_7,Needed columns,caracal,1.4602387000000001,0.007807993824707275,10
+retrieve,mint_laptop,10_7,Needed columns,caracal_native,1.0990318000000001,0.0016606643115197911,10
+retrieve,mint_laptop,10_7,Needed columns,l,0.1278073,0.0008537301225927439,10
+distinct,mac_container,10_5,With \texttt{DISTINCT},postgres,0.0398,0.003359894178227775,10
+distinct,mac_container,10_5,With \texttt{DISTINCT},mysql,0.0135,0.001178511301977579,10
+distinct,mac_container,10_5,With \texttt{DISTINCT},duckdb,0.0555,0.0017795130420052187,10
+distinct,mac_container,10_5,With \texttt{DISTINCT},caracal,0.0646492,0.007087595577250911,10
+distinct,mac_container,10_5,With \texttt{DISTINCT},caracal_native,0.0018429,2.5924891513755662e-05,10
+distinct,mac_container,10_5,With \texttt{DISTINCT},l,0.0003302,4.615144153280107e-05,10
+distinct,mac_container,10_5,Without \texttt{DISTINCT},postgres,0.039099999999999996,0.003281259920619924,10
+distinct,mac_container,10_5,Without \texttt{DISTINCT},mysql,0.0121,0.0005676462121975466,10
+distinct,mac_container,10_5,Without \texttt{DISTINCT},duckdb,0.0578,0.003765338999051451,10
+distinct,mac_container,10_5,Without \texttt{DISTINCT},caracal,0.0737875,0.026819669764517565,10
+distinct,mac_container,10_5,Without \texttt{DISTINCT},caracal_native,0.0007976999999999999,0.00019237062030246603,10
+distinct,mac_container,10_5,Without \texttt{DISTINCT},l,0.0002668,3.3495605018502884e-05,10
+distinct,mac_container,10_7,With \texttt{DISTINCT},postgres,0.0413,0.003973523485382827,10
+distinct,mac_container,10_7,With \texttt{DISTINCT},mysql,0.0141,0.000994428926011753,10
+distinct,mac_container,10_7,With \texttt{DISTINCT},duckdb,0.056600000000000004,0.001074967699773141,10
+distinct,mac_container,10_7,With \texttt{DISTINCT},caracal,0.0655229,0.0054489769569872285,10
+distinct,mac_container,10_7,With \texttt{DISTINCT},caracal_native,0.0012872,9.157486312059415e-05,10
+distinct,mac_container,10_7,With \texttt{DISTINCT},l,0.000488,0.00010774661634285012,10
+distinct,mac_container,10_7,Without \texttt{DISTINCT},postgres,0.0378,0.002097617696340303,10
+distinct,mac_container,10_7,Without \texttt{DISTINCT},mysql,0.0126,0.0008432740427115678,10
+distinct,mac_container,10_7,Without \texttt{DISTINCT},duckdb,0.055,0.0029814239699997203,10
+distinct,mac_container,10_7,Without \texttt{DISTINCT},caracal,0.0651757,0.006648225762478957,10
+distinct,mac_container,10_7,Without \texttt{DISTINCT},caracal_native,0.0008381,1.8579857671982066e-05,10
+distinct,mac_container,10_7,Without \texttt{DISTINCT},l,0.00037,3.116978594016256e-05,10
+distinct,mint_laptop,10_5,With \texttt{DISTINCT},postgres,0.0335,0.0007071067811865482,10
+distinct,mint_laptop,10_5,With \texttt{DISTINCT},mysql,0.0177,0.0044733780424988795,10
+distinct,mint_laptop,10_5,With \texttt{DISTINCT},duckdb,0.0398,0.00042163702135578426,10
+distinct,mint_laptop,10_5,With \texttt{DISTINCT},caracal,0.0617817,0.0004396099407429267,10
+distinct,mint_laptop,10_5,With \texttt{DISTINCT},caracal_native,0.0013335,3.9710759806939544e-05,10
+distinct,mint_laptop,10_5,With \texttt{DISTINCT},l,0.0001818,4.0154700845604616e-05,10
+distinct,mint_laptop,10_5,Without \texttt{DISTINCT},postgres,0.0317,0.0004830458915396484,10
+distinct,mint_laptop,10_5,Without \texttt{DISTINCT},mysql,0.0193,0.0016363916944844771,10
+distinct,mint_laptop,10_5,Without \texttt{DISTINCT},duckdb,0.0393,0.0004830458915396484,10
+distinct,mint_laptop,10_5,Without \texttt{DISTINCT},caracal,0.0609655,0.0002886771553136833,10
+distinct,mint_laptop,10_5,Without \texttt{DISTINCT},caracal_native,0.0008691,1.8764327858998843e-05,10
+distinct,mint_laptop,10_5,Without \texttt{DISTINCT},l,0.0001549,2.376481993760244e-05,10
+distinct,mint_laptop,10_7,With \texttt{DISTINCT},postgres,0.034600000000000006,0.0008432740427115673,10
+distinct,mint_laptop,10_7,With \texttt{DISTINCT},mysql,0.0189,0.002766867462592951,10
+distinct,mint_laptop,10_7,With \texttt{DISTINCT},duckdb,0.040600000000000004,0.0005163977794943227,10
+distinct,mint_laptop,10_7,With \texttt{DISTINCT},caracal,0.0614321,0.00038206673355434804,10
+distinct,mint_laptop,10_7,With \texttt{DISTINCT},caracal_native,0.0013333,3.154203544478386e-05,10
+distinct,mint_laptop,10_7,With \texttt{DISTINCT},l,0.0001603,3.813441140667223e-05,10
+distinct,mint_laptop,10_7,Without \texttt{DISTINCT},postgres,0.0325,0.000971825315807551,10
+distinct,mint_laptop,10_7,Without \texttt{DISTINCT},mysql,0.016300000000000002,0.003831158803518562,10
+distinct,mint_laptop,10_7,Without \texttt{DISTINCT},duckdb,0.0405,0.0008498365855987983,10
+distinct,mint_laptop,10_7,Without \texttt{DISTINCT},caracal,0.0607142,0.00027883878257277357,10
+distinct,mint_laptop,10_7,Without \texttt{DISTINCT},caracal_native,0.0008585,2.6268908533769647e-05,10
+distinct,mint_laptop,10_7,Without \texttt{DISTINCT},l,0.00014120000000000002,1.3910827118151926e-05,10
+correlated,mac_container,10_5,Correlated subquery,postgres,4.9695,0.2705784954910907,10
+correlated,mac_container,10_5,Correlated subquery,mysql,29.9915,0.2709027090631944,10
+correlated,mac_container,10_5,Correlated subquery,duckdb,0.0589,0.0013703203194062963,10
+correlated,mac_container,10_5,Correlated subquery,caracal,6.6209525,0.14900038476553606,10
+correlated,mac_container,10_5,Temporary table / derived table,postgres,0.0365,0.0022236106773543883,10
+correlated,mac_container,10_5,Temporary table / derived table,mysql,0.0226,0.0009660917830792962,10
+correlated,mac_container,10_5,Temporary table / derived table,duckdb,0.0586,0.001955050439815356,10
+correlated,mac_container,10_5,Temporary table / derived table,caracal,0.0056322,0.00036134495676261736,10
+correlated,mac_container,10_5,Temporary table / derived table,caracal_native,0.0008207,7.891352510466405e-05,10
+correlated,mac_container,10_5,Temporary table / derived table,l,0.000156,5.715476066494083e-06,10
+correlated,mac_container,10_5,\texttt{WITH} clause,postgres,0.037,0.0022607766610417556,10
+correlated,mac_container,10_5,\texttt{WITH} clause,mysql,0.0232,0.0013165611772087671,10
+correlated,mac_container,10_5,\texttt{WITH} clause,duckdb,0.0582,0.002097617696340302,10
+correlated,mac_container,10_5,\texttt{WITH} clause,caracal,0.0054714,0.00013748228168668794,10
+correlated,mac_container,10_5,Per-group maximum (q \texttt{update by}),l,0.0002717,3.367838080034926e-05,10
+correlated,mac_container,10_7,Correlated subquery,postgres,4.9216999999999995,0.03266003334012032,10
+correlated,mac_container,10_7,Correlated subquery,mysql,29.7257,0.11876405180019736,10
+correlated,mac_container,10_7,Correlated subquery,duckdb,0.0586,0.0018973665961010268,10
+correlated,mac_container,10_7,Correlated subquery,caracal,6.7062412,0.11995653818483117,10
+correlated,mac_container,10_7,Temporary table / derived table,postgres,0.039599999999999996,0.004575295983139597,10
+correlated,mac_container,10_7,Temporary table / derived table,mysql,0.0242,0.002529822128134704,10
+correlated,mac_container,10_7,Temporary table / derived table,duckdb,0.0587,0.001494434118097325,10
+correlated,mac_container,10_7,Temporary table / derived table,caracal,0.0062476,6.140611623536473e-05,10
+correlated,mac_container,10_7,Temporary table / derived table,caracal_native,0.0008952,1.7008494609720447e-05,10
+correlated,mac_container,10_7,Temporary table / derived table,l,0.00019339999999999998,1.0254538290705999e-05,10
+correlated,mac_container,10_7,\texttt{WITH} clause,postgres,0.0375,0.0037490739597339975,10
+correlated,mac_container,10_7,\texttt{WITH} clause,mysql,0.0235,0.0010801234497346444,10
+correlated,mac_container,10_7,\texttt{WITH} clause,duckdb,0.0655,0.005759050847723664,10
+correlated,mac_container,10_7,\texttt{WITH} clause,caracal,0.0062433,2.8986778595306805e-05,10
+correlated,mac_container,10_7,Per-group maximum (q \texttt{update by}),l,0.0003551,3.9212951375222394e-05,10
+correlated,mint_laptop,10_5,Correlated subquery,postgres,4.8911,0.2844552102997352,10
+correlated,mint_laptop,10_5,Correlated subquery,mysql,31.4168,1.6450026545064698,10
+correlated,mint_laptop,10_5,Correlated subquery,duckdb,0.0413,0.0006749485577105515,10
+correlated,mint_laptop,10_5,Correlated subquery,caracal,7.1059171,0.10130128870897943,10
+correlated,mint_laptop,10_5,Temporary table / derived table,postgres,0.032100000000000004,0.001100504934614613,10
+correlated,mint_laptop,10_5,Temporary table / derived table,mysql,0.0202,0.0007888106377466153,10
+correlated,mint_laptop,10_5,Temporary table / derived table,duckdb,0.0419,0.0015951314818673855,10
+correlated,mint_laptop,10_5,Temporary table / derived table,caracal,0.0061788,6.867605113866113e-05,10
+correlated,mint_laptop,10_5,Temporary table / derived table,caracal_native,0.000857,4.47337804249888e-05,10
+correlated,mint_laptop,10_5,Temporary table / derived table,l,6.73e-05,5.558776843874921e-06,10
+correlated,mint_laptop,10_5,\texttt{WITH} clause,postgres,0.0317,0.0010593499054713813,10
+correlated,mint_laptop,10_5,\texttt{WITH} clause,mysql,0.02,0.0006666666666666673,10
+correlated,mint_laptop,10_5,\texttt{WITH} clause,duckdb,0.0413,0.0006749485577105515,10
+correlated,mint_laptop,10_5,\texttt{WITH} clause,caracal,0.0061394,9.810787713305975e-05,10
+correlated,mint_laptop,10_5,Per-group maximum (q \texttt{update by}),l,0.00019789999999999999,2.7561849639593415e-05,10
+correlated,mint_laptop,10_7,Correlated subquery,postgres,4.796,0.02344734052675871,10
+correlated,mint_laptop,10_7,Correlated subquery,mysql,29.2556,0.2579763985759592,10
+correlated,mint_laptop,10_7,Correlated subquery,duckdb,0.0421,0.00031622776601683604,10
+correlated,mint_laptop,10_7,Correlated subquery,caracal,7.1348189,0.24081910946852017,10
+correlated,mint_laptop,10_7,Temporary table / derived table,postgres,0.0319,0.00128668393770792,10
+correlated,mint_laptop,10_7,Temporary table / derived table,mysql,0.02,0.0004714045207910321,10
+correlated,mint_laptop,10_7,Temporary table / derived table,duckdb,0.0419,0.0005676462121975458,10
+correlated,mint_laptop,10_7,Temporary table / derived table,caracal,0.0062154,7.07109923876368e-05,10
+correlated,mint_laptop,10_7,Temporary table / derived table,caracal_native,0.0008732,4.242326405798278e-05,10
+correlated,mint_laptop,10_7,Temporary table / derived table,l,6.77e-05,2.626785107312737e-06,10
+correlated,mint_laptop,10_7,\texttt{WITH} clause,postgres,0.0318,0.0007888106377466162,10
+correlated,mint_laptop,10_7,\texttt{WITH} clause,mysql,0.0198,0.0006324555320336764,10
+correlated,mint_laptop,10_7,\texttt{WITH} clause,duckdb,0.042300000000000004,0.00048304589153964504,10
+correlated,mint_laptop,10_7,\texttt{WITH} clause,caracal,0.0062127,7.697048496375433e-05,10
+correlated,mint_laptop,10_7,Per-group maximum (q \texttt{update by}),l,0.000206,2.5668831077571276e-05,10
+triggers,mac_container,10_5,"Vendor totals, with trigger",postgres,0.03246363636363636,0.0020122435911750815,110
+triggers,mac_container,10_5,"Vendor totals, with trigger",mysql,0.006681818181818182,0.0005736062994967471,110
+triggers,mac_container,10_5,"Vendor totals, without trigger",postgres,0.04068181818181818,0.0024492343614820845,110
+triggers,mac_container,10_5,"Vendor totals, without trigger",mysql,0.04129090909090909,0.0028745815955470598,110
+triggers,mac_container,10_5,"Store totals, with trigger",postgres,0.03267272727272727,0.0022221119424030997,110
+triggers,mac_container,10_5,"Store totals, with trigger",mysql,0.006827272727272727,0.0008551955719143145,110
+triggers,mac_container,10_5,"Store totals, without trigger",postgres,0.04062727272727273,0.0027322709273332126,110
+triggers,mac_container,10_5,"Store totals, without trigger",mysql,0.04128181818181818,0.0027896657857163936,110
+triggers,mac_container,10_7,"Vendor totals, with trigger",postgres,0.03210909090909091,0.0023708685148264752,110
+triggers,mac_container,10_7,"Vendor totals, with trigger",mysql,0.013718181818181819,0.009566888442019783,110
+triggers,mac_container,10_7,"Vendor totals, without trigger",postgres,0.04042727272727273,0.0031809614001940675,110
+triggers,mac_container,10_7,"Vendor totals, without trigger",mysql,0.04129090909090909,0.003075041446861586,110
+triggers,mac_container,10_7,"Store totals, with trigger",postgres,0.03229090909090909,0.0016774021774917942,110
+triggers,mac_container,10_7,"Store totals, with trigger",mysql,0.010627272727272727,0.008389441913084019,110
+triggers,mac_container,10_7,"Store totals, without trigger",postgres,0.04017272727272727,0.003202232853188282,110
+triggers,mac_container,10_7,"Store totals, without trigger",mysql,0.04172727272727273,0.0032308975402762516,110
+triggers,mint_laptop,10_5,"Vendor totals, with trigger",postgres,0.026918181818181817,0.0004908673877198806,110
+triggers,mint_laptop,10_5,"Vendor totals, with trigger",mysql,0.010463636363636362,0.001246479613226181,110
+triggers,mint_laptop,10_5,"Vendor totals, without trigger",postgres,0.03440909090909091,0.0015580242401657676,110
+triggers,mint_laptop,10_5,"Vendor totals, without trigger",mysql,0.03909090909090909,0.00034655458935474497,110
+triggers,mint_laptop,10_5,"Store totals, with trigger",postgres,0.026918181818181817,0.0004718073425390161,110
+triggers,mint_laptop,10_5,"Store totals, with trigger",mysql,0.010372727272727273,0.0012330248545385954,110
+triggers,mint_laptop,10_5,"Store totals, without trigger",postgres,0.03389090909090909,0.0011835683454524133,110
+triggers,mint_laptop,10_5,"Store totals, without trigger",mysql,0.03971818181818182,0.0004908673877198806,110
+triggers,mint_laptop,10_7,"Vendor totals, with trigger",postgres,0.02710909090909091,0.0004140968850303354,110
+triggers,mint_laptop,10_7,"Vendor totals, with trigger",mysql,0.010036363636363637,0.0017709546108039978,110
+triggers,mint_laptop,10_7,"Vendor totals, without trigger",postgres,0.03435454545454546,0.0013984681241434144,110
+triggers,mint_laptop,10_7,"Vendor totals, without trigger",mysql,0.038618181818181815,0.001327077344605609,110
+triggers,mint_laptop,10_7,"Store totals, with trigger",postgres,0.027163636363636362,0.0005337640740429703,110
+triggers,mint_laptop,10_7,"Store totals, with trigger",mysql,0.010609090909090908,0.0007792663515805028,110
+triggers,mint_laptop,10_7,"Store totals, without trigger",postgres,0.03435454545454546,0.0013984681241434147,110
+triggers,mint_laptop,10_7,"Store totals, without trigger",mysql,0.0387,0.0011695682572030086,110
+vpscan,mac_container,10_5,"Unpartitioned, all columns",postgres,9.1198,0.09933310961943467,10
+vpscan,mac_container,10_5,"Unpartitioned, all columns",mysql,1.7885,0.12756196751209023,10
+vpscan,mac_container,10_5,"Unpartitioned, all columns",duckdb,1.5021,0.09734297897411784,10
+vpscan,mac_container,10_5,"Unpartitioned, all columns",caracal,0.0632749,0.001760525770583575,10
+vpscan,mac_container,10_5,"Unpartitioned, all columns",caracal_native,0.0180173,0.0006125602101925256,10
+vpscan,mac_container,10_5,"Unpartitioned, \texttt{id, balance}",postgres,0.1193,0.007364328437361641,10
+vpscan,mac_container,10_5,"Unpartitioned, \texttt{id, balance}",mysql,0.5206,0.06568646063772283,10
+vpscan,mac_container,10_5,"Unpartitioned, \texttt{id, balance}",duckdb,0.07529999999999999,0.004715223571935199,10
+vpscan,mac_container,10_5,"Unpartitioned, \texttt{id, balance}",caracal,0.0230326,7.646233640746823e-05,10
+vpscan,mac_container,10_5,"Unpartitioned, \texttt{id, balance}",caracal_native,0.0182644,0.0003416024980392662,10
+vpscan,mac_container,10_5,"Unpartitioned, \texttt{id, balance}",l,0.0061346000000000005,0.0004346570039825784,10
+vpscan,mac_container,10_5,"Partitioned, all columns (join)",postgres,9.5059,1.0580120194654372,10
+vpscan,mac_container,10_5,"Partitioned, all columns (join)",mysql,2.1655,0.23240493875035348,10
+vpscan,mac_container,10_5,"Partitioned, all columns (join)",duckdb,1.6454,0.05827177704515281,10
+vpscan,mac_container,10_5,"Partitioned, \texttt{id, balance}",postgres,0.1113,0.005598610938835137,10
+vpscan,mac_container,10_5,"Partitioned, \texttt{id, balance}",mysql,0.057999999999999996,0.006798692684790379,10
+vpscan,mac_container,10_5,"Partitioned, \texttt{id, balance}",duckdb,0.0721,0.003956710193526378,10
+vpscan,mac_container,10_5,"Partitioned, \texttt{id, balance}",caracal,0.010765499999999999,0.0014353451191651127,10
+vpscan,mac_container,10_5,"Partitioned, \texttt{id, balance}",caracal_native,0.005722,0.00040035123468163704,10
+vpscan,mac_container,10_5,"Partitioned, \texttt{id, balance}",l,0.0049824,9.006195398477397e-05,10
+vpscan,mac_container,10_7,"Unpartitioned, all columns",postgres,93.1321,3.2843098192601894,10
+vpscan,mac_container,10_7,"Unpartitioned, all columns",mysql,20.3158,1.0321940816640165,10
+vpscan,mac_container,10_7,"Unpartitioned, all columns",duckdb,12.2322,2.776240175329056,10
+vpscan,mac_container,10_7,"Unpartitioned, all columns",caracal,0.6260949,0.012983692502092343,10
+vpscan,mac_container,10_7,"Unpartitioned, all columns",caracal_native,0.1761484,0.0018530520290111156,10
+vpscan,mac_container,10_7,"Unpartitioned, \texttt{id, balance}",postgres,0.9405,0.03203903868720157,10
+vpscan,mac_container,10_7,"Unpartitioned, \texttt{id, balance}",mysql,8.6286,1.0001255698938787,10
+vpscan,mac_container,10_7,"Unpartitioned, \texttt{id, balance}",duckdb,0.2472,0.01752331779848401,10
+vpscan,mac_container,10_7,"Unpartitioned, \texttt{id, balance}",caracal,0.2289378,0.004096971260713345,10
+vpscan,mac_container,10_7,"Unpartitioned, \texttt{id, balance}",caracal_native,0.1781699,0.002102642276861293,10
+vpscan,mac_container,10_7,"Unpartitioned, \texttt{id, balance}",l,0.2129466,0.049444821834714575,10
+vpscan,mac_container,10_7,"Partitioned, all columns (join)",postgres,101.34570000000001,9.299783379197606,10
+vpscan,mac_container,10_7,"Partitioned, all columns (join)",mysql,23.0424,1.4619745551821342,10
+vpscan,mac_container,10_7,"Partitioned, all columns (join)",duckdb,14.8103,3.1654349902940315,10
+vpscan,mac_container,10_7,"Partitioned, \texttt{id, balance}",postgres,0.9114,0.049632426676294784,10
+vpscan,mac_container,10_7,"Partitioned, \texttt{id, balance}",mysql,0.4517,0.013441643418041478,10
+vpscan,mac_container,10_7,"Partitioned, \texttt{id, balance}",duckdb,0.2501,0.013169408997116518,10
+vpscan,mac_container,10_7,"Partitioned, \texttt{id, balance}",caracal,0.1041087,0.007561055644257327,10
+vpscan,mac_container,10_7,"Partitioned, \texttt{id, balance}",caracal_native,0.0602565,0.0059131648463407495,10
+vpscan,mac_container,10_7,"Partitioned, \texttt{id, balance}",l,0.22791519999999998,0.08304579400654663,10
+vpscan,mint_laptop,10_5,"Unpartitioned, all columns",postgres,8.8873,0.48747719034957004,10
+vpscan,mint_laptop,10_5,"Unpartitioned, all columns",mysql,1.3251,0.06258230136743491,10
+vpscan,mint_laptop,10_5,"Unpartitioned, all columns",duckdb,0.9479,0.0598339368586089,10
+vpscan,mint_laptop,10_5,"Unpartitioned, all columns",caracal,0.0387778,0.00037730912760994506,10
+vpscan,mint_laptop,10_5,"Unpartitioned, all columns",caracal_native,0.0070322,7.284504101172559e-05,10
+vpscan,mint_laptop,10_5,"Unpartitioned, \texttt{id, balance}",postgres,0.0983,0.0040013886478460345,10
+vpscan,mint_laptop,10_5,"Unpartitioned, \texttt{id, balance}",mysql,0.2815,0.0010801234497346186,10
+vpscan,mint_laptop,10_5,"Unpartitioned, \texttt{id, balance}",duckdb,0.058499999999999996,0.0021730674684008813,10
+vpscan,mint_laptop,10_5,"Unpartitioned, \texttt{id, balance}",caracal,0.0118849,8.731990990986369e-05,10
+vpscan,mint_laptop,10_5,"Unpartitioned, \texttt{id, balance}",caracal_native,0.0067898,4.926977888230381e-05,10
+vpscan,mint_laptop,10_5,"Unpartitioned, \texttt{id, balance}",l,0.0069306,0.00019916224541815137,10
+vpscan,mint_laptop,10_5,"Partitioned, all columns (join)",postgres,8.9963,0.3440713911708182,10
+vpscan,mint_laptop,10_5,"Partitioned, all columns (join)",mysql,1.5789,0.06513652329274773,10
+vpscan,mint_laptop,10_5,"Partitioned, all columns (join)",duckdb,1.3134,0.06871389961281489,10
+vpscan,mint_laptop,10_5,"Partitioned, \texttt{id, balance}",postgres,0.0982,0.003293090409394257,10
+vpscan,mint_laptop,10_5,"Partitioned, \texttt{id, balance}",mysql,0.049,0.0024494897427831774,10
+vpscan,mint_laptop,10_5,"Partitioned, \texttt{id, balance}",duckdb,0.059,0.0019999999999999987,10
+vpscan,mint_laptop,10_5,"Partitioned, \texttt{id, balance}",caracal,0.0109336,8.953484734386302e-05,10
+vpscan,mint_laptop,10_5,"Partitioned, \texttt{id, balance}",caracal_native,0.0059174,4.1756436629578465e-05,10
+vpscan,mint_laptop,10_5,"Partitioned, \texttt{id, balance}",l,0.0042856,5.142243349615672e-05,10
+vpscan,mint_laptop,10_7,"Unpartitioned, all columns",postgres,88.6751,3.494928975593703,10
+vpscan,mint_laptop,10_7,"Unpartitioned, all columns",mysql,13.5067,0.6974811905070353,10
+vpscan,mint_laptop,10_7,"Unpartitioned, all columns",duckdb,9.535499999999999,0.5953201286329528,10
+vpscan,mint_laptop,10_7,"Unpartitioned, all columns",caracal,,,0
+vpscan,mint_laptop,10_7,"Unpartitioned, all columns",caracal_native,,,0
+vpscan,mint_laptop,10_7,"Unpartitioned, \texttt{id, balance}",postgres,0.8453,0.0330388660015241,10
+vpscan,mint_laptop,10_7,"Unpartitioned, \texttt{id, balance}",mysql,2.7845,0.008834905520465761,10
+vpscan,mint_laptop,10_7,"Unpartitioned, \texttt{id, balance}",duckdb,0.2329,0.01225153051663342,10
+vpscan,mint_laptop,10_7,"Unpartitioned, \texttt{id, balance}",caracal,,,0
+vpscan,mint_laptop,10_7,"Unpartitioned, \texttt{id, balance}",caracal_native,,,0
+vpscan,mint_laptop,10_7,"Unpartitioned, \texttt{id, balance}",l,,,0
+vpscan,mint_laptop,10_7,"Partitioned, all columns (join)",postgres,93.0228,5.591236631253114,10
+vpscan,mint_laptop,10_7,"Partitioned, all columns (join)",mysql,15.8472,0.7103721716271143,10
+vpscan,mint_laptop,10_7,"Partitioned, all columns (join)",duckdb,15.4164,6.54089214438248,10
+vpscan,mint_laptop,10_7,"Partitioned, \texttt{id, balance}",postgres,0.834,0.03472111109333274,10
+vpscan,mint_laptop,10_7,"Partitioned, \texttt{id, balance}",mysql,0.4316,0.017462340431148783,10
+vpscan,mint_laptop,10_7,"Partitioned, \texttt{id, balance}",duckdb,0.2171,0.006640783086353602,10
+vpscan,mint_laptop,10_7,"Partitioned, \texttt{id, balance}",caracal,,,0
+vpscan,mint_laptop,10_7,"Partitioned, \texttt{id, balance}",caracal_native,,,0
+vpscan,mint_laptop,10_7,"Partitioned, \texttt{id, balance}",l,,,0
+vppoint,mac_container,10_5,"Unpartitioned, 0\%",postgres,0.046099999999999995,0.0035103022978402055,10
+vppoint,mac_container,10_5,"Unpartitioned, 0\%",mysql,0.027,0.0012472191289246476,10
+vppoint,mac_container,10_5,"Unpartitioned, 0\%",duckdb,0.1315,0.0079337534902746,10
+vppoint,mac_container,10_5,"Unpartitioned, 0\%",caracal,0.0003064,2.29937189491198e-05,10
+vppoint,mac_container,10_5,"Unpartitioned, 0\%",caracal_native,4.4e-05,2.3570226039551597e-06,10
+vppoint,mac_container,10_5,"Unpartitioned, 0\%",l,0.0125783,0.0009990056222731348,10
+vppoint,mac_container,10_5,"Unpartitioned, 20\%",postgres,0.0433,0.0041109609582188926,10
+vppoint,mac_container,10_5,"Unpartitioned, 20\%",mysql,0.027,0.0008164965809277267,10
+vppoint,mac_container,10_5,"Unpartitioned, 20\%",duckdb,0.1297,0.005012207320355201,10
+vppoint,mac_container,10_5,"Unpartitioned, 20\%",caracal,0.0002954,3.590171769335464e-05,10
+vppoint,mac_container,10_5,"Unpartitioned, 20\%",caracal_native,4.45e-05,1.1785113019775788e-06,10
+vppoint,mac_container,10_5,"Unpartitioned, 20\%",l,0.0119799,0.0009528801312045732,10
+vppoint,mac_container,10_5,"Unpartitioned, 40\%",postgres,0.0413,0.0031989581637360213,10
+vppoint,mac_container,10_5,"Unpartitioned, 40\%",mysql,0.0263,0.001828782229912693,10
+vppoint,mac_container,10_5,"Unpartitioned, 40\%",duckdb,0.1275,0.0019002923751652316,10
+vppoint,mac_container,10_5,"Unpartitioned, 40\%",caracal,0.0003287,0.00010112813653973853,10
+vppoint,mac_container,10_5,"Unpartitioned, 40\%",caracal_native,4.5e-05,9.428090415820631e-07,10
+vppoint,mac_container,10_5,"Unpartitioned, 40\%",l,0.0122039,0.001086162096558336,10
+vppoint,mac_container,10_5,"Unpartitioned, 60\%",postgres,0.0387,0.0017669811040931444,10
+vppoint,mac_container,10_5,"Unpartitioned, 60\%",mysql,0.026000000000000002,0.0023570226039551583,10
+vppoint,mac_container,10_5,"Unpartitioned, 60\%",duckdb,0.1239,0.003314949304120488,10
+vppoint,mac_container,10_5,"Unpartitioned, 60\%",caracal,0.000281,4.0400770069668506e-05,10
+vppoint,mac_container,10_5,"Unpartitioned, 60\%",caracal_native,4.5600000000000004e-05,6.99205898780099e-07,10
+vppoint,mac_container,10_5,"Unpartitioned, 60\%",l,0.0133806,0.0014208652449984286,10
+vppoint,mac_container,10_5,"Unpartitioned, 80\%",postgres,0.0364,0.002366431913239846,10
+vppoint,mac_container,10_5,"Unpartitioned, 80\%",mysql,0.025500000000000002,0.0005270462766947285,10
+vppoint,mac_container,10_5,"Unpartitioned, 80\%",duckdb,0.1211,0.0028848262031225098,10
+vppoint,mac_container,10_5,"Unpartitioned, 80\%",caracal,0.000281,5.997221578920247e-05,10
+vppoint,mac_container,10_5,"Unpartitioned, 80\%",caracal_native,4.62e-05,9.189365834726803e-07,10
+vppoint,mac_container,10_5,"Unpartitioned, 80\%",l,0.0123531,0.0012725316368038424,10
+vppoint,mac_container,10_5,"Unpartitioned, 100\%",postgres,0.0357,0.002213594362117865,10
+vppoint,mac_container,10_5,"Unpartitioned, 100\%",mysql,0.0254,0.0012649110640673513,10
+vppoint,mac_container,10_5,"Unpartitioned, 100\%",duckdb,0.1152,0.010130262692656206,10
+vppoint,mac_container,10_5,"Unpartitioned, 100\%",caracal,0.0002395,1.4789260367652672e-05,10
+vppoint,mac_container,10_5,"Unpartitioned, 100\%",caracal_native,4.8e-05,6.429100507328638e-06,10
+vppoint,mac_container,10_5,"Unpartitioned, 100\%",l,0.0119861,0.0010782877836850626,10
+vppoint,mac_container,10_5,"Partitioned, 0\%",postgres,0.0516,0.009323804659758446,10
+vppoint,mac_container,10_5,"Partitioned, 0\%",mysql,0.0274,0.0016465452046971294,10
+vppoint,mac_container,10_5,"Partitioned, 0\%",duckdb,0.1853,0.006549809157525132,10
+vppoint,mac_container,10_5,"Partitioned, 0\%",caracal,0.0005685,8.144971181996629e-05,10
+vppoint,mac_container,10_5,"Partitioned, 0\%",caracal_native,8.9e-05,7.02376916856849e-06,10
+vppoint,mac_container,10_5,"Partitioned, 0\%",l,0.0128626,0.0012571520017704923,10
+vppoint,mac_container,10_5,"Partitioned, 20\%",postgres,0.0447,0.0031989581637360217,10
+vppoint,mac_container,10_5,"Partitioned, 20\%",mysql,0.0277,0.002406010991015812,10
+vppoint,mac_container,10_5,"Partitioned, 20\%",duckdb,0.1729,0.008075339690137563,10
+vppoint,mac_container,10_5,"Partitioned, 20\%",caracal,0.000482,2.0832666655999657e-05,10
+vppoint,mac_container,10_5,"Partitioned, 20\%",caracal_native,8.08e-05,6.528569691917381e-06,10
+vppoint,mac_container,10_5,"Partitioned, 20\%",l,0.0129613,0.0010313844040360943,10
+vppoint,mac_container,10_5,"Partitioned, 40\%",postgres,0.0406,0.0034058772731852807,10
+vppoint,mac_container,10_5,"Partitioned, 40\%",mysql,0.0265,0.0011785113019775794,10
+vppoint,mac_container,10_5,"Partitioned, 40\%",duckdb,0.1592,0.00698888005652154,10
+vppoint,mac_container,10_5,"Partitioned, 40\%",caracal,0.0004263,3.6944553049130266e-05,10
+vppoint,mac_container,10_5,"Partitioned, 40\%",caracal_native,7.34e-05,7.0584858307020945e-06,10
+vppoint,mac_container,10_5,"Partitioned, 40\%",l,0.0149166,0.0014943856560101511,10
+vppoint,mac_container,10_5,"Partitioned, 60\%",postgres,0.039099999999999996,0.0030713731999438523,10
+vppoint,mac_container,10_5,"Partitioned, 60\%",mysql,0.0274,0.0012649110640673528,10
+vppoint,mac_container,10_5,"Partitioned, 60\%",duckdb,0.15789999999999998,0.010159286939107049,10
+vppoint,mac_container,10_5,"Partitioned, 60\%",caracal,0.000406,0.00010055733577306917,10
+vppoint,mac_container,10_5,"Partitioned, 60\%",caracal_native,6.44e-05,6.979334575094612e-06,10
+vppoint,mac_container,10_5,"Partitioned, 60\%",l,0.0146091,0.0015048100249237812,10
+vppoint,mac_container,10_5,"Partitioned, 80\%",postgres,0.038,0.002981423969999718,10
+vppoint,mac_container,10_5,"Partitioned, 80\%",mysql,0.0282,0.0023475755815545347,10
+vppoint,mac_container,10_5,"Partitioned, 80\%",duckdb,0.13540000000000002,0.00271620650499511,10
+vppoint,mac_container,10_5,"Partitioned, 80\%",caracal,0.00029969999999999997,1.9866498880723247e-05,10
+vppoint,mac_container,10_5,"Partitioned, 80\%",caracal_native,6.83e-05,3.972418798554744e-05,10
+vppoint,mac_container,10_5,"Partitioned, 80\%",l,0.0131559,0.0009108519150285139,10
+vppoint,mac_container,10_5,"Partitioned, 100\%",postgres,0.0353,0.0023593784492248514,10
+vppoint,mac_container,10_5,"Partitioned, 100\%",mysql,0.0259,0.0007378647873726211,10
+vppoint,mac_container,10_5,"Partitioned, 100\%",duckdb,0.11750000000000001,0.0028382310609877306,10
+vppoint,mac_container,10_5,"Partitioned, 100\%",caracal,0.0002451,4.3403660879904795e-05,10
+vppoint,mac_container,10_5,"Partitioned, 100\%",caracal_native,4.46e-05,6.992058987801023e-07,10
+vppoint,mac_container,10_5,"Partitioned, 100\%",l,0.012584,0.0007688153946892007,10
+vppoint,mac_container,10_7,"Unpartitioned, 0\%",postgres,0.0457,0.0019465068427541928,10
+vppoint,mac_container,10_7,"Unpartitioned, 0\%",mysql,0.0268,0.0007888106377466162,10
+vppoint,mac_container,10_7,"Unpartitioned, 0\%",duckdb,0.1286,0.006801960501698511,10
+vppoint,mac_container,10_7,"Unpartitioned, 0\%",caracal,0.000429,0.0001366390215942072,10
+vppoint,mac_container,10_7,"Unpartitioned, 0\%",caracal_native,5.85e-05,2.6559158286528752e-05,10
+vppoint,mac_container,10_7,"Unpartitioned, 0\%",l,0.013502,0.0017349441233397436,10
+vppoint,mac_container,10_7,"Unpartitioned, 20\%",postgres,0.0437,0.002869378562220979,10
+vppoint,mac_container,10_7,"Unpartitioned, 20\%",mysql,0.0264,0.0005163977794943227,10
+vppoint,mac_container,10_7,"Unpartitioned, 20\%",duckdb,0.1298,0.006795423296438404,10
+vppoint,mac_container,10_7,"Unpartitioned, 20\%",caracal,0.0002964,3.334733039456749e-05,10
+vppoint,mac_container,10_7,"Unpartitioned, 20\%",caracal_native,5.74e-05,3.2215248287452666e-05,10
+vppoint,mac_container,10_7,"Unpartitioned, 20\%",l,0.0138647,0.0008884472159647726,10
+vppoint,mac_container,10_7,"Unpartitioned, 40\%",postgres,0.0417,0.004137900702315392,10
+vppoint,mac_container,10_7,"Unpartitioned, 40\%",mysql,0.024999999999999998,0.0025819888974716113,10
+vppoint,mac_container,10_7,"Unpartitioned, 40\%",duckdb,0.1303,0.01849354241650612,10
+vppoint,mac_container,10_7,"Unpartitioned, 40\%",caracal,0.0002934,2.8856734241960085e-05,10
+vppoint,mac_container,10_7,"Unpartitioned, 40\%",caracal_native,4.55e-05,7.071067811865456e-07,10
+vppoint,mac_container,10_7,"Unpartitioned, 40\%",l,0.012055699999999999,0.0013426430856916351,10
+vppoint,mac_container,10_7,"Unpartitioned, 60\%",postgres,0.0372,0.0009189365834726823,10
+vppoint,mac_container,10_7,"Unpartitioned, 60\%",mysql,0.0256,0.0005163977794943209,10
+vppoint,mac_container,10_7,"Unpartitioned, 60\%",duckdb,0.1206,0.004993328882953066,10
+vppoint,mac_container,10_7,"Unpartitioned, 60\%",caracal,0.0002982,5.805897384939253e-05,10
+vppoint,mac_container,10_7,"Unpartitioned, 60\%",caracal_native,5.49e-05,1.9399026321499286e-05,10
+vppoint,mac_container,10_7,"Unpartitioned, 60\%",l,0.012053,0.0012347454078563008,10
+vppoint,mac_container,10_7,"Unpartitioned, 80\%",postgres,0.0364,0.0021705094128132933,10
+vppoint,mac_container,10_7,"Unpartitioned, 80\%",mysql,0.0252,0.0004216370213557828,10
+vppoint,mac_container,10_7,"Unpartitioned, 80\%",duckdb,0.1186,0.006899275324264137,10
+vppoint,mac_container,10_7,"Unpartitioned, 80\%",caracal,0.00028030000000000004,4.9245529971990576e-05,10
+vppoint,mac_container,10_7,"Unpartitioned, 80\%",caracal_native,4.73e-05,8.232726023485651e-07,10
+vppoint,mac_container,10_7,"Unpartitioned, 80\%",l,0.0126667,0.0010339383228972392,10
+vppoint,mac_container,10_7,"Unpartitioned, 100\%",postgres,0.034800000000000005,0.0023475755815545343,10
+vppoint,mac_container,10_7,"Unpartitioned, 100\%",mysql,0.0247,0.0004830458915396484,10
+vppoint,mac_container,10_7,"Unpartitioned, 100\%",duckdb,0.1167,0.006667499947923175,10
+vppoint,mac_container,10_7,"Unpartitioned, 100\%",caracal,0.0003327,0.00010545567789360609,10
+vppoint,mac_container,10_7,"Unpartitioned, 100\%",caracal_native,9.57e-05,3.285675983213601e-05,10
+vppoint,mac_container,10_7,"Unpartitioned, 100\%",l,0.014575000000000001,0.0007588751910265322,10
+vppoint,mac_container,10_7,"Partitioned, 0\%",postgres,0.045,0.002054804667656326,10
+vppoint,mac_container,10_7,"Partitioned, 0\%",mysql,0.0277,0.0006749485577105535,10
+vppoint,mac_container,10_7,"Partitioned, 0\%",duckdb,0.19569999999999999,0.012238827104297571,10
+vppoint,mac_container,10_7,"Partitioned, 0\%",caracal,0.0006836,7.260731521150073e-05,10
+vppoint,mac_container,10_7,"Partitioned, 0\%",caracal_native,0.0001008,2.083159992788733e-05,10
+vppoint,mac_container,10_7,"Partitioned, 0\%",l,0.0152863,0.0011516788759603665,10
+vppoint,mac_container,10_7,"Partitioned, 20\%",postgres,0.0437,0.0023593784492248514,10
+vppoint,mac_container,10_7,"Partitioned, 20\%",mysql,0.0274,0.0005163977794943227,10
+vppoint,mac_container,10_7,"Partitioned, 20\%",duckdb,0.179,0.012666666666666665,10
+vppoint,mac_container,10_7,"Partitioned, 20\%",caracal,0.0004985,4.221703184471614e-05,10
+vppoint,mac_container,10_7,"Partitioned, 20\%",caracal_native,8.18e-05,7.1460945044595285e-06,10
+vppoint,mac_container,10_7,"Partitioned, 20\%",l,0.013670999999999999,0.00121012956147495,10
+vppoint,mac_container,10_7,"Partitioned, 40\%",postgres,0.041800000000000004,0.003910100879630715,10
+vppoint,mac_container,10_7,"Partitioned, 40\%",mysql,0.027,0.0009428090415820643,10
+vppoint,mac_container,10_7,"Partitioned, 40\%",duckdb,0.1628,0.005788878225624643,10
+vppoint,mac_container,10_7,"Partitioned, 40\%",caracal,0.000527,0.00014548157577126008,10
+vppoint,mac_container,10_7,"Partitioned, 40\%",caracal_native,7.71e-05,2.001915749142972e-05,10
+vppoint,mac_container,10_7,"Partitioned, 40\%",l,0.0131758,0.0008311916211747513,10
+vppoint,mac_container,10_7,"Partitioned, 60\%",postgres,0.037399999999999996,0.001074967699773141,10
+vppoint,mac_container,10_7,"Partitioned, 60\%",mysql,0.0267,0.0014181364924121763,10
+vppoint,mac_container,10_7,"Partitioned, 60\%",duckdb,0.1535,0.008488554385497903,10
+vppoint,mac_container,10_7,"Partitioned, 60\%",caracal,0.000395,5.792332096065548e-05,10
+vppoint,mac_container,10_7,"Partitioned, 60\%",caracal_native,7.53e-05,2.4317574805980226e-05,10
+vppoint,mac_container,10_7,"Partitioned, 60\%",l,0.0131259,0.001020010833275804,10
+vppoint,mac_container,10_7,"Partitioned, 80\%",postgres,0.0369,0.00363470921960906,10
+vppoint,mac_container,10_7,"Partitioned, 80\%",mysql,0.0262,0.001686548085423136,10
+vppoint,mac_container,10_7,"Partitioned, 80\%",duckdb,0.1363,0.009764447984624855,10
+vppoint,mac_container,10_7,"Partitioned, 80\%",caracal,0.000856,0.0009176888845839253,10
+vppoint,mac_container,10_7,"Partitioned, 80\%",caracal_native,8.76e-05,2.3819693066405746e-05,10
+vppoint,mac_container,10_7,"Partitioned, 80\%",l,0.0138175,0.0017621013497147852,10
+vppoint,mac_container,10_7,"Partitioned, 100\%",postgres,0.0362,0.0031198290551460225,10
+vppoint,mac_container,10_7,"Partitioned, 100\%",mysql,0.025,0.0010540925533894592,10
+vppoint,mac_container,10_7,"Partitioned, 100\%",duckdb,0.1169,0.006384877968032487,10
+vppoint,mac_container,10_7,"Partitioned, 100\%",caracal,0.0002851,7.622401196473458e-05,10
+vppoint,mac_container,10_7,"Partitioned, 100\%",caracal_native,5.68e-05,3.205828026163183e-05,10
+vppoint,mac_container,10_7,"Partitioned, 100\%",l,0.0159522,0.0034294711221670576,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 0\%",postgres,0.0383,0.0004830458915396484,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 0\%",mysql,0.009099999999999999,0.0003162277660168382,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 0\%",duckdb,0.1047,0.004270050741306635,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 0\%",caracal,0.0003386,6.131883886702351e-06,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 0\%",caracal_native,5.29e-05,7.378647873726225e-07,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 0\%",l,0.0019658,4.848092408360216e-05,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 20\%",postgres,0.0366,0.0005163977794943227,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 20\%",mysql,0.009099999999999999,0.0003162277660168382,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 20\%",duckdb,0.1007,0.0024060109910158086,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 20\%",caracal,0.0003161,2.8848262031225057e-06,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 20\%",caracal_native,5.14e-05,8.432740427115669e-07,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 20\%",l,0.0019825,5.815735360019213e-05,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 40\%",postgres,0.034300000000000004,0.0004830458915396484,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 40\%",mysql,0.0089,0.0007378647873726218,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 40\%",duckdb,0.0944,0.0018378731669453645,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 40\%",caracal,0.0003001,3.871548642195888e-06,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 40\%",caracal_native,5.31e-05,2.4698178070456953e-06,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 40\%",l,0.0019606,6.343010151164651e-05,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 60\%",postgres,0.0327,0.0004830458915396484,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 60\%",mysql,0.0087,0.0008232726023485645,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 60\%",duckdb,0.0912,0.0013984117975602032,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 60\%",caracal,0.00030250000000000003,2.990726407487728e-06,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 60\%",caracal_native,5.4999999999999995e-05,2.1602468994692864e-06,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 60\%",l,0.0020184,3.609924591394617e-05,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 80\%",postgres,0.0297,0.0004830458915396467,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 80\%",mysql,0.008,0.0,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 80\%",duckdb,0.0877,0.0012516655570345735,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 80\%",caracal,0.000289,4.472135954999575e-06,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 80\%",caracal_native,5.32e-05,1.3984117975602032e-06,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 80\%",l,0.0020204,7.839245995488202e-05,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 100\%",postgres,0.0291,0.0008755950357709127,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 100\%",mysql,0.008,0.0,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 100\%",duckdb,0.0818,0.0015491933384829681,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 100\%",caracal,0.0002902,1.8135294011647326e-06,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 100\%",caracal_native,5.61e-05,1.5951314818673848e-06,10
+vppoint,mint_laptop,10_5,"Unpartitioned, 100\%",l,0.0020339,5.9735435230876306e-05,10
+vppoint,mint_laptop,10_5,"Partitioned, 0\%",postgres,0.0391,0.0005676462121975472,10
+vppoint,mint_laptop,10_5,"Partitioned, 0\%",mysql,0.01,0.0,10
+vppoint,mint_laptop,10_5,"Partitioned, 0\%",duckdb,0.1445,0.004600724580614083,10
+vppoint,mint_laptop,10_5,"Partitioned, 0\%",caracal,0.0005839,1.548798817722228e-05,10
+vppoint,mint_laptop,10_5,"Partitioned, 0\%",caracal_native,9.97e-05,2.311805451253296e-06,10
+vppoint,mint_laptop,10_5,"Partitioned, 0\%",l,0.0026295,6.10305023920188e-05,10
+vppoint,mint_laptop,10_5,"Partitioned, 20\%",postgres,0.0368,0.00042163702135578426,10
+vppoint,mint_laptop,10_5,"Partitioned, 20\%",mysql,0.0094,0.0005163977794943227,10
+vppoint,mint_laptop,10_5,"Partitioned, 20\%",duckdb,0.1367,0.005945119380167596,10
+vppoint,mint_laptop,10_5,"Partitioned, 20\%",caracal,0.0005143,1.5391556126655942e-05,10
+vppoint,mint_laptop,10_5,"Partitioned, 20\%",caracal_native,8.730000000000001e-05,2.907843798341918e-06,10
+vppoint,mint_laptop,10_5,"Partitioned, 20\%",l,0.0026200999999999998,8.417501608751457e-05,10
+vppoint,mint_laptop,10_5,"Partitioned, 40\%",postgres,0.034600000000000006,0.0005163977794943227,10
+vppoint,mint_laptop,10_5,"Partitioned, 40\%",mysql,0.009,0.0,10
+vppoint,mint_laptop,10_5,"Partitioned, 40\%",duckdb,0.1243,0.004785394445602164,10
+vppoint,mint_laptop,10_5,"Partitioned, 40\%",caracal,0.0004459,2.8067379246694505e-06,10
+vppoint,mint_laptop,10_5,"Partitioned, 40\%",caracal_native,8.280000000000001e-05,1.751190071541825e-06,10
+vppoint,mint_laptop,10_5,"Partitioned, 40\%",l,0.0027958,0.00034863505274140177,10
+vppoint,mint_laptop,10_5,"Partitioned, 60\%",postgres,0.0327,0.0006749485577105535,10
+vppoint,mint_laptop,10_5,"Partitioned, 60\%",mysql,0.009099999999999999,0.0003162277660168382,10
+vppoint,mint_laptop,10_5,"Partitioned, 60\%",duckdb,0.1088,0.0013165611772087678,10
+vppoint,mint_laptop,10_5,"Partitioned, 60\%",caracal,0.0004075,4.196559437338058e-06,10
+vppoint,mint_laptop,10_5,"Partitioned, 60\%",caracal_native,7.48e-05,8.148619514985346e-06,10
+vppoint,mint_laptop,10_5,"Partitioned, 60\%",l,0.0026284,7.475768262266506e-05,10
+vppoint,mint_laptop,10_5,"Partitioned, 80\%",postgres,0.0305,0.0007071067811865482,10
+vppoint,mint_laptop,10_5,"Partitioned, 80\%",mysql,0.0081,0.00031622776601683767,10
+vppoint,mint_laptop,10_5,"Partitioned, 80\%",duckdb,0.0985,0.0023687784005919812,10
+vppoint,mint_laptop,10_5,"Partitioned, 80\%",caracal,0.0003438,9.425733098515172e-06,10
+vppoint,mint_laptop,10_5,"Partitioned, 80\%",caracal_native,6.34e-05,1.8973665961010281e-06,10
+vppoint,mint_laptop,10_5,"Partitioned, 80\%",l,0.0027568,5.247179136344492e-05,10
+vppoint,mint_laptop,10_5,"Partitioned, 100\%",postgres,0.0285,0.0008498365855987969,10
+vppoint,mint_laptop,10_5,"Partitioned, 100\%",mysql,0.0082,0.00042163702135578356,10
+vppoint,mint_laptop,10_5,"Partitioned, 100\%",duckdb,0.083,0.002981423969999718,10
+vppoint,mint_laptop,10_5,"Partitioned, 100\%",caracal,0.0002892,1.007527225990004e-05,10
+vppoint,mint_laptop,10_5,"Partitioned, 100\%",caracal_native,5.25e-05,1.3540064007726607e-06,10
+vppoint,mint_laptop,10_5,"Partitioned, 100\%",l,0.0027305,6.496366505807517e-05,10
+vppoint,mint_laptop,10_7,"Unpartitioned, 0\%",postgres,0.0392,0.0018135294011647253,10
+vppoint,mint_laptop,10_7,"Unpartitioned, 0\%",mysql,0.0098,0.002201009869229224,10
+vppoint,mint_laptop,10_7,"Unpartitioned, 0\%",duckdb,0.1023,0.0031640339933558053,10
+vppoint,mint_laptop,10_7,"Unpartitioned, 0\%",caracal,,,0
+vppoint,mint_laptop,10_7,"Unpartitioned, 0\%",caracal_native,,,0
+vppoint,mint_laptop,10_7,"Unpartitioned, 0\%",l,,,0
+vppoint,mint_laptop,10_7,"Unpartitioned, 20\%",postgres,0.036399999999999995,0.0005163977794943227,10
+vppoint,mint_laptop,10_7,"Unpartitioned, 20\%",mysql,0.009099999999999999,0.0003162277660168382,10
+vppoint,mint_laptop,10_7,"Unpartitioned, 20\%",duckdb,0.1009,0.0024244128727957536,10
+vppoint,mint_laptop,10_7,"Unpartitioned, 20\%",caracal,,,0
+vppoint,mint_laptop,10_7,"Unpartitioned, 20\%",caracal_native,,,0
+vppoint,mint_laptop,10_7,"Unpartitioned, 20\%",l,,,0
+vppoint,mint_laptop,10_7,"Unpartitioned, 40\%",postgres,0.0347,0.000674948557710552,10
+vppoint,mint_laptop,10_7,"Unpartitioned, 40\%",mysql,0.0093,0.0004830458915396484,10
+vppoint,mint_laptop,10_7,"Unpartitioned, 40\%",duckdb,0.0974,0.0025905812303633952,10
+vppoint,mint_laptop,10_7,"Unpartitioned, 40\%",caracal,,,0
+vppoint,mint_laptop,10_7,"Unpartitioned, 40\%",caracal_native,,,0
+vppoint,mint_laptop,10_7,"Unpartitioned, 40\%",l,,,0
+vppoint,mint_laptop,10_7,"Unpartitioned, 60\%",postgres,0.0322,0.00042163702135578426,10
+vppoint,mint_laptop,10_7,"Unpartitioned, 60\%",mysql,0.0084,0.0005163977794943218,10
+vppoint,mint_laptop,10_7,"Unpartitioned, 60\%",duckdb,0.0925,0.0023687784005919847,10
+vppoint,mint_laptop,10_7,"Unpartitioned, 60\%",caracal,,,0
+vppoint,mint_laptop,10_7,"Unpartitioned, 60\%",caracal_native,,,0
+vppoint,mint_laptop,10_7,"Unpartitioned, 60\%",l,,,0
+vppoint,mint_laptop,10_7,"Unpartitioned, 80\%",postgres,0.0303,0.0008232726023485647,10
+vppoint,mint_laptop,10_7,"Unpartitioned, 80\%",mysql,0.0082,0.0006324555320336759,10
+vppoint,mint_laptop,10_7,"Unpartitioned, 80\%",duckdb,0.08829999999999999,0.0018287822299126954,10
+vppoint,mint_laptop,10_7,"Unpartitioned, 80\%",caracal,,,0
+vppoint,mint_laptop,10_7,"Unpartitioned, 80\%",caracal_native,,,0
+vppoint,mint_laptop,10_7,"Unpartitioned, 80\%",l,,,0
+vppoint,mint_laptop,10_7,"Unpartitioned, 100\%",postgres,0.0296,0.0006992058987801,10
+vppoint,mint_laptop,10_7,"Unpartitioned, 100\%",mysql,0.008,0.0,10
+vppoint,mint_laptop,10_7,"Unpartitioned, 100\%",duckdb,0.0829,0.00128668393770792,10
+vppoint,mint_laptop,10_7,"Unpartitioned, 100\%",caracal,,,0
+vppoint,mint_laptop,10_7,"Unpartitioned, 100\%",caracal_native,,,0
+vppoint,mint_laptop,10_7,"Unpartitioned, 100\%",l,,,0
+vppoint,mint_laptop,10_7,"Partitioned, 0\%",postgres,0.039599999999999996,0.0012649110640673509,10
+vppoint,mint_laptop,10_7,"Partitioned, 0\%",mysql,0.0105,0.0007071067811865473,10
+vppoint,mint_laptop,10_7,"Partitioned, 0\%",duckdb,0.147,0.004055175020198817,10
+vppoint,mint_laptop,10_7,"Partitioned, 0\%",caracal,,,0
+vppoint,mint_laptop,10_7,"Partitioned, 0\%",caracal_native,,,0
+vppoint,mint_laptop,10_7,"Partitioned, 0\%",l,,,0
+vppoint,mint_laptop,10_7,"Partitioned, 20\%",postgres,0.036699999999999997,0.0006749485577105535,10
+vppoint,mint_laptop,10_7,"Partitioned, 20\%",mysql,0.0099,0.0003162277660168382,10
+vppoint,mint_laptop,10_7,"Partitioned, 20\%",duckdb,0.13570000000000002,0.002790858091857933,10
+vppoint,mint_laptop,10_7,"Partitioned, 20\%",caracal,,,0
+vppoint,mint_laptop,10_7,"Partitioned, 20\%",caracal_native,,,0
+vppoint,mint_laptop,10_7,"Partitioned, 20\%",l,,,0
+vppoint,mint_laptop,10_7,"Partitioned, 40\%",postgres,0.0347,0.0004830458915396484,10
+vppoint,mint_laptop,10_7,"Partitioned, 40\%",mysql,0.009099999999999999,0.0003162277660168382,10
+vppoint,mint_laptop,10_7,"Partitioned, 40\%",duckdb,0.1249,0.003034981237357346,10
+vppoint,mint_laptop,10_7,"Partitioned, 40\%",caracal,,,0
+vppoint,mint_laptop,10_7,"Partitioned, 40\%",caracal_native,,,0
+vppoint,mint_laptop,10_7,"Partitioned, 40\%",l,,,0
+vppoint,mint_laptop,10_7,"Partitioned, 60\%",postgres,0.032600000000000004,0.0005163977794943227,10
+vppoint,mint_laptop,10_7,"Partitioned, 60\%",mysql,0.009,0.0,10
+vppoint,mint_laptop,10_7,"Partitioned, 60\%",duckdb,0.1138,0.002740640638812593,10
+vppoint,mint_laptop,10_7,"Partitioned, 60\%",caracal,,,0
+vppoint,mint_laptop,10_7,"Partitioned, 60\%",caracal_native,,,0
+vppoint,mint_laptop,10_7,"Partitioned, 60\%",l,,,0
+vppoint,mint_laptop,10_7,"Partitioned, 80\%",postgres,0.0303,0.0004830458915396484,10
+vppoint,mint_laptop,10_7,"Partitioned, 80\%",mysql,0.0084,0.0005163977794943218,10
+vppoint,mint_laptop,10_7,"Partitioned, 80\%",duckdb,0.1015,0.0027588242262078042,10
+vppoint,mint_laptop,10_7,"Partitioned, 80\%",caracal,,,0
+vppoint,mint_laptop,10_7,"Partitioned, 80\%",caracal_native,,,0
+vppoint,mint_laptop,10_7,"Partitioned, 80\%",l,,,0
+vppoint,mint_laptop,10_7,"Partitioned, 100\%",postgres,0.029,0.0006666666666666661,10
+vppoint,mint_laptop,10_7,"Partitioned, 100\%",mysql,0.0081,0.00031622776601683767,10
+vppoint,mint_laptop,10_7,"Partitioned, 100\%",duckdb,0.082,0.0012472191289246482,10
+vppoint,mint_laptop,10_7,"Partitioned, 100\%",caracal,,,0
+vppoint,mint_laptop,10_7,"Partitioned, 100\%",caracal_native,,,0
+vppoint,mint_laptop,10_7,"Partitioned, 100\%",l,,,0
+denorm,mac_container,10_5,Normalized,postgres,0.2705,0.007933753490274599,10
+denorm,mac_container,10_5,Normalized,mysql,0.29159999999999997,0.012694705808153075,10
+denorm,mac_container,10_5,Normalized,duckdb,0.1135,0.010362861037806545,10
+denorm,mac_container,10_5,Normalized,caracal,0.0687252,0.002569797864943206,10
+denorm,mac_container,10_5,Normalized,caracal_native,0.038261,0.004632053948064269,10
+denorm,mac_container,10_5,Normalized,l,0.0042278,0.0003675739683685749,10
+denorm,mac_container,10_5,Denormalized,postgres,0.2672,0.008891943919451282,10
+denorm,mac_container,10_5,Denormalized,mysql,0.1142,0.0021499353995462793,10
+denorm,mac_container,10_5,Denormalized,duckdb,0.11800000000000001,0.023729962307410247,10
+denorm,mac_container,10_5,Denormalized,caracal,0.030373400000000002,0.0015053001324948096,10
+denorm,mac_container,10_5,Denormalized,caracal_native,0.0363435,0.0015097567316918593,10
+denorm,mac_container,10_5,Denormalized,l,0.0040886,0.0005993676667955988,10
+denorm,mac_container,10_7,Normalized,postgres,12.6801,0.071699139929756,10
+denorm,mac_container,10_7,Normalized,mysql,15.4244,0.34184895949982236,10
+denorm,mac_container,10_7,Normalized,duckdb,2.3643,0.10592874963861325,10
+denorm,mac_container,10_7,Normalized,caracal,4.8153784,0.10041232113109101,10
+denorm,mac_container,10_7,Normalized,caracal_native,2.0691118,0.026351862606738913,10
+denorm,mac_container,10_7,Normalized,l,0.4002118,0.004452783194562453,10
+denorm,mac_container,10_7,Denormalized,postgres,12.4352,0.6495050765347756,10
+denorm,mac_container,10_7,Denormalized,mysql,8.9674,0.9897993287081535,10
+denorm,mac_container,10_7,Denormalized,duckdb,2.4217,0.09436224527496852,10
+denorm,mac_container,10_7,Denormalized,caracal,1.6536841,0.03020873106846208,10
+denorm,mac_container,10_7,Denormalized,caracal_native,1.9746568,0.041114245224739256,10
+denorm,mac_container,10_7,Denormalized,l,0.3825969,0.007071729309959015,10
+denorm,mint_laptop,10_5,Normalized,postgres,0.23399999999999999,0.007615773105863903,10
+denorm,mint_laptop,10_5,Normalized,mysql,0.2867,0.010530906893520608,10
+denorm,mint_laptop,10_5,Normalized,duckdb,0.0897,0.0034334951418181605,10
+denorm,mint_laptop,10_5,Normalized,caracal,0.0726789,0.00022089839293213371,10
+denorm,mint_laptop,10_5,Normalized,caracal_native,0.0323223,0.00015444887683487867,10
+denorm,mint_laptop,10_5,Normalized,l,0.0050602,0.0003119151594050321,10
+denorm,mint_laptop,10_5,Denormalized,postgres,0.2303,0.008138386408455501,10
+denorm,mint_laptop,10_5,Denormalized,mysql,0.1028,0.00315524255098646,10
+denorm,mint_laptop,10_5,Denormalized,duckdb,0.0856,0.0051033757890679024,10
+denorm,mint_laptop,10_5,Denormalized,caracal,0.0319317,6.181522645936168e-05,10
+denorm,mint_laptop,10_5,Denormalized,caracal_native,0.0315748,0.00015413615914364634,10
+denorm,mint_laptop,10_5,Denormalized,l,0.0041065,7.509290542018232e-05,10
+denorm,mint_laptop,10_7,Normalized,postgres,11.7571,0.5092756184577814,10
+denorm,mint_laptop,10_7,Normalized,mysql,14.6511,0.5021961657449096,10
+denorm,mint_laptop,10_7,Normalized,duckdb,2.3839,0.11483945315090976,10
+denorm,mint_laptop,10_7,Normalized,caracal,,,0
+denorm,mint_laptop,10_7,Normalized,caracal_native,,,0
+denorm,mint_laptop,10_7,Normalized,l,0.3312166,0.002938012260771634,10
+denorm,mint_laptop,10_7,Denormalized,postgres,11.2653,0.827235563656313,10
+denorm,mint_laptop,10_7,Denormalized,mysql,6.8074,0.2665025328209844,10
+denorm,mint_laptop,10_7,Denormalized,duckdb,2.3332,0.12412252011621426,10
+denorm,mint_laptop,10_7,Denormalized,caracal,,,0
+denorm,mint_laptop,10_7,Denormalized,caracal_native,,,0
+denorm,mint_laptop,10_7,Denormalized,l,0.3136084,0.004268019374109935,10
