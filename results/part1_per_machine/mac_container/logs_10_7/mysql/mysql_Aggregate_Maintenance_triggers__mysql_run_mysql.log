@@ -1,0 +1,1408 @@
+=== Aggregate Maintenance experiment on MySQL ===
+>>> Setting up triggers (WITH triggers)...
+MYSQL QUERY STARTED
+MYSQL QUERY DONE
+>>> Inserting data row-by-row with triggers (11 runs, times recorded by trigger_data_insert.py)...
+
+=== Row-by-row INSERT experiment (with_trigger, MySQL) ===
+
+[INSERT - with_trigger] Run #1
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 1it [00:00,  2.86it/s]Inserting rows: 76it [00:00, 218.94it/s]Inserting rows: 144it [00:00, 353.03it/s]Inserting rows: 224it [00:00, 483.70it/s]Inserting rows: 302it [00:00, 569.75it/s]Inserting rows: 383it [00:00, 638.14it/s]Inserting rows: 460it [00:00, 675.18it/s]Inserting rows: 539it [00:01, 707.43it/s]Inserting rows: 615it [00:01, 720.09it/s]Inserting rows: 692it [00:01, 732.23it/s]Inserting rows: 768it [00:01, 730.42it/s]Inserting rows: 843it [00:01, 721.46it/s]Inserting rows: 919it [00:01, 730.03it/s]Inserting rows: 993it [00:01, 652.40it/s]Inserting rows: 1000it [00:01, 580.49it/s]
+  Response Time: 1.7936s
+  Execution Time: 0.2443s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - with_trigger] Run #2
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 63it [00:00, 629.85it/s]Inserting rows: 144it [00:00, 734.13it/s]Inserting rows: 232it [00:00, 797.22it/s]Inserting rows: 319it [00:00, 825.68it/s]Inserting rows: 402it [00:00, 816.17it/s]Inserting rows: 485it [00:00, 820.75it/s]Inserting rows: 568it [00:00, 758.74it/s]Inserting rows: 645it [00:00, 699.85it/s]Inserting rows: 720it [00:00, 711.32it/s]Inserting rows: 797it [00:01, 727.39it/s]Inserting rows: 871it [00:01, 726.48it/s]Inserting rows: 946it [00:01, 732.35it/s]Inserting rows: 1000it [00:01, 746.85it/s]
+  Response Time: 1.3424s
+  Execution Time: 0.1484s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - with_trigger] Run #3
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 92it [00:00, 918.12it/s]Inserting rows: 184it [00:00, 890.22it/s]Inserting rows: 274it [00:00, 849.21it/s]Inserting rows: 360it [00:00, 850.81it/s]Inserting rows: 446it [00:00, 848.13it/s]Inserting rows: 531it [00:00, 841.27it/s]Inserting rows: 616it [00:00, 827.22it/s]Inserting rows: 699it [00:00, 791.25it/s]Inserting rows: 779it [00:00, 784.49it/s]Inserting rows: 858it [00:01, 763.21it/s]Inserting rows: 935it [00:01, 758.10it/s]Inserting rows: 1000it [00:01, 799.66it/s]
+  Response Time: 1.9723s
+  Execution Time: 0.1422s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - with_trigger] Run #4
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 66it [00:00, 659.45it/s]Inserting rows: 153it [00:00, 783.07it/s]Inserting rows: 236it [00:00, 802.67it/s]Inserting rows: 322it [00:00, 822.94it/s]Inserting rows: 407it [00:00, 832.32it/s]Inserting rows: 492it [00:00, 835.21it/s]Inserting rows: 576it [00:00, 828.06it/s]Inserting rows: 659it [00:00, 808.90it/s]Inserting rows: 740it [00:00, 803.08it/s]Inserting rows: 821it [00:01, 788.59it/s]Inserting rows: 900it [00:01, 771.41it/s]Inserting rows: 978it [00:01, 763.53it/s]Inserting rows: 1000it [00:01, 790.42it/s]
+  Response Time: 1.2705s
+  Execution Time: 0.1458s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - with_trigger] Run #5
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 78it [00:00, 768.04it/s]Inserting rows: 159it [00:00, 792.36it/s]Inserting rows: 239it [00:00, 758.51it/s]Inserting rows: 316it [00:00, 762.43it/s]Inserting rows: 400it [00:00, 789.56it/s]Inserting rows: 481it [00:00, 794.50it/s]Inserting rows: 562it [00:00, 796.84it/s]Inserting rows: 642it [00:00, 793.56it/s]Inserting rows: 722it [00:00, 777.49it/s]Inserting rows: 800it [00:01, 757.35it/s]Inserting rows: 876it [00:01, 753.53it/s]Inserting rows: 952it [00:01, 745.65it/s]Inserting rows: 1000it [00:01, 766.51it/s]
+  Response Time: 1.3089s
+  Execution Time: 0.1492s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - with_trigger] Run #6
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 84it [00:00, 833.59it/s]Inserting rows: 173it [00:00, 864.43it/s]Inserting rows: 261it [00:00, 869.84it/s]Inserting rows: 348it [00:00, 866.73it/s]Inserting rows: 435it [00:00, 858.81it/s]Inserting rows: 521it [00:00, 844.11it/s]Inserting rows: 606it [00:00, 835.22it/s]Inserting rows: 690it [00:00, 775.22it/s]Inserting rows: 769it [00:00, 752.63it/s]Inserting rows: 845it [00:01, 739.97it/s]Inserting rows: 930it [00:01, 769.43it/s]Inserting rows: 1000it [00:01, 801.99it/s]
+  Response Time: 1.2507s
+  Execution Time: 0.1321s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - with_trigger] Run #7
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 85it [00:00, 837.59it/s]Inserting rows: 176it [00:00, 877.67it/s]Inserting rows: 264it [00:00, 773.14it/s]Inserting rows: 343it [00:00, 751.05it/s]Inserting rows: 424it [00:00, 770.52it/s]Inserting rows: 506it [00:00, 785.75it/s]Inserting rows: 586it [00:00, 749.94it/s]Inserting rows: 662it [00:00, 748.99it/s]Inserting rows: 739it [00:00, 752.88it/s]Inserting rows: 815it [00:01, 745.24it/s]Inserting rows: 890it [00:01, 730.36it/s]Inserting rows: 964it [00:01, 728.83it/s]Inserting rows: 1000it [00:01, 754.69it/s]
+  Response Time: 1.3285s
+  Execution Time: 0.1547s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - with_trigger] Run #8
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 87it [00:00, 866.29it/s]Inserting rows: 174it [00:00, 842.23it/s]Inserting rows: 259it [00:00, 782.45it/s]Inserting rows: 341it [00:00, 795.36it/s]Inserting rows: 434it [00:00, 839.93it/s]Inserting rows: 524it [00:00, 858.60it/s]Inserting rows: 611it [00:00, 843.69it/s]Inserting rows: 696it [00:00, 828.55it/s]Inserting rows: 780it [00:00, 797.79it/s]Inserting rows: 861it [00:01, 779.89it/s]Inserting rows: 940it [00:01, 770.18it/s]Inserting rows: 1000it [00:01, 802.07it/s]
+  Response Time: 1.2535s
+  Execution Time: 0.1315s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - with_trigger] Run #9
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 86it [00:00, 848.74it/s]Inserting rows: 173it [00:00, 859.85it/s]Inserting rows: 259it [00:00, 856.18it/s]Inserting rows: 345it [00:00, 841.54it/s]Inserting rows: 430it [00:00, 836.16it/s]Inserting rows: 514it [00:00, 828.55it/s]Inserting rows: 597it [00:00, 822.95it/s]Inserting rows: 680it [00:00, 803.88it/s]Inserting rows: 761it [00:00, 796.68it/s]Inserting rows: 841it [00:01, 703.14it/s]Inserting rows: 914it [00:01, 686.86it/s]Inserting rows: 984it [00:01, 690.08it/s]Inserting rows: 1000it [00:01, 764.90it/s]
+  Response Time: 1.3151s
+  Execution Time: 0.1483s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - with_trigger] Run #10
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 69it [00:00, 680.46it/s]Inserting rows: 158it [00:00, 800.63it/s]Inserting rows: 240it [00:00, 809.20it/s]Inserting rows: 325it [00:00, 822.89it/s]Inserting rows: 410it [00:00, 831.87it/s]Inserting rows: 494it [00:00, 826.45it/s]Inserting rows: 577it [00:00, 801.40it/s]Inserting rows: 658it [00:00, 794.05it/s]Inserting rows: 738it [00:00, 783.22it/s]Inserting rows: 817it [00:01, 768.27it/s]Inserting rows: 894it [00:01, 766.71it/s]Inserting rows: 971it [00:01, 761.13it/s]Inserting rows: 1000it [00:01, 783.60it/s]
+  Response Time: 1.2813s
+  Execution Time: 0.1439s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - with_trigger] Run #11
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 89it [00:00, 886.92it/s]Inserting rows: 179it [00:00, 889.37it/s]Inserting rows: 268it [00:00, 872.11it/s]Inserting rows: 356it [00:00, 729.78it/s]Inserting rows: 432it [00:00, 730.99it/s]Inserting rows: 522it [00:00, 781.11it/s]Inserting rows: 611it [00:00, 811.84it/s]Inserting rows: 694it [00:00, 809.96it/s]Inserting rows: 776it [00:00, 781.13it/s]Inserting rows: 855it [00:01, 772.20it/s]Inserting rows: 933it [00:01, 762.26it/s]Inserting rows: 1000it [00:01, 780.58it/s]
+  Response Time: 1.2846s
+  Execution Time: 0.1437s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+>>> Measuring query performance WITH triggers using base_mysql.sh...
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: with_trigger_vendor
+Execution Time      Response Time
+ran mysql 1
+0.007000            0.021000
+ran mysql 2
+0.006000            0.008000
+ran mysql 3
+0.006000            0.009000
+ran mysql 4
+0.005000            0.019000
+ran mysql 5
+0.006000            0.007000
+ran mysql 6
+0.006000            0.008000
+ran mysql 7
+0.007000            0.010000
+ran mysql 8
+0.005000            0.007000
+ran mysql 9
+0.005000            0.008000
+ran mysql 10
+0.006000            0.007000
+ran mysql 11
+0.006000            0.007000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: with_trigger_vendor
+Execution Time      Response Time
+ran mysql 1
+0.006000            0.007000
+ran mysql 2
+0.006000            0.010000
+ran mysql 3
+0.006000            0.033000
+ran mysql 4
+0.006000            0.039000
+ran mysql 5
+0.006000            0.014000
+ran mysql 6
+0.006000            0.022000
+ran mysql 7
+0.006000            0.009000
+ran mysql 8
+0.006000            0.018000
+ran mysql 9
+0.006000            0.009000
+ran mysql 10
+0.006000            0.044000
+ran mysql 11
+0.006000            0.039000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: with_trigger_vendor
+Execution Time      Response Time
+ran mysql 1
+0.006000            0.009000
+ran mysql 2
+0.006000            0.008000
+ran mysql 3
+0.006000            0.008000
+ran mysql 4
+0.006000            0.026000
+ran mysql 5
+0.005000            0.007000
+ran mysql 6
+0.005000            0.019000
+ran mysql 7
+0.006000            0.011000
+ran mysql 8
+0.006000            0.017000
+ran mysql 9
+0.006000            0.011000
+ran mysql 10
+0.006000            0.029000
+ran mysql 11
+0.006000            0.008000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: with_trigger_vendor
+Execution Time      Response Time
+ran mysql 1
+0.007000            0.018000
+ran mysql 2
+0.010000            0.012000
+ran mysql 3
+0.006000            0.012000
+ran mysql 4
+0.005000            0.007000
+ran mysql 5
+0.006000            0.021000
+ran mysql 6
+0.007000            0.022000
+ran mysql 7
+0.006000            0.033000
+ran mysql 8
+0.005000            0.007000
+ran mysql 9
+0.005000            0.015000
+ran mysql 10
+0.005000            0.010000
+ran mysql 11
+0.006000            0.007000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: with_trigger_vendor
+Execution Time      Response Time
+ran mysql 1
+0.006000            0.007000
+ran mysql 2
+0.006000            0.027000
+ran mysql 3
+0.005000            0.008000
+ran mysql 4
+0.006000            0.011000
+ran mysql 5
+0.005000            0.007000
+ran mysql 6
+0.006000            0.007000
+ran mysql 7
+0.005000            0.007000
+ran mysql 8
+0.006000            0.007000
+ran mysql 9
+0.006000            0.028000
+ran mysql 10
+0.006000            0.009000
+ran mysql 11
+0.007000            0.024000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: with_trigger_vendor
+Execution Time      Response Time
+ran mysql 1
+0.006000            0.018000
+ran mysql 2
+0.006000            0.037000
+ran mysql 3
+0.007000            0.024000
+ran mysql 4
+0.006000            0.007000
+ran mysql 5
+0.006000            0.007000
+ran mysql 6
+0.005000            0.008000
+ran mysql 7
+0.006000            0.009000
+ran mysql 8
+0.005000            0.007000
+ran mysql 9
+0.005000            0.007000
+ran mysql 10
+0.006000            0.007000
+ran mysql 11
+0.007000            0.026000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: with_trigger_vendor
+Execution Time      Response Time
+ran mysql 1
+0.006000            0.009000
+ran mysql 2
+0.005000            0.008000
+ran mysql 3
+0.006000            0.014000
+ran mysql 4
+0.006000            0.034000
+ran mysql 5
+0.006000            0.025000
+ran mysql 6
+0.006000            0.010000
+ran mysql 7
+0.007000            0.022000
+ran mysql 8
+0.005000            0.008000
+ran mysql 9
+0.006000            0.007000
+ran mysql 10
+0.006000            0.042000
+ran mysql 11
+0.006000            0.012000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: with_trigger_vendor
+Execution Time      Response Time
+ran mysql 1
+0.005000            0.008000
+ran mysql 2
+0.005000            0.008000
+ran mysql 3
+0.006000            0.010000
+ran mysql 4
+0.005000            0.022000
+ran mysql 5
+0.005000            0.008000
+ran mysql 6
+0.005000            0.015000
+ran mysql 7
+0.006000            0.007000
+ran mysql 8
+0.006000            0.007000
+ran mysql 9
+0.007000            0.028000
+ran mysql 10
+0.005000            0.007000
+ran mysql 11
+0.005000            0.008000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: with_trigger_vendor
+Execution Time      Response Time
+ran mysql 1
+0.006000            0.009000
+ran mysql 2
+0.006000            0.025000
+ran mysql 3
+0.006000            0.022000
+ran mysql 4
+0.006000            0.007000
+ran mysql 5
+0.005000            0.006000
+ran mysql 6
+0.005000            0.007000
+ran mysql 7
+0.005000            0.007000
+ran mysql 8
+0.006000            0.007000
+ran mysql 9
+0.005000            0.007000
+ran mysql 10
+0.006000            0.010000
+ran mysql 11
+0.005000            0.020000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: with_trigger_vendor
+Execution Time      Response Time
+ran mysql 1
+0.005000            0.007000
+ran mysql 2
+0.005000            0.009000
+ran mysql 3
+0.007000            0.009000
+ran mysql 4
+0.005000            0.008000
+ran mysql 5
+0.007000            0.033000
+ran mysql 6
+0.006000            0.028000
+ran mysql 7
+0.006000            0.007000
+ran mysql 8
+0.006000            0.007000
+ran mysql 9
+0.006000            0.006000
+ran mysql 10
+0.006000            0.007000
+ran mysql 11
+0.006000            0.007000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: with_trigger_vendor
+Execution Time      Response Time
+ran mysql 1
+0.008000            0.009000
+ran mysql 2
+0.007000            0.008000
+ran mysql 3
+0.006000            0.008000
+ran mysql 4
+0.005000            0.007000
+ran mysql 5
+0.005000            0.006000
+ran mysql 6
+0.006000            0.007000
+ran mysql 7
+0.005000            0.008000
+ran mysql 8
+0.006000            0.007000
+ran mysql 9
+0.005000            0.013000
+ran mysql 10
+0.006000            0.007000
+ran mysql 11
+0.005000            0.006000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: with_trigger_store
+Execution Time      Response Time
+ran mysql 1
+0.006000            0.007000
+ran mysql 2
+0.005000            0.007000
+ran mysql 3
+0.005000            0.007000
+ran mysql 4
+0.005000            0.007000
+ran mysql 5
+0.005000            0.007000
+ran mysql 6
+0.006000            0.007000
+ran mysql 7
+0.005000            0.007000
+ran mysql 8
+0.006000            0.007000
+ran mysql 9
+0.005000            0.007000
+ran mysql 10
+0.005000            0.007000
+ran mysql 11
+0.006000            0.007000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: with_trigger_store
+Execution Time      Response Time
+ran mysql 1
+0.008000            0.009000
+ran mysql 2
+0.005000            0.006000
+ran mysql 3
+0.005000            0.007000
+ran mysql 4
+0.005000            0.007000
+ran mysql 5
+0.005000            0.006000
+ran mysql 6
+0.008000            0.009000
+ran mysql 7
+0.006000            0.007000
+ran mysql 8
+0.005000            0.007000
+ran mysql 9
+0.006000            0.007000
+ran mysql 10
+0.006000            0.007000
+ran mysql 11
+0.005000            0.007000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: with_trigger_store
+Execution Time      Response Time
+ran mysql 1
+0.005000            0.007000
+ran mysql 2
+0.006000            0.007000
+ran mysql 3
+0.006000            0.007000
+ran mysql 4
+0.006000            0.007000
+ran mysql 5
+0.006000            0.008000
+ran mysql 6
+0.006000            0.007000
+ran mysql 7
+0.006000            0.007000
+ran mysql 8
+0.006000            0.007000
+ran mysql 9
+0.006000            0.007000
+ran mysql 10
+0.006000            0.007000
+ran mysql 11
+0.006000            0.007000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: with_trigger_store
+Execution Time      Response Time
+ran mysql 1
+0.005000            0.007000
+ran mysql 2
+0.006000            0.007000
+ran mysql 3
+0.006000            0.007000
+ran mysql 4
+0.006000            0.007000
+ran mysql 5
+0.006000            0.008000
+ran mysql 6
+0.005000            0.007000
+ran mysql 7
+0.005000            0.008000
+ran mysql 8
+0.005000            0.017000
+ran mysql 9
+0.006000            0.011000
+ran mysql 10
+0.006000            0.008000
+ran mysql 11
+0.005000            0.007000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: with_trigger_store
+Execution Time      Response Time
+ran mysql 1
+0.006000            0.009000
+ran mysql 2
+0.005000            0.025000
+ran mysql 3
+0.006000            0.036000
+ran mysql 4
+0.006000            0.026000
+ran mysql 5
+0.005000            0.007000
+ran mysql 6
+0.006000            0.007000
+ran mysql 7
+0.005000            0.008000
+ran mysql 8
+0.006000            0.019000
+ran mysql 9
+0.005000            0.007000
+ran mysql 10
+0.005000            0.015000
+ran mysql 11
+0.006000            0.007000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: with_trigger_store
+Execution Time      Response Time
+ran mysql 1
+0.005000            0.008000
+ran mysql 2
+0.007000            0.024000
+ran mysql 3
+0.006000            0.012000
+ran mysql 4
+0.005000            0.009000
+ran mysql 5
+0.007000            0.007000
+ran mysql 6
+0.008000            0.011000
+ran mysql 7
+0.005000            0.021000
+ran mysql 8
+0.006000            0.035000
+ran mysql 9
+0.006000            0.031000
+ran mysql 10
+0.007000            0.009000
+ran mysql 11
+0.006000            0.009000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: with_trigger_store
+Execution Time      Response Time
+ran mysql 1
+0.006000            0.028000
+ran mysql 2
+0.006000            0.007000
+ran mysql 3
+0.005000            0.008000
+ran mysql 4
+0.006000            0.007000
+ran mysql 5
+0.006000            0.008000
+ran mysql 6
+0.006000            0.006000
+ran mysql 7
+0.007000            0.011000
+ran mysql 8
+0.005000            0.007000
+ran mysql 9
+0.005000            0.006000
+ran mysql 10
+0.005000            0.010000
+ran mysql 11
+0.005000            0.015000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: with_trigger_store
+Execution Time      Response Time
+ran mysql 1
+0.007000            0.025000
+ran mysql 2
+0.010000            0.012000
+ran mysql 3
+0.011000            0.027000
+ran mysql 4
+0.007000            0.013000
+ran mysql 5
+0.007000            0.008000
+ran mysql 6
+0.006000            0.025000
+ran mysql 7
+0.005000            0.014000
+ran mysql 8
+0.006000            0.007000
+ran mysql 9
+0.006000            0.007000
+ran mysql 10
+0.006000            0.008000
+ran mysql 11
+0.006000            0.007000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: with_trigger_store
+Execution Time      Response Time
+ran mysql 1
+0.007000            0.050000
+ran mysql 2
+0.006000            0.007000
+ran mysql 3
+0.006000            0.008000
+ran mysql 4
+0.006000            0.059000
+ran mysql 5
+0.007000            0.040000
+ran mysql 6
+0.006000            0.007000
+ran mysql 7
+0.005000            0.007000
+ran mysql 8
+0.006000            0.008000
+ran mysql 9
+0.005000            0.007000
+ran mysql 10
+0.005000            0.010000
+ran mysql 11
+0.006000            0.031000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: with_trigger_store
+Execution Time      Response Time
+ran mysql 1
+0.005000            0.007000
+ran mysql 2
+0.006000            0.007000
+ran mysql 3
+0.005000            0.008000
+ran mysql 4
+0.006000            0.012000
+ran mysql 5
+0.006000            0.010000
+ran mysql 6
+0.005000            0.006000
+ran mysql 7
+0.005000            0.007000
+ran mysql 8
+0.005000            0.006000
+ran mysql 9
+0.005000            0.007000
+ran mysql 10
+0.005000            0.007000
+ran mysql 11
+0.007000            0.008000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: with_trigger_store
+Execution Time      Response Time
+ran mysql 1
+0.006000            0.008000
+ran mysql 2
+0.006000            0.008000
+ran mysql 3
+0.004000            0.006000
+ran mysql 4
+0.006000            0.006000
+ran mysql 5
+0.006000            0.007000
+ran mysql 6
+0.006000            0.007000
+ran mysql 7
+0.006000            0.006000
+ran mysql 8
+0.009000            0.010000
+ran mysql 9
+0.006000            0.007000
+ran mysql 10
+0.006000            0.007000
+ran mysql 11
+0.006000            0.007000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+>>> Restoring tables to pre-insertion state after WITH-triggers experiment...
+MYSQL QUERY STARTED
+MYSQL QUERY DONE
+>>> Dropping triggers (WITHOUT triggers)...
+MYSQL QUERY STARTED
+MYSQL QUERY DONE
+>>> Inserting data row-by-row WITHOUT triggers (11 runs, times recorded by trigger_data_insert.py)...
+
+=== Row-by-row INSERT experiment (without_trigger, MySQL) ===
+
+[INSERT - without_trigger] Run #1
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 451it [00:00, 4503.36it/s]Inserting rows: 902it [00:00, 4383.70it/s]Inserting rows: 1000it [00:00, 4369.26it/s]
+  Response Time: 0.2370s
+  Execution Time: 0.1314s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - without_trigger] Run #2
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 418it [00:00, 4172.77it/s]Inserting rows: 862it [00:00, 4329.32it/s]Inserting rows: 1000it [00:00, 4367.94it/s]
+  Response Time: 0.2314s
+  Execution Time: 0.1262s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - without_trigger] Run #3
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 419it [00:00, 4189.57it/s]Inserting rows: 850it [00:00, 4259.39it/s]Inserting rows: 1000it [00:00, 4151.67it/s]
+  Response Time: 0.2465s
+  Execution Time: 0.1299s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - without_trigger] Run #4
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 305it [00:00, 3049.08it/s]Inserting rows: 711it [00:00, 3640.46it/s]Inserting rows: 1000it [00:00, 3799.58it/s]
+  Response Time: 0.2731s
+  Execution Time: 0.1298s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - without_trigger] Run #5
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 411it [00:00, 4109.41it/s]Inserting rows: 870it [00:00, 4391.87it/s]Inserting rows: 1000it [00:00, 4420.75it/s]
+  Response Time: 0.2288s
+  Execution Time: 0.1253s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - without_trigger] Run #6
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 450it [00:00, 4495.10it/s]Inserting rows: 906it [00:00, 4528.46it/s]Inserting rows: 1000it [00:00, 4524.53it/s]
+  Response Time: 0.2246s
+  Execution Time: 0.1218s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - without_trigger] Run #7
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 448it [00:00, 4479.01it/s]Inserting rows: 913it [00:00, 4574.42it/s]Inserting rows: 1000it [00:00, 4509.29it/s]
+  Response Time: 0.2255s
+  Execution Time: 0.1235s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - without_trigger] Run #8
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 452it [00:00, 4513.38it/s]Inserting rows: 904it [00:00, 4292.35it/s]Inserting rows: 1000it [00:00, 4258.15it/s]
+  Response Time: 0.2377s
+  Execution Time: 0.1285s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - without_trigger] Run #9
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 448it [00:00, 4475.99it/s]Inserting rows: 897it [00:00, 4479.94it/s]Inserting rows: 1000it [00:00, 4492.30it/s]
+  Response Time: 0.2258s
+  Execution Time: 0.1235s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - without_trigger] Run #10
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 422it [00:00, 4219.39it/s]Inserting rows: 848it [00:00, 4240.19it/s]Inserting rows: 1000it [00:00, 4292.46it/s]
+  Response Time: 0.2354s
+  Execution Time: 0.1260s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - without_trigger] Run #11
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 466it [00:00, 4652.77it/s]Inserting rows: 943it [00:00, 4720.56it/s]Inserting rows: 1000it [00:00, 4718.07it/s]
+  Response Time: 0.2157s
+  Execution Time: 0.1167s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+>>> Measuring query performance WITHOUT triggers using base_mysql.sh...
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: without_trigger_vendor
+Execution Time      Response Time
+ran mysql 1
+0.006000            0.043000
+ran mysql 2
+0.007000            0.039000
+ran mysql 3
+0.005000            0.041000
+ran mysql 4
+0.005000            0.039000
+ran mysql 5
+0.006000            0.040000
+ran mysql 6
+0.006000            0.038000
+ran mysql 7
+0.007000            0.038000
+ran mysql 8
+0.006000            0.039000
+ran mysql 9
+0.007000            0.042000
+ran mysql 10
+0.005000            0.040000
+ran mysql 11
+0.006000            0.040000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: without_trigger_vendor
+Execution Time      Response Time
+ran mysql 1
+0.006000            0.041000
+ran mysql 2
+0.006000            0.042000
+ran mysql 3
+0.006000            0.041000
+ran mysql 4
+0.006000            0.041000
+ran mysql 5
+0.005000            0.040000
+ran mysql 6
+0.006000            0.040000
+ran mysql 7
+0.005000            0.040000
+ran mysql 8
+0.006000            0.039000
+ran mysql 9
+0.008000            0.041000
+ran mysql 10
+0.006000            0.048000
+ran mysql 11
+0.008000            0.055000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: without_trigger_vendor
+Execution Time      Response Time
+ran mysql 1
+0.006000            0.043000
+ran mysql 2
+0.005000            0.038000
+ran mysql 3
+0.007000            0.042000
+ran mysql 4
+0.005000            0.039000
+ran mysql 5
+0.005000            0.041000
+ran mysql 6
+0.005000            0.040000
+ran mysql 7
+0.007000            0.045000
+ran mysql 8
+0.005000            0.038000
+ran mysql 9
+0.007000            0.041000
+ran mysql 10
+0.006000            0.040000
+ran mysql 11
+0.005000            0.040000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: without_trigger_vendor
+Execution Time      Response Time
+ran mysql 1
+0.006000            0.040000
+ran mysql 2
+0.006000            0.038000
+ran mysql 3
+0.006000            0.041000
+ran mysql 4
+0.006000            0.041000
+ran mysql 5
+0.006000            0.040000
+ran mysql 6
+0.006000            0.041000
+ran mysql 7
+0.006000            0.040000
+ran mysql 8
+0.006000            0.040000
+ran mysql 9
+0.006000            0.041000
+ran mysql 10
+0.006000            0.039000
+ran mysql 11
+0.005000            0.041000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: without_trigger_vendor
+Execution Time      Response Time
+ran mysql 1
+0.007000            0.039000
+ran mysql 2
+0.006000            0.039000
+ran mysql 3
+0.006000            0.039000
+ran mysql 4
+0.005000            0.040000
+ran mysql 5
+0.005000            0.040000
+ran mysql 6
+0.005000            0.041000
+ran mysql 7
+0.006000            0.043000
+ran mysql 8
+0.007000            0.040000
+ran mysql 9
+0.005000            0.042000
+ran mysql 10
+0.006000            0.040000
+ran mysql 11
+0.006000            0.041000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: without_trigger_vendor
+Execution Time      Response Time
+ran mysql 1
+0.006000            0.039000
+ran mysql 2
+0.006000            0.041000
+ran mysql 3
+0.007000            0.048000
+ran mysql 4
+0.006000            0.047000
+ran mysql 5
+0.006000            0.047000
+ran mysql 6
+0.007000            0.045000
+ran mysql 7
+0.006000            0.040000
+ran mysql 8
+0.006000            0.051000
+ran mysql 9
+0.007000            0.051000
+ran mysql 10
+0.006000            0.044000
+ran mysql 11
+0.006000            0.039000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: without_trigger_vendor
+Execution Time      Response Time
+ran mysql 1
+0.005000            0.039000
+ran mysql 2
+0.005000            0.040000
+ran mysql 3
+0.006000            0.041000
+ran mysql 4
+0.005000            0.040000
+ran mysql 5
+0.006000            0.041000
+ran mysql 6
+0.005000            0.039000
+ran mysql 7
+0.006000            0.041000
+ran mysql 8
+0.005000            0.039000
+ran mysql 9
+0.007000            0.042000
+ran mysql 10
+0.006000            0.043000
+ran mysql 11
+0.006000            0.044000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: without_trigger_vendor
+Execution Time      Response Time
+ran mysql 1
+0.006000            0.041000
+ran mysql 2
+0.006000            0.043000
+ran mysql 3
+0.006000            0.040000
+ran mysql 4
+0.005000            0.040000
+ran mysql 5
+0.005000            0.039000
+ran mysql 6
+0.005000            0.040000
+ran mysql 7
+0.005000            0.040000
+ran mysql 8
+0.005000            0.041000
+ran mysql 9
+0.005000            0.041000
+ran mysql 10
+0.006000            0.041000
+ran mysql 11
+0.006000            0.039000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: without_trigger_vendor
+Execution Time      Response Time
+ran mysql 1
+0.006000            0.040000
+ran mysql 2
+0.007000            0.049000
+ran mysql 3
+0.005000            0.040000
+ran mysql 4
+0.006000            0.039000
+ran mysql 5
+0.005000            0.041000
+ran mysql 6
+0.006000            0.041000
+ran mysql 7
+0.006000            0.049000
+ran mysql 8
+0.007000            0.041000
+ran mysql 9
+0.008000            0.050000
+ran mysql 10
+0.005000            0.044000
+ran mysql 11
+0.006000            0.040000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: without_trigger_vendor
+Execution Time      Response Time
+ran mysql 1
+0.005000            0.042000
+ran mysql 2
+0.006000            0.046000
+ran mysql 3
+0.005000            0.038000
+ran mysql 4
+0.007000            0.041000
+ran mysql 5
+0.005000            0.040000
+ran mysql 6
+0.005000            0.042000
+ran mysql 7
+0.005000            0.041000
+ran mysql 8
+0.006000            0.041000
+ran mysql 9
+0.006000            0.040000
+ran mysql 10
+0.006000            0.039000
+ran mysql 11
+0.005000            0.040000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: without_trigger_vendor
+Execution Time      Response Time
+ran mysql 1
+0.006000            0.040000
+ran mysql 2
+0.007000            0.039000
+ran mysql 3
+0.007000            0.040000
+ran mysql 4
+0.006000            0.040000
+ran mysql 5
+0.006000            0.039000
+ran mysql 6
+0.005000            0.041000
+ran mysql 7
+0.005000            0.042000
+ran mysql 8
+0.007000            0.040000
+ran mysql 9
+0.005000            0.040000
+ran mysql 10
+0.006000            0.039000
+ran mysql 11
+0.005000            0.039000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: without_trigger_store
+Execution Time      Response Time
+ran mysql 1
+0.006000            0.048000
+ran mysql 2
+0.005000            0.040000
+ran mysql 3
+0.005000            0.041000
+ran mysql 4
+0.006000            0.041000
+ran mysql 5
+0.007000            0.040000
+ran mysql 6
+0.006000            0.039000
+ran mysql 7
+0.006000            0.042000
+ran mysql 8
+0.005000            0.041000
+ran mysql 9
+0.007000            0.041000
+ran mysql 10
+0.007000            0.049000
+ran mysql 11
+0.006000            0.052000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: without_trigger_store
+Execution Time      Response Time
+ran mysql 1
+0.005000            0.039000
+ran mysql 2
+0.005000            0.051000
+ran mysql 3
+0.009000            0.046000
+ran mysql 4
+0.005000            0.040000
+ran mysql 5
+0.006000            0.042000
+ran mysql 6
+0.007000            0.042000
+ran mysql 7
+0.006000            0.040000
+ran mysql 8
+0.005000            0.040000
+ran mysql 9
+0.006000            0.041000
+ran mysql 10
+0.005000            0.040000
+ran mysql 11
+0.007000            0.041000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: without_trigger_store
+Execution Time      Response Time
+ran mysql 1
+0.005000            0.039000
+ran mysql 2
+0.006000            0.042000
+ran mysql 3
+0.005000            0.040000
+ran mysql 4
+0.005000            0.042000
+ran mysql 5
+0.007000            0.041000
+ran mysql 6
+0.006000            0.041000
+ran mysql 7
+0.006000            0.039000
+ran mysql 8
+0.007000            0.041000
+ran mysql 9
+0.005000            0.039000
+ran mysql 10
+0.007000            0.041000
+ran mysql 11
+0.006000            0.040000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: without_trigger_store
+Execution Time      Response Time
+ran mysql 1
+0.006000            0.040000
+ran mysql 2
+0.006000            0.040000
+ran mysql 3
+0.005000            0.042000
+ran mysql 4
+0.007000            0.044000
+ran mysql 5
+0.006000            0.039000
+ran mysql 6
+0.006000            0.041000
+ran mysql 7
+0.007000            0.041000
+ran mysql 8
+0.006000            0.040000
+ran mysql 9
+0.007000            0.056000
+ran mysql 10
+0.006000            0.047000
+ran mysql 11
+0.006000            0.041000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: without_trigger_store
+Execution Time      Response Time
+ran mysql 1
+0.006000            0.039000
+ran mysql 2
+0.007000            0.039000
+ran mysql 3
+0.008000            0.050000
+ran mysql 4
+0.005000            0.040000
+ran mysql 5
+0.006000            0.042000
+ran mysql 6
+0.006000            0.048000
+ran mysql 7
+0.006000            0.046000
+ran mysql 8
+0.006000            0.040000
+ran mysql 9
+0.007000            0.046000
+ran mysql 10
+0.005000            0.041000
+ran mysql 11
+0.006000            0.042000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: without_trigger_store
+Execution Time      Response Time
+ran mysql 1
+0.007000            0.041000
+ran mysql 2
+0.006000            0.043000
+ran mysql 3
+0.006000            0.040000
+ran mysql 4
+0.006000            0.041000
+ran mysql 5
+0.005000            0.040000
+ran mysql 6
+0.006000            0.039000
+ran mysql 7
+0.006000            0.041000
+ran mysql 8
+0.005000            0.040000
+ran mysql 9
+0.005000            0.040000
+ran mysql 10
+0.007000            0.040000
+ran mysql 11
+0.006000            0.042000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: without_trigger_store
+Execution Time      Response Time
+ran mysql 1
+0.006000            0.040000
+ran mysql 2
+0.005000            0.040000
+ran mysql 3
+0.006000            0.040000
+ran mysql 4
+0.006000            0.039000
+ran mysql 5
+0.006000            0.041000
+ran mysql 6
+0.006000            0.039000
+ran mysql 7
+0.006000            0.040000
+ran mysql 8
+0.005000            0.040000
+ran mysql 9
+0.005000            0.041000
+ran mysql 10
+0.006000            0.041000
+ran mysql 11
+0.005000            0.040000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: without_trigger_store
+Execution Time      Response Time
+ran mysql 1
+0.006000            0.040000
+ran mysql 2
+0.006000            0.040000
+ran mysql 3
+0.006000            0.040000
+ran mysql 4
+0.006000            0.041000
+ran mysql 5
+0.006000            0.040000
+ran mysql 6
+0.005000            0.039000
+ran mysql 7
+0.006000            0.053000
+ran mysql 8
+0.006000            0.039000
+ran mysql 9
+0.006000            0.041000
+ran mysql 10
+0.005000            0.045000
+ran mysql 11
+0.006000            0.045000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: without_trigger_store
+Execution Time      Response Time
+ran mysql 1
+0.006000            0.045000
+ran mysql 2
+0.006000            0.041000
+ran mysql 3
+0.006000            0.041000
+ran mysql 4
+0.006000            0.041000
+ran mysql 5
+0.006000            0.042000
+ran mysql 6
+0.006000            0.040000
+ran mysql 7
+0.006000            0.040000
+ran mysql 8
+0.005000            0.040000
+ran mysql 9
+0.005000            0.041000
+ran mysql 10
+0.005000            0.040000
+ran mysql 11
+0.006000            0.040000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: without_trigger_store
+Execution Time      Response Time
+ran mysql 1
+0.005000            0.040000
+ran mysql 2
+0.005000            0.039000
+ran mysql 3
+0.006000            0.039000
+ran mysql 4
+0.007000            0.042000
+ran mysql 5
+0.006000            0.039000
+ran mysql 6
+0.006000            0.040000
+ran mysql 7
+0.005000            0.040000
+ran mysql 8
+0.005000            0.040000
+ran mysql 9
+0.005000            0.042000
+ran mysql 10
+0.006000            0.040000
+ran mysql 11
+0.006000            0.042000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+MYSQL QUERY STARTED
+MySQL database: store_new_10_5
+Query File: without_trigger_store
+Execution Time      Response Time
+ran mysql 1
+0.006000            0.039000
+ran mysql 2
+0.005000            0.041000
+ran mysql 3
+0.006000            0.043000
+ran mysql 4
+0.008000            0.046000
+ran mysql 5
+0.006000            0.044000
+ran mysql 6
+0.006000            0.044000
+ran mysql 7
+0.005000            0.040000
+ran mysql 8
+0.006000            0.039000
+ran mysql 9
+0.005000            0.040000
+ran mysql 10
+0.007000            0.043000
+ran mysql 11
+0.006000            0.051000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_aggregate_triggers_queries.csv
+>>> Restoring orders table to pre-insertion state after WITHOUT-triggers experiment...
+MYSQL QUERY STARTED
+MYSQL QUERY DONE
+Aggregate Maintenance (triggers vs no triggers) experiment finished.

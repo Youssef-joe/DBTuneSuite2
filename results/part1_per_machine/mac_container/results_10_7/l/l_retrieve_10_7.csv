@@ -1,0 +1,23 @@
+dbms,label,iteration,execution_time,response_time
+l,All Columns,1,0.000000,17.513296
+l,All Columns,2,0.000000,1.716651
+l,All Columns,3,0.000000,1.422804
+l,All Columns,4,0.000000,1.349909
+l,All Columns,5,0.000000,1.385910
+l,All Columns,6,0.000000,1.369111
+l,All Columns,7,0.000000,1.337477
+l,All Columns,8,0.000000,1.339423
+l,All Columns,9,0.000000,1.354269
+l,All Columns,10,0.000000,1.367540
+l,All Columns,11,0.000000,1.332776
+l,Needed Columns,1,0.000000,0.082106
+l,Needed Columns,2,0.000000,0.080448
+l,Needed Columns,3,0.000000,0.080542
+l,Needed Columns,4,0.000000,0.080672
+l,Needed Columns,5,0.000000,0.083318
+l,Needed Columns,6,0.000000,0.084224
+l,Needed Columns,7,0.000000,0.082005
+l,Needed Columns,8,0.000000,0.075999
+l,Needed Columns,9,0.000000,0.081558
+l,Needed Columns,10,0.000000,0.084659
+l,Needed Columns,11,0.000000,0.084220

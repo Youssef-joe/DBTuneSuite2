@@ -1,0 +1,63 @@
+Found module logging(required): Logging
+Found module allocator: Memory Allocator
+Found module coroutine(required): Coroutine Thread Pool
+Found module node-server: Server for a database node
+Found module config(required): Configuration and monitoring interface for the controller WebUI
+Found module tpcc: TPC-C
+Found module ycsb: YCSB (range-partitioned multi-node extension)
+Found module dbtune: DBTuneSuite 2: first paper's tables and SELECT queries through SQLite over Caracal storage
+
+
+Loading logging module...
+Loading coroutine module...
+Loading config module...
+Console Client connecting to controller 127.0.0.1 on port 3148
+[23:59:21.368 thr-267927] Limit number of node to 1
+[23:59:21.372 thr-267927] Starting node server with id 1
+Loading dbtune module...
+Loading node-server module...
+Loading allocator module...
+Initialized 47 metaslabs on numa node 0, memsz = 3221225472 bytes
+chunk_size 32 nr_buffer 0
+chunk_size 64 nr_buffer 0
+chunk_size 128 nr_buffer 0
+chunk_size 256 nr_buffer 0
+[23:59:21.541 thr-267950] 0x4e1090 per_core pool capacity 32768, element size 40
+chunk_size 512 nr_buffer 0
+[23:59:21.548 thr-267952] Allocating EpochMemory
+chunk_size 1024 nr_buffer 0
+chunk_size 2048 nr_buffer 0
+chunk_size 4096 nr_buffer 0
+chunk_size 8192 nr_buffer 0
+chunk_size 16384 nr_buffer 0
+chunk_size 32768 nr_buffer 0
+chunk_size 65536 nr_buffer 0
+chunk_size 131072 nr_buffer 0
+chunk_size 262144 nr_buffer 0
+chunk_size 524288 nr_buffer 0
+chunk_size 1048576 nr_buffer 0
+chunk_size 2097152 nr_buffer 0
+chunk_size 4194304 nr_buffer 0
+chunk_size 8388608 nr_buffer 0
+chunk_size 16777216 nr_buffer 0
+General memory statistics:
+   generic: 3072 MB
+   epoch queue item: 69 MB
+   epoch queue promise: 4 MB
+   txn input and state: 24 MB
+   promise: 1088 MB
+   epoch: 128 MB
+Pool usage statistics:
+    ^pool:contention manager: 0/0 MB used (max 0 MB)
+    ^pool:row entity: 0/64 MB used (max 0 MB)
+    ^pool:vhandle: 0/384 MB used (max 0 MB)
+    ^pool:region: 0/0 MB used (max 0 MB)
+    coroutine: 0/504 MB used (max 2 MB)
+[23:59:21.640 thr-267927] Memory allocated: 5337MB in total
+[23:59:21.648 thr-267930] dbtune: loaded employee (10000 rows) in 0.0 s
+[23:59:21.648 thr-267930] dbtune: loaded techdept (100 rows) in 0.0 s
+[00:00:39.807 thr-267930] dbtune: Correlated: 100 rows in the last statement
+[00:00:39.876 thr-267930] dbtune: Join with derived table: 100 rows in the last statement
+[00:00:39.886 thr-267930] dbtune: Join with derived table: native 100 rows (same), SQL 100 rows
+[00:00:39.954 thr-267930] dbtune: WITH clause: 100 rows in the last statement
+[00:00:39.998 thr-267927] dbtune: done

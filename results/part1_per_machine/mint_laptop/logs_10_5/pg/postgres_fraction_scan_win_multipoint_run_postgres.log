@@ -1,0 +1,1121 @@
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: non-clustered_1pct
+Execution Time      Response Time
+ran postgres 1
+0.032000            0.036000
+ran postgres 2
+0.027000            0.030000
+ran postgres 3
+0.025000            0.028000
+ran postgres 4
+0.025000            0.028000
+ran postgres 5
+0.026000            0.029000
+ran postgres 6
+0.025000            0.028000
+ran postgres 7
+0.026000            0.029000
+ran postgres 8
+0.026000            0.029000
+ran postgres 9
+0.026000            0.029000
+ran postgres 10
+0.026000            0.029000
+ran postgres 11
+0.025000            0.029000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: noindex_1pct
+Execution Time      Response Time
+ran postgres 1
+0.027000            0.034000
+ran postgres 2
+0.026000            0.032000
+ran postgres 3
+0.027000            0.033000
+ran postgres 4
+0.027000            0.034000
+ran postgres 5
+0.026000            0.032000
+ran postgres 6
+0.027000            0.033000
+ran postgres 7
+0.027000            0.034000
+ran postgres 8
+0.028000            0.034000
+ran postgres 9
+0.026000            0.032000
+ran postgres 10
+0.027000            0.033000
+ran postgres 11
+0.025000            0.032000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: non-clustered_1pct
+Execution Time      Response Time
+ran postgres 1
+0.026000            0.029000
+ran postgres 2
+0.025000            0.029000
+ran postgres 3
+0.026000            0.029000
+ran postgres 4
+0.025000            0.028000
+ran postgres 5
+0.025000            0.029000
+ran postgres 6
+0.026000            0.029000
+ran postgres 7
+0.026000            0.029000
+ran postgres 8
+0.026000            0.029000
+ran postgres 9
+0.026000            0.028000
+ran postgres 10
+0.026000            0.029000
+ran postgres 11
+0.027000            0.030000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: noindex_1pct
+Execution Time      Response Time
+ran postgres 1
+0.028000            0.034000
+ran postgres 2
+0.027000            0.034000
+ran postgres 3
+0.027000            0.034000
+ran postgres 4
+0.027000            0.033000
+ran postgres 5
+0.027000            0.034000
+ran postgres 6
+0.027000            0.034000
+ran postgres 7
+0.027000            0.034000
+ran postgres 8
+0.026000            0.032000
+ran postgres 9
+0.028000            0.034000
+ran postgres 10
+0.026000            0.033000
+ran postgres 11
+0.027000            0.033000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: non-clustered_1pct
+Execution Time      Response Time
+ran postgres 1
+0.026000            0.029000
+ran postgres 2
+0.027000            0.030000
+ran postgres 3
+0.026000            0.029000
+ran postgres 4
+0.025000            0.028000
+ran postgres 5
+0.026000            0.029000
+ran postgres 6
+0.026000            0.029000
+ran postgres 7
+0.026000            0.029000
+ran postgres 8
+0.025000            0.028000
+ran postgres 9
+0.025000            0.028000
+ran postgres 10
+0.025000            0.028000
+ran postgres 11
+0.027000            0.029000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: noindex_1pct
+Execution Time      Response Time
+ran postgres 1
+0.026000            0.032000
+ran postgres 2
+0.026000            0.032000
+ran postgres 3
+0.026000            0.032000
+ran postgres 4
+0.027000            0.033000
+ran postgres 5
+0.025000            0.032000
+ran postgres 6
+0.025000            0.032000
+ran postgres 7
+0.027000            0.033000
+ran postgres 8
+0.028000            0.034000
+ran postgres 9
+0.025000            0.032000
+ran postgres 10
+0.027000            0.033000
+ran postgres 11
+0.028000            0.035000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: non-clustered_1pct
+Execution Time      Response Time
+ran postgres 1
+0.027000            0.030000
+ran postgres 2
+0.025000            0.028000
+ran postgres 3
+0.026000            0.029000
+ran postgres 4
+0.025000            0.028000
+ran postgres 5
+0.025000            0.028000
+ran postgres 6
+0.025000            0.028000
+ran postgres 7
+0.026000            0.029000
+ran postgres 8
+0.027000            0.030000
+ran postgres 9
+0.026000            0.029000
+ran postgres 10
+0.025000            0.029000
+ran postgres 11
+0.026000            0.029000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: noindex_1pct
+Execution Time      Response Time
+ran postgres 1
+0.025000            0.031000
+ran postgres 2
+0.026000            0.033000
+ran postgres 3
+0.026000            0.033000
+ran postgres 4
+0.026000            0.033000
+ran postgres 5
+0.027000            0.034000
+ran postgres 6
+0.025000            0.032000
+ran postgres 7
+0.027000            0.033000
+ran postgres 8
+0.027000            0.034000
+ran postgres 9
+0.026000            0.032000
+ran postgres 10
+0.027000            0.033000
+ran postgres 11
+0.027000            0.033000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: non-clustered_1pct
+Execution Time      Response Time
+ran postgres 1
+0.028000            0.031000
+ran postgres 2
+0.026000            0.029000
+ran postgres 3
+0.026000            0.029000
+ran postgres 4
+0.026000            0.029000
+ran postgres 5
+0.027000            0.030000
+ran postgres 6
+0.025000            0.028000
+ran postgres 7
+0.025000            0.028000
+ran postgres 8
+0.026000            0.029000
+ran postgres 9
+0.027000            0.030000
+ran postgres 10
+0.026000            0.028000
+ran postgres 11
+0.026000            0.029000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: noindex_1pct
+Execution Time      Response Time
+ran postgres 1
+0.026000            0.033000
+ran postgres 2
+0.027000            0.033000
+ran postgres 3
+0.026000            0.032000
+ran postgres 4
+0.026000            0.032000
+ran postgres 5
+0.027000            0.033000
+ran postgres 6
+0.026000            0.032000
+ran postgres 7
+0.025000            0.032000
+ran postgres 8
+0.026000            0.032000
+ran postgres 9
+0.027000            0.033000
+ran postgres 10
+0.027000            0.034000
+ran postgres 11
+0.027000            0.033000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: non-clustered_5pct
+Execution Time      Response Time
+ran postgres 1
+0.031000            0.035000
+ran postgres 2
+0.031000            0.035000
+ran postgres 3
+0.031000            0.036000
+ran postgres 4
+0.030000            0.035000
+ran postgres 5
+0.032000            0.035000
+ran postgres 6
+0.032000            0.035000
+ran postgres 7
+0.031000            0.035000
+ran postgres 8
+0.031000            0.035000
+ran postgres 9
+0.032000            0.036000
+ran postgres 10
+0.031000            0.035000
+ran postgres 11
+0.032000            0.036000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: noindex_5pct
+Execution Time      Response Time
+ran postgres 1
+0.030000            0.039000
+ran postgres 2
+0.032000            0.040000
+ran postgres 3
+0.031000            0.039000
+ran postgres 4
+0.031000            0.038000
+ran postgres 5
+0.032000            0.039000
+ran postgres 6
+0.031000            0.038000
+ran postgres 7
+0.031000            0.038000
+ran postgres 8
+0.031000            0.039000
+ran postgres 9
+0.031000            0.039000
+ran postgres 10
+0.031000            0.039000
+ran postgres 11
+0.031000            0.038000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: non-clustered_5pct
+Execution Time      Response Time
+ran postgres 1
+0.032000            0.036000
+ran postgres 2
+0.032000            0.036000
+ran postgres 3
+0.031000            0.035000
+ran postgres 4
+0.031000            0.035000
+ran postgres 5
+0.031000            0.035000
+ran postgres 6
+0.031000            0.036000
+ran postgres 7
+0.031000            0.035000
+ran postgres 8
+0.031000            0.036000
+ran postgres 9
+0.032000            0.036000
+ran postgres 10
+0.032000            0.036000
+ran postgres 11
+0.031000            0.035000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: noindex_5pct
+Execution Time      Response Time
+ran postgres 1
+0.031000            0.039000
+ran postgres 2
+0.031000            0.038000
+ran postgres 3
+0.030000            0.038000
+ran postgres 4
+0.032000            0.039000
+ran postgres 5
+0.031000            0.038000
+ran postgres 6
+0.031000            0.038000
+ran postgres 7
+0.031000            0.038000
+ran postgres 8
+0.032000            0.039000
+ran postgres 9
+0.032000            0.039000
+ran postgres 10
+0.032000            0.039000
+ran postgres 11
+0.032000            0.040000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: non-clustered_5pct
+Execution Time      Response Time
+ran postgres 1
+0.033000            0.037000
+ran postgres 2
+0.031000            0.036000
+ran postgres 3
+0.032000            0.036000
+ran postgres 4
+0.031000            0.035000
+ran postgres 5
+0.031000            0.035000
+ran postgres 6
+0.031000            0.036000
+ran postgres 7
+0.031000            0.035000
+ran postgres 8
+0.031000            0.036000
+ran postgres 9
+0.031000            0.036000
+ran postgres 10
+0.031000            0.035000
+ran postgres 11
+0.031000            0.035000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: noindex_5pct
+Execution Time      Response Time
+ran postgres 1
+0.030000            0.038000
+ran postgres 2
+0.031000            0.038000
+ran postgres 3
+0.031000            0.038000
+ran postgres 4
+0.031000            0.038000
+ran postgres 5
+0.031000            0.039000
+ran postgres 6
+0.033000            0.040000
+ran postgres 7
+0.031000            0.039000
+ran postgres 8
+0.031000            0.038000
+ran postgres 9
+0.032000            0.039000
+ran postgres 10
+0.032000            0.040000
+ran postgres 11
+0.032000            0.039000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: non-clustered_5pct
+Execution Time      Response Time
+ran postgres 1
+0.031000            0.036000
+ran postgres 2
+0.031000            0.035000
+ran postgres 3
+0.032000            0.036000
+ran postgres 4
+0.031000            0.035000
+ran postgres 5
+0.031000            0.035000
+ran postgres 6
+0.031000            0.035000
+ran postgres 7
+0.031000            0.036000
+ran postgres 8
+0.031000            0.035000
+ran postgres 9
+0.031000            0.035000
+ran postgres 10
+0.031000            0.035000
+ran postgres 11
+0.031000            0.035000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: noindex_5pct
+Execution Time      Response Time
+ran postgres 1
+0.031000            0.039000
+ran postgres 2
+0.031000            0.038000
+ran postgres 3
+0.031000            0.039000
+ran postgres 4
+0.031000            0.039000
+ran postgres 5
+0.032000            0.039000
+ran postgres 6
+0.033000            0.040000
+ran postgres 7
+0.033000            0.041000
+ran postgres 8
+0.032000            0.039000
+ran postgres 9
+0.031000            0.039000
+ran postgres 10
+0.032000            0.039000
+ran postgres 11
+0.032000            0.039000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: non-clustered_5pct
+Execution Time      Response Time
+ran postgres 1
+0.031000            0.035000
+ran postgres 2
+0.031000            0.035000
+ran postgres 3
+0.031000            0.035000
+ran postgres 4
+0.032000            0.036000
+ran postgres 5
+0.031000            0.036000
+ran postgres 6
+0.032000            0.036000
+ran postgres 7
+0.031000            0.036000
+ran postgres 8
+0.032000            0.036000
+ran postgres 9
+0.032000            0.036000
+ran postgres 10
+0.031000            0.035000
+ran postgres 11
+0.031000            0.035000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: noindex_5pct
+Execution Time      Response Time
+ran postgres 1
+0.031000            0.039000
+ran postgres 2
+0.032000            0.039000
+ran postgres 3
+0.032000            0.040000
+ran postgres 4
+0.032000            0.039000
+ran postgres 5
+0.031000            0.038000
+ran postgres 6
+0.031000            0.039000
+ran postgres 7
+0.031000            0.038000
+ran postgres 8
+0.031000            0.039000
+ran postgres 9
+0.031000            0.038000
+ran postgres 10
+0.032000            0.040000
+ran postgres 11
+0.032000            0.040000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: non-clustered_10pct
+Execution Time      Response Time
+ran postgres 1
+0.038000            0.043000
+ran postgres 2
+0.039000            0.044000
+ran postgres 3
+0.039000            0.044000
+ran postgres 4
+0.039000            0.044000
+ran postgres 5
+0.039000            0.044000
+ran postgres 6
+0.038000            0.044000
+ran postgres 7
+0.038000            0.044000
+ran postgres 8
+0.038000            0.044000
+ran postgres 9
+0.040000            0.045000
+ran postgres 10
+0.039000            0.044000
+ran postgres 11
+0.038000            0.044000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: noindex_10pct
+Execution Time      Response Time
+ran postgres 1
+0.039000            0.047000
+ran postgres 2
+0.039000            0.047000
+ran postgres 3
+0.038000            0.047000
+ran postgres 4
+0.038000            0.046000
+ran postgres 5
+0.039000            0.047000
+ran postgres 6
+0.038000            0.046000
+ran postgres 7
+0.038000            0.047000
+ran postgres 8
+0.037000            0.046000
+ran postgres 9
+0.039000            0.047000
+ran postgres 10
+0.037000            0.046000
+ran postgres 11
+0.038000            0.046000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: non-clustered_10pct
+Execution Time      Response Time
+ran postgres 1
+0.038000            0.043000
+ran postgres 2
+0.039000            0.044000
+ran postgres 3
+0.039000            0.044000
+ran postgres 4
+0.038000            0.043000
+ran postgres 5
+0.038000            0.044000
+ran postgres 6
+0.039000            0.043000
+ran postgres 7
+0.039000            0.044000
+ran postgres 8
+0.039000            0.044000
+ran postgres 9
+0.038000            0.043000
+ran postgres 10
+0.039000            0.044000
+ran postgres 11
+0.038000            0.044000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: noindex_10pct
+Execution Time      Response Time
+ran postgres 1
+0.038000            0.046000
+ran postgres 2
+0.038000            0.046000
+ran postgres 3
+0.039000            0.048000
+ran postgres 4
+0.038000            0.047000
+ran postgres 5
+0.038000            0.046000
+ran postgres 6
+0.038000            0.047000
+ran postgres 7
+0.038000            0.046000
+ran postgres 8
+0.038000            0.047000
+ran postgres 9
+0.038000            0.047000
+ran postgres 10
+0.039000            0.047000
+ran postgres 11
+0.039000            0.048000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: non-clustered_10pct
+Execution Time      Response Time
+ran postgres 1
+0.039000            0.045000
+ran postgres 2
+0.039000            0.044000
+ran postgres 3
+0.038000            0.044000
+ran postgres 4
+0.038000            0.044000
+ran postgres 5
+0.039000            0.044000
+ran postgres 6
+0.039000            0.044000
+ran postgres 7
+0.039000            0.044000
+ran postgres 8
+0.038000            0.043000
+ran postgres 9
+0.038000            0.043000
+ran postgres 10
+0.038000            0.043000
+ran postgres 11
+0.038000            0.043000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: noindex_10pct
+Execution Time      Response Time
+ran postgres 1
+0.038000            0.047000
+ran postgres 2
+0.038000            0.046000
+ran postgres 3
+0.038000            0.046000
+ran postgres 4
+0.039000            0.047000
+ran postgres 5
+0.038000            0.046000
+ran postgres 6
+0.039000            0.047000
+ran postgres 7
+0.038000            0.046000
+ran postgres 8
+0.038000            0.047000
+ran postgres 9
+0.038000            0.046000
+ran postgres 10
+0.042000            0.050000
+ran postgres 11
+0.039000            0.047000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: non-clustered_10pct
+Execution Time      Response Time
+ran postgres 1
+0.038000            0.044000
+ran postgres 2
+0.039000            0.044000
+ran postgres 3
+0.039000            0.044000
+ran postgres 4
+0.038000            0.044000
+ran postgres 5
+0.039000            0.045000
+ran postgres 6
+0.039000            0.044000
+ran postgres 7
+0.039000            0.044000
+ran postgres 8
+0.038000            0.043000
+ran postgres 9
+0.038000            0.044000
+ran postgres 10
+0.039000            0.044000
+ran postgres 11
+0.038000            0.044000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: noindex_10pct
+Execution Time      Response Time
+ran postgres 1
+0.037000            0.046000
+ran postgres 2
+0.038000            0.047000
+ran postgres 3
+0.039000            0.047000
+ran postgres 4
+0.038000            0.047000
+ran postgres 5
+0.040000            0.048000
+ran postgres 6
+0.040000            0.048000
+ran postgres 7
+0.039000            0.048000
+ran postgres 8
+0.039000            0.048000
+ran postgres 9
+0.039000            0.047000
+ran postgres 10
+0.039000            0.047000
+ran postgres 11
+0.038000            0.047000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: non-clustered_10pct
+Execution Time      Response Time
+ran postgres 1
+0.038000            0.044000
+ran postgres 2
+0.040000            0.045000
+ran postgres 3
+0.039000            0.044000
+ran postgres 4
+0.039000            0.044000
+ran postgres 5
+0.039000            0.044000
+ran postgres 6
+0.039000            0.045000
+ran postgres 7
+0.041000            0.046000
+ran postgres 8
+0.039000            0.044000
+ran postgres 9
+0.039000            0.044000
+ran postgres 10
+0.039000            0.044000
+ran postgres 11
+0.040000            0.045000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: noindex_10pct
+Execution Time      Response Time
+ran postgres 1
+0.039000            0.048000
+ran postgres 2
+0.038000            0.047000
+ran postgres 3
+0.038000            0.047000
+ran postgres 4
+0.040000            0.048000
+ran postgres 5
+0.038000            0.047000
+ran postgres 6
+0.042000            0.050000
+ran postgres 7
+0.038000            0.046000
+ran postgres 8
+0.038000            0.046000
+ran postgres 9
+0.038000            0.047000
+ran postgres 10
+0.039000            0.047000
+ran postgres 11
+0.038000            0.047000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: non-clustered_20pct
+Execution Time      Response Time
+ran postgres 1
+0.053000            0.060000
+ran postgres 2
+0.052000            0.059000
+ran postgres 3
+0.053000            0.061000
+ran postgres 4
+0.052000            0.059000
+ran postgres 5
+0.054000            0.061000
+ran postgres 6
+0.053000            0.060000
+ran postgres 7
+0.054000            0.061000
+ran postgres 8
+0.053000            0.060000
+ran postgres 9
+0.052000            0.060000
+ran postgres 10
+0.054000            0.061000
+ran postgres 11
+0.055000            0.062000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: noindex_20pct
+Execution Time      Response Time
+ran postgres 1
+0.052000            0.063000
+ran postgres 2
+0.054000            0.064000
+ran postgres 3
+0.053000            0.064000
+ran postgres 4
+0.053000            0.064000
+ran postgres 5
+0.053000            0.063000
+ran postgres 6
+0.054000            0.063000
+ran postgres 7
+0.054000            0.064000
+ran postgres 8
+0.055000            0.066000
+ran postgres 9
+0.054000            0.064000
+ran postgres 10
+0.054000            0.064000
+ran postgres 11
+0.051000            0.062000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: non-clustered_20pct
+Execution Time      Response Time
+ran postgres 1
+0.052000            0.059000
+ran postgres 2
+0.054000            0.062000
+ran postgres 3
+0.053000            0.060000
+ran postgres 4
+0.054000            0.062000
+ran postgres 5
+0.053000            0.060000
+ran postgres 6
+0.055000            0.063000
+ran postgres 7
+0.056000            0.063000
+ran postgres 8
+0.052000            0.060000
+ran postgres 9
+0.053000            0.061000
+ran postgres 10
+0.056000            0.063000
+ran postgres 11
+0.056000            0.063000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: noindex_20pct
+Execution Time      Response Time
+ran postgres 1
+0.053000            0.063000
+ran postgres 2
+0.052000            0.062000
+ran postgres 3
+0.052000            0.063000
+ran postgres 4
+0.052000            0.062000
+ran postgres 5
+0.056000            0.066000
+ran postgres 6
+0.056000            0.066000
+ran postgres 7
+0.054000            0.065000
+ran postgres 8
+0.054000            0.065000
+ran postgres 9
+0.053000            0.063000
+ran postgres 10
+0.054000            0.065000
+ran postgres 11
+0.056000            0.066000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: non-clustered_20pct
+Execution Time      Response Time
+ran postgres 1
+0.053000            0.060000
+ran postgres 2
+0.053000            0.060000
+ran postgres 3
+0.053000            0.060000
+ran postgres 4
+0.052000            0.059000
+ran postgres 5
+0.052000            0.059000
+ran postgres 6
+0.052000            0.060000
+ran postgres 7
+0.052000            0.060000
+ran postgres 8
+0.052000            0.059000
+ran postgres 9
+0.052000            0.059000
+ran postgres 10
+0.053000            0.061000
+ran postgres 11
+0.053000            0.060000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: noindex_20pct
+Execution Time      Response Time
+ran postgres 1
+0.051000            0.062000
+ran postgres 2
+0.056000            0.066000
+ran postgres 3
+0.057000            0.068000
+ran postgres 4
+0.054000            0.065000
+ran postgres 5
+0.051000            0.062000
+ran postgres 6
+0.053000            0.063000
+ran postgres 7
+0.054000            0.064000
+ran postgres 8
+0.052000            0.062000
+ran postgres 9
+0.052000            0.062000
+ran postgres 10
+0.053000            0.064000
+ran postgres 11
+0.055000            0.065000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: non-clustered_20pct
+Execution Time      Response Time
+ran postgres 1
+0.054000            0.061000
+ran postgres 2
+0.052000            0.059000
+ran postgres 3
+0.052000            0.059000
+ran postgres 4
+0.054000            0.061000
+ran postgres 5
+0.052000            0.059000
+ran postgres 6
+0.054000            0.061000
+ran postgres 7
+0.054000            0.061000
+ran postgres 8
+0.053000            0.060000
+ran postgres 9
+0.055000            0.062000
+ran postgres 10
+0.053000            0.061000
+ran postgres 11
+0.055000            0.062000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: noindex_20pct
+Execution Time      Response Time
+ran postgres 1
+0.053000            0.063000
+ran postgres 2
+0.053000            0.063000
+ran postgres 3
+0.052000            0.063000
+ran postgres 4
+0.054000            0.064000
+ran postgres 5
+0.054000            0.064000
+ran postgres 6
+0.052000            0.062000
+ran postgres 7
+0.052000            0.062000
+ran postgres 8
+0.052000            0.062000
+ran postgres 9
+0.051000            0.062000
+ran postgres 10
+0.055000            0.064000
+ran postgres 11
+0.053000            0.064000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: non-clustered_20pct
+Execution Time      Response Time
+ran postgres 1
+0.054000            0.062000
+ran postgres 2
+0.054000            0.061000
+ran postgres 3
+0.056000            0.063000
+ran postgres 4
+0.054000            0.060000
+ran postgres 5
+0.056000            0.063000
+ran postgres 6
+0.054000            0.060000
+ran postgres 7
+0.054000            0.061000
+ran postgres 8
+0.055000            0.062000
+ran postgres 9
+0.055000            0.061000
+ran postgres 10
+0.052000            0.059000
+ran postgres 11
+0.053000            0.059000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: scanwin_multipoint
+Query File: noindex_20pct
+Execution Time      Response Time
+ran postgres 1
+0.052000            0.061000
+ran postgres 2
+0.052000            0.062000
+ran postgres 3
+0.053000            0.064000
+ran postgres 4
+0.056000            0.067000
+ran postgres 5
+0.056000            0.066000
+ran postgres 6
+0.055000            0.067000
+ran postgres 7
+0.054000            0.065000
+ran postgres 8
+0.052000            0.063000
+ran postgres 9
+0.051000            0.062000
+ran postgres 10
+0.053000            0.063000
+ran postgres 11
+0.052000            0.062000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_fraction_scan_win_multipoint.csv
+PostgreSQL multipoint fraction-scan benchmark finished. Results saved to: /home/youssef/dbt/DBTuneSuite2-main/scripts/fraction_scan_win/multipoint/../../results/postgres_fraction_scan_win_multipoint.csv

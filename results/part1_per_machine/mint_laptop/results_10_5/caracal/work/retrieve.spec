@@ -1,0 +1,1 @@
+TABLE|lineitem|/home/youssef/dbt/mdata5/tpch_small/lineitem.tbl|pipe|0|l_orderkey,l_linenumber|l_orderkey:INT,l_partkey:INT,l_suppkey:INT,l_linenumber:INT,l_quantity:REAL,l_extendedprice:REAL,l_discount:REAL,l_tax:REAL,l_returnflag:TEXT,l_linestatus:TEXT,l_shipdate:TEXT,l_commitdate:TEXT,l_receiptdate:TEXT,l_shipinstruct:TEXT,l_shipmode:TEXT,l_comment:TEXT

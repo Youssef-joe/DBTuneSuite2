@@ -1,0 +1,134 @@
+Found module logging(required): Logging
+Found module allocator: Memory Allocator
+Found module coroutine(required): Coroutine Thread Pool
+Found module node-server: Server for a database node
+Found module config(required): Configuration and monitoring interface for the controller WebUI
+Found module tpcc: TPC-C
+Found module ycsb: YCSB (range-partitioned multi-node extension)
+Found module dbtune: DBTuneSuite 2: first paper's tables and SELECT queries through SQLite over Caracal storage
+
+
+Loading logging module...
+Loading coroutine module...
+Loading config module...
+Fail to mbind on address 0x7fd640800000 length 528482304 numa_node 0
+Console Client connecting to controller 127.0.0.1 on port 3148
+[08:56:03.059 thr-10238] Limit number of node to 1
+Fail to mbind on address 0x7fd66409e000 length 262144 numa_node 0
+Fail to mbind on address 0x7fd625e00000 length 35651584 numa_node 0
+[08:56:03.063 thr-10238] Starting node server with id 1
+Loading dbtune module...
+Loading node-server module...
+Loading allocator module...
+Fail to mbind on address 0x7fd3cc000000 length 9663676416 numa_node 0
+Fail to mbind on address 0x7fd3c8600000 length 33554432 numa_node 0
+Fail to mbind on address 0x7fd3b6800000 length 25165824 numa_node 0
+Initialized 143 metaslabs on numa node 0, memsz = 9663676416 bytes
+chunk_size 32 nr_buffer 0
+chunk_size 64 nr_buffer 0
+chunk_size 128 nr_buffer 0
+chunk_size 256 nr_buffer 0
+chunk_size 512 nr_buffer 0
+chunk_size 1024 nr_buffer 0
+chunk_size 2048 nr_buffer 0
+chunk_size 4096 nr_buffer 0
+chunk_size 8192 nr_buffer 0
+chunk_size 16384 nr_buffer 0
+chunk_size 32768 nr_buffer 0
+[08:56:04.369 thr-10268] 0x4e1050 per_core pool capacity 32768, element size 40
+Fail to mbind on address 0x7fd3aec00000 length 33554432 numa_node 0
+Fail to mbind on address 0x7fd667c11000 length 8192 numa_node 0
+Fail to mbind on address 0x7fd664026000 length 262144 numa_node 0
+chunk_size 65536 nr_buffer 0
+[08:56:04.379 thr-10270] Allocating EpochMemory
+Fail to mbind on address 0x7fd640180000 length 524288 numa_node 0
+Fail to mbind on address 0x7fd3ac200000 length 33554432 numa_node 0
+Fail to mbind on address 0x7fd630672000 length 1601536 numa_node 0
+Fail to mbind on address 0x7fd3a4200000 length 134217728 numa_node 0
+Fail to mbind on address 0x7fd39b000000 length 16777216 numa_node 0
+Fail to mbind on address 0x7fd39c000000 length 16777216 numa_node 0
+Fail to mbind on address 0x7fd39d000000 length 16777216 numa_node 0
+Fail to mbind on address 0x7fd39e000000 length 16777216 numa_node 0
+Fail to mbind on address 0x7fd39f000000 length 16777216 numa_node 0
+Fail to mbind on address 0x7fd3a0000000 length 16777216 numa_node 0
+Fail to mbind on address 0x7fd3a1000000 length 16777216 numa_node 0
+Fail to mbind on address 0x7fd3a2000000 length 16777216 numa_node 0
+Fail to mbind on address 0x7fd398600000 length 33554432 numa_node 0
+mbind: Function not implemented
+Fail to mbind on address 0x7fd640140000 length 262144 numa_node 0
+Fail to mbind on address 0x7fd395c00000 length 33554432 numa_node 0
+Fail to mbind on address 0x7fd38dc00000 length 134217728 numa_node 0
+Fail to mbind on address 0x7fd385c00000 length 134217728 numa_node 0
+mbind: Function not implemented
+Fail to mbind on address 0x7fd630400000 length 2097152 numa_node 0
+Fail to mbind on address 0x7fd37ca00000 length 134217728 numa_node 0
+Fail to mbind on address 0x7fd374a00000 length 134217728 numa_node 0
+Fail to mbind on address 0x7fd640100000 length 262144 numa_node 0
+Fail to mbind on address 0x7fd372000000 length 33554432 numa_node 0
+Fail to mbind on address 0x7fd640080000 length 524288 numa_node 0
+Fail to mbind on address 0x7fd630279000 length 1601536 numa_node 0
+Fail to mbind on address 0x7fd640040000 length 262144 numa_node 0
+Fail to mbind on address 0x7fd36a000000 length 134217728 numa_node 0
+Fail to mbind on address 0x7fd624200000 length 2097152 numa_node 0
+Fail to mbind on address 0x7fd640000000 length 262144 numa_node 0
+Fail to mbind on address 0x7fd6301f9000 length 524288 numa_node 0
+Fail to mbind on address 0x7fd630072000 length 1601536 numa_node 0
+Fail to mbind on address 0x7fd630632000 length 262144 numa_node 0
+Fail to mbind on address 0x7fd362000000 length 134217728 numa_node 0
+Fail to mbind on address 0x7fd3c8400000 length 2097152 numa_node 0
+Fail to mbind on address 0x7fd35f600000 length 33554432 numa_node 0
+Fail to mbind on address 0x7fd630fba000 length 262144 numa_node 0
+Fail to mbind on address 0x7fd630f3a000 length 524288 numa_node 0
+Fail to mbind on address 0x7fd630db3000 length 1601536 numa_node 0
+Fail to mbind on address 0x7fd630d73000 length 262144 numa_node 0
+Fail to mbind on address 0x7fd35d600000 length 33554432 numa_node 0
+Fail to mbind on address 0x7fd355600000 length 134217728 numa_node 0
+Fail to mbind on address 0x7fd630a00000 length 2097152 numa_node 0
+Fail to mbind on address 0x7fd630d33000 length 262144 numa_node 0
+Fail to mbind on address 0x7fd630cb3000 length 524288 numa_node 0
+Fail to mbind on address 0x7fd630879000 length 1601536 numa_node 0
+Fail to mbind on address 0x7fd630c73000 length 262144 numa_node 0
+Fail to mbind on address 0x7fd625200000 length 2097152 numa_node 0
+Fail to mbind on address 0x7fd630c33000 length 262144 numa_node 0
+Fail to mbind on address 0x7fd6307f9000 length 524288 numa_node 0
+Fail to mbind on address 0x7fd625478000 length 1601536 numa_node 0
+Fail to mbind on address 0x7fd630032000 length 262144 numa_node 0
+Fail to mbind on address 0x7fd625000000 length 2097152 numa_node 0
+Fail to mbind on address 0x7fd631fbc000 length 262144 numa_node 0
+Fail to mbind on address 0x7fd631f3c000 length 524288 numa_node 0
+Fail to mbind on address 0x7fd631db5000 length 1601536 numa_node 0
+Fail to mbind on address 0x7fd631d75000 length 262144 numa_node 0
+Fail to mbind on address 0x7fd631a00000 length 2097152 numa_node 0
+Fail to mbind on address 0x7fd631d35000 length 262144 numa_node 0
+Fail to mbind on address 0x7fd631cb5000 length 524288 numa_node 0
+Fail to mbind on address 0x7fd631879000 length 1601536 numa_node 0
+Fail to mbind on address 0x7fd631c75000 length 262144 numa_node 0
+Fail to mbind on address 0x7fd631600000 length 2097152 numa_node 0
+chunk_size 131072 nr_buffer 0
+chunk_size 262144 nr_buffer 0
+chunk_size 524288 nr_buffer 0
+chunk_size 1048576 nr_buffer 0
+chunk_size 2097152 nr_buffer 0
+chunk_size 4194304 nr_buffer 0
+chunk_size 8388608 nr_buffer 0
+chunk_size 16777216 nr_buffer 0
+General memory statistics:
+   generic: 9216 MB
+   epoch queue item: 69 MB
+   epoch queue promise: 4 MB
+   txn input and state: 24 MB
+   promise: 1088 MB
+   epoch: 128 MB
+Pool usage statistics:
+    ^pool:contention manager: 0/0 MB used (max 0 MB)
+    ^pool:row entity: 0/64 MB used (max 0 MB)
+    ^pool:vhandle: 0/384 MB used (max 0 MB)
+    ^pool:region: 0/0 MB used (max 0 MB)
+    coroutine: 0/504 MB used (max 1 MB)
+[08:56:04.535 thr-10238] Memory allocated: 11481MB in total
+[08:57:04.132 thr-10241] dbtune: loaded lineitem (6001215 rows) in 59.6 s
+[08:58:12.177 thr-10241] dbtune: All Columns: 6001215 rows in the last statement
+[08:59:50.899 thr-10241] dbtune: All Columns: native 6001215 rows (same), SQL 6001215 rows
+[09:00:07.329 thr-10241] dbtune: Needed Columns: 6001215 rows in the last statement
+[09:00:20.088 thr-10241] dbtune: Needed Columns: native 6001215 rows (same), SQL 6001215 rows
+[09:00:20.141 thr-10238] dbtune: done

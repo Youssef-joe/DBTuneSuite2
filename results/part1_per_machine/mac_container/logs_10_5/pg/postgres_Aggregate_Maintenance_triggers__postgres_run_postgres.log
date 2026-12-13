@@ -1,0 +1,1427 @@
+=== Aggregate Maintenance experiment on PostgreSQL ===
+>>> Setting up triggers (WITH triggers)...
+PG QUERY STARTED
+CREATE INDEX
+NOTICE:  trigger "updatevendoroutstanding" for relation "orders" does not exist, skipping
+CREATE FUNCTION
+CREATE FUNCTION
+NOTICE:  trigger "updatestoreoutstanding" for relation "orders" does not exist, skipping
+DROP TRIGGER
+CREATE TRIGGER
+DROP TRIGGER
+CREATE TRIGGER
+0.034 0.020 0.005
+PG QUERY DONE
+>>> Inserting data row-by-row with triggers (11 runs, times recorded by trigger_data_insert.py)...
+
+=== Row-by-row INSERT experiment (with_trigger, PostgreSQL) ===
+
+[INSERT - with_trigger] Run #1
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 264it [00:00, 2630.75it/s]Inserting rows: 555it [00:00, 2792.17it/s]Inserting rows: 835it [00:00, 2770.12it/s]Inserting rows: 1000it [00:00, 2782.05it/s]
+  Response Time: 0.3740s
+  Execution Time: 0.0733s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - with_trigger] Run #2
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 293it [00:00, 2922.63it/s]Inserting rows: 595it [00:00, 2978.38it/s]Inserting rows: 893it [00:00, 2887.06it/s]Inserting rows: 1000it [00:00, 2900.65it/s]
+  Response Time: 0.3455s
+  Execution Time: 0.0623s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - with_trigger] Run #3
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 302it [00:00, 3011.32it/s]Inserting rows: 604it [00:00, 2843.02it/s]Inserting rows: 929it [00:00, 3018.48it/s]Inserting rows: 1000it [00:00, 2981.00it/s]
+  Response Time: 0.3366s
+  Execution Time: 0.0557s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - with_trigger] Run #4
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 294it [00:00, 2933.31it/s]Inserting rows: 588it [00:00, 2878.51it/s]Inserting rows: 876it [00:00, 2865.99it/s]Inserting rows: 1000it [00:00, 2883.65it/s]
+  Response Time: 0.3480s
+  Execution Time: 0.0614s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - with_trigger] Run #5
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 268it [00:00, 2678.07it/s]Inserting rows: 553it [00:00, 2777.83it/s]Inserting rows: 831it [00:00, 2598.66it/s]Inserting rows: 1000it [00:00, 2712.94it/s]
+  Response Time: 0.3702s
+  Execution Time: 0.0616s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - with_trigger] Run #6
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 281it [00:00, 2801.37it/s]Inserting rows: 587it [00:00, 2949.23it/s]Inserting rows: 882it [00:00, 2885.35it/s]Inserting rows: 1000it [00:00, 2879.08it/s]
+  Response Time: 0.3485s
+  Execution Time: 0.0518s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - with_trigger] Run #7
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 256it [00:00, 2556.00it/s]Inserting rows: 537it [00:00, 2704.81it/s]Inserting rows: 817it [00:00, 2744.72it/s]Inserting rows: 1000it [00:00, 2705.51it/s]
+  Response Time: 0.3709s
+  Execution Time: 0.0635s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - with_trigger] Run #8
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 253it [00:00, 2522.89it/s]Inserting rows: 540it [00:00, 2722.27it/s]Inserting rows: 823it [00:00, 2767.77it/s]Inserting rows: 1000it [00:00, 2714.88it/s]
+  Response Time: 0.3692s
+  Execution Time: 0.0631s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - with_trigger] Run #9
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 237it [00:00, 2366.37it/s]Inserting rows: 520it [00:00, 2634.89it/s]Inserting rows: 790it [00:00, 2657.47it/s]Inserting rows: 1000it [00:00, 2615.29it/s]
+  Response Time: 0.3835s
+  Execution Time: 0.0661s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - with_trigger] Run #10
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 268it [00:00, 2676.96it/s]Inserting rows: 552it [00:00, 2771.11it/s]Inserting rows: 830it [00:00, 2708.50it/s]Inserting rows: 1000it [00:00, 2697.95it/s]
+  Response Time: 0.3715s
+  Execution Time: 0.0624s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - with_trigger] Run #11
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 225it [00:00, 2247.71it/s]Inserting rows: 572it [00:00, 2964.59it/s]Inserting rows: 891it [00:00, 3064.59it/s]Inserting rows: 1000it [00:00, 2941.35it/s]
+  Response Time: 0.3413s
+  Execution Time: 0.0393s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+>>> Measuring query performance WITH triggers using base_postgres.sh...
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: with_trigger_vendor
+Execution Time      Response Time
+ran postgres 1
+0.029000            0.032000
+ran postgres 2
+0.028000            0.031000
+ran postgres 3
+0.029000            0.033000
+ran postgres 4
+0.028000            0.032000
+ran postgres 5
+0.029000            0.033000
+ran postgres 6
+0.030000            0.033000
+ran postgres 7
+0.028000            0.033000
+ran postgres 8
+0.029000            0.033000
+ran postgres 9
+0.028000            0.031000
+ran postgres 10
+0.027000            0.031000
+ran postgres 11
+0.029000            0.033000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: with_trigger_vendor
+Execution Time      Response Time
+ran postgres 1
+0.026000            0.030000
+ran postgres 2
+0.029000            0.032000
+ran postgres 3
+0.027000            0.031000
+ran postgres 4
+0.029000            0.033000
+ran postgres 5
+0.028000            0.032000
+ran postgres 6
+0.028000            0.032000
+ran postgres 7
+0.028000            0.033000
+ran postgres 8
+0.028000            0.031000
+ran postgres 9
+0.027000            0.032000
+ran postgres 10
+0.031000            0.035000
+ran postgres 11
+0.027000            0.032000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: with_trigger_vendor
+Execution Time      Response Time
+ran postgres 1
+0.028000            0.033000
+ran postgres 2
+0.026000            0.030000
+ran postgres 3
+0.027000            0.032000
+ran postgres 4
+0.029000            0.033000
+ran postgres 5
+0.028000            0.031000
+ran postgres 6
+0.029000            0.032000
+ran postgres 7
+0.028000            0.031000
+ran postgres 8
+0.026000            0.031000
+ran postgres 9
+0.028000            0.032000
+ran postgres 10
+0.028000            0.032000
+ran postgres 11
+0.028000            0.032000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: with_trigger_vendor
+Execution Time      Response Time
+ran postgres 1
+0.028000            0.032000
+ran postgres 2
+0.029000            0.033000
+ran postgres 3
+0.027000            0.031000
+ran postgres 4
+0.028000            0.032000
+ran postgres 5
+0.028000            0.032000
+ran postgres 6
+0.028000            0.032000
+ran postgres 7
+0.031000            0.034000
+ran postgres 8
+0.034000            0.039000
+ran postgres 9
+0.026000            0.030000
+ran postgres 10
+0.028000            0.032000
+ran postgres 11
+0.032000            0.038000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: with_trigger_vendor
+Execution Time      Response Time
+ran postgres 1
+0.033000            0.038000
+ran postgres 2
+0.027000            0.031000
+ran postgres 3
+0.028000            0.032000
+ran postgres 4
+0.029000            0.033000
+ran postgres 5
+0.030000            0.033000
+ran postgres 6
+0.029000            0.032000
+ran postgres 7
+0.028000            0.031000
+ran postgres 8
+0.027000            0.031000
+ran postgres 9
+0.028000            0.032000
+ran postgres 10
+0.026000            0.031000
+ran postgres 11
+0.028000            0.032000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: with_trigger_vendor
+Execution Time      Response Time
+ran postgres 1
+0.027000            0.032000
+ran postgres 2
+0.029000            0.032000
+ran postgres 3
+0.028000            0.032000
+ran postgres 4
+0.029000            0.032000
+ran postgres 5
+0.028000            0.032000
+ran postgres 6
+0.027000            0.031000
+ran postgres 7
+0.028000            0.033000
+ran postgres 8
+0.027000            0.031000
+ran postgres 9
+0.026000            0.030000
+ran postgres 10
+0.028000            0.031000
+ran postgres 11
+0.033000            0.039000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: with_trigger_vendor
+Execution Time      Response Time
+ran postgres 1
+0.029000            0.033000
+ran postgres 2
+0.027000            0.031000
+ran postgres 3
+0.027000            0.031000
+ran postgres 4
+0.029000            0.034000
+ran postgres 5
+0.028000            0.033000
+ran postgres 6
+0.029000            0.033000
+ran postgres 7
+0.029000            0.032000
+ran postgres 8
+0.027000            0.031000
+ran postgres 9
+0.031000            0.036000
+ran postgres 10
+0.027000            0.031000
+ran postgres 11
+0.027000            0.031000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: with_trigger_vendor
+Execution Time      Response Time
+ran postgres 1
+0.029000            0.033000
+ran postgres 2
+0.029000            0.033000
+ran postgres 3
+0.029000            0.033000
+ran postgres 4
+0.026000            0.030000
+ran postgres 5
+0.028000            0.032000
+ran postgres 6
+0.027000            0.031000
+ran postgres 7
+0.028000            0.032000
+ran postgres 8
+0.029000            0.034000
+ran postgres 9
+0.028000            0.032000
+ran postgres 10
+0.031000            0.034000
+ran postgres 11
+0.029000            0.032000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: with_trigger_vendor
+Execution Time      Response Time
+ran postgres 1
+0.035000            0.038000
+ran postgres 2
+0.037000            0.043000
+ran postgres 3
+0.029000            0.033000
+ran postgres 4
+0.031000            0.034000
+ran postgres 5
+0.028000            0.032000
+ran postgres 6
+0.028000            0.032000
+ran postgres 7
+0.028000            0.032000
+ran postgres 8
+0.028000            0.032000
+ran postgres 9
+0.029000            0.033000
+ran postgres 10
+0.028000            0.031000
+ran postgres 11
+0.030000            0.034000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: with_trigger_vendor
+Execution Time      Response Time
+ran postgres 1
+0.028000            0.032000
+ran postgres 2
+0.027000            0.031000
+ran postgres 3
+0.030000            0.034000
+ran postgres 4
+0.028000            0.032000
+ran postgres 5
+0.027000            0.031000
+ran postgres 6
+0.028000            0.031000
+ran postgres 7
+0.027000            0.031000
+ran postgres 8
+0.029000            0.033000
+ran postgres 9
+0.027000            0.031000
+ran postgres 10
+0.028000            0.032000
+ran postgres 11
+0.027000            0.032000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: with_trigger_vendor
+Execution Time      Response Time
+ran postgres 1
+0.028000            0.033000
+ran postgres 2
+0.033000            0.040000
+ran postgres 3
+0.029000            0.035000
+ran postgres 4
+0.032000            0.035000
+ran postgres 5
+0.031000            0.035000
+ran postgres 6
+0.028000            0.032000
+ran postgres 7
+0.028000            0.032000
+ran postgres 8
+0.025000            0.031000
+ran postgres 9
+0.028000            0.032000
+ran postgres 10
+0.028000            0.031000
+ran postgres 11
+0.028000            0.032000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: with_trigger_store
+Execution Time      Response Time
+ran postgres 1
+0.028000            0.032000
+ran postgres 2
+0.030000            0.033000
+ran postgres 3
+0.029000            0.033000
+ran postgres 4
+0.031000            0.035000
+ran postgres 5
+0.029000            0.032000
+ran postgres 6
+0.027000            0.030000
+ran postgres 7
+0.027000            0.031000
+ran postgres 8
+0.027000            0.032000
+ran postgres 9
+0.031000            0.034000
+ran postgres 10
+0.031000            0.035000
+ran postgres 11
+0.032000            0.037000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: with_trigger_store
+Execution Time      Response Time
+ran postgres 1
+0.030000            0.034000
+ran postgres 2
+0.040000            0.044000
+ran postgres 3
+0.030000            0.035000
+ran postgres 4
+0.029000            0.034000
+ran postgres 5
+0.029000            0.033000
+ran postgres 6
+0.029000            0.032000
+ran postgres 7
+0.028000            0.031000
+ran postgres 8
+0.025000            0.029000
+ran postgres 9
+0.029000            0.032000
+ran postgres 10
+0.027000            0.031000
+ran postgres 11
+0.029000            0.034000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: with_trigger_store
+Execution Time      Response Time
+ran postgres 1
+0.028000            0.033000
+ran postgres 2
+0.027000            0.032000
+ran postgres 3
+0.028000            0.031000
+ran postgres 4
+0.028000            0.032000
+ran postgres 5
+0.028000            0.031000
+ran postgres 6
+0.029000            0.034000
+ran postgres 7
+0.027000            0.031000
+ran postgres 8
+0.026000            0.030000
+ran postgres 9
+0.028000            0.032000
+ran postgres 10
+0.027000            0.032000
+ran postgres 11
+0.027000            0.030000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: with_trigger_store
+Execution Time      Response Time
+ran postgres 1
+0.026000            0.030000
+ran postgres 2
+0.031000            0.035000
+ran postgres 3
+0.034000            0.038000
+ran postgres 4
+0.030000            0.033000
+ran postgres 5
+0.028000            0.032000
+ran postgres 6
+0.030000            0.033000
+ran postgres 7
+0.026000            0.031000
+ran postgres 8
+0.027000            0.030000
+ran postgres 9
+0.027000            0.031000
+ran postgres 10
+0.026000            0.030000
+ran postgres 11
+0.028000            0.032000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: with_trigger_store
+Execution Time      Response Time
+ran postgres 1
+0.028000            0.033000
+ran postgres 2
+0.029000            0.034000
+ran postgres 3
+0.028000            0.032000
+ran postgres 4
+0.028000            0.033000
+ran postgres 5
+0.028000            0.031000
+ran postgres 6
+0.027000            0.031000
+ran postgres 7
+0.027000            0.031000
+ran postgres 8
+0.026000            0.030000
+ran postgres 9
+0.028000            0.032000
+ran postgres 10
+0.028000            0.031000
+ran postgres 11
+0.029000            0.033000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: with_trigger_store
+Execution Time      Response Time
+ran postgres 1
+0.036000            0.042000
+ran postgres 2
+0.029000            0.034000
+ran postgres 3
+0.031000            0.035000
+ran postgres 4
+0.031000            0.035000
+ran postgres 5
+0.030000            0.034000
+ran postgres 6
+0.030000            0.033000
+ran postgres 7
+0.029000            0.033000
+ran postgres 8
+0.028000            0.033000
+ran postgres 9
+0.027000            0.030000
+ran postgres 10
+0.030000            0.033000
+ran postgres 11
+0.029000            0.032000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: with_trigger_store
+Execution Time      Response Time
+ran postgres 1
+0.030000            0.034000
+ran postgres 2
+0.029000            0.034000
+ran postgres 3
+0.029000            0.034000
+ran postgres 4
+0.031000            0.035000
+ran postgres 5
+0.028000            0.032000
+ran postgres 6
+0.030000            0.033000
+ran postgres 7
+0.028000            0.032000
+ran postgres 8
+0.028000            0.032000
+ran postgres 9
+0.028000            0.031000
+ran postgres 10
+0.026000            0.030000
+ran postgres 11
+0.028000            0.031000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: with_trigger_store
+Execution Time      Response Time
+ran postgres 1
+0.026000            0.030000
+ran postgres 2
+0.027000            0.031000
+ran postgres 3
+0.032000            0.036000
+ran postgres 4
+0.035000            0.039000
+ran postgres 5
+0.028000            0.033000
+ran postgres 6
+0.027000            0.031000
+ran postgres 7
+0.026000            0.030000
+ran postgres 8
+0.028000            0.032000
+ran postgres 9
+0.028000            0.032000
+ran postgres 10
+0.029000            0.033000
+ran postgres 11
+0.028000            0.032000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: with_trigger_store
+Execution Time      Response Time
+ran postgres 1
+0.028000            0.032000
+ran postgres 2
+0.030000            0.034000
+ran postgres 3
+0.028000            0.031000
+ran postgres 4
+0.028000            0.031000
+ran postgres 5
+0.027000            0.031000
+ran postgres 6
+0.028000            0.031000
+ran postgres 7
+0.029000            0.033000
+ran postgres 8
+0.028000            0.031000
+ran postgres 9
+0.028000            0.032000
+ran postgres 10
+0.027000            0.031000
+ran postgres 11
+0.028000            0.032000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: with_trigger_store
+Execution Time      Response Time
+ran postgres 1
+0.027000            0.030000
+ran postgres 2
+0.027000            0.031000
+ran postgres 3
+0.031000            0.037000
+ran postgres 4
+0.033000            0.037000
+ran postgres 5
+0.032000            0.035000
+ran postgres 6
+0.030000            0.034000
+ran postgres 7
+0.026000            0.030000
+ran postgres 8
+0.029000            0.033000
+ran postgres 9
+0.028000            0.032000
+ran postgres 10
+0.028000            0.032000
+ran postgres 11
+0.030000            0.033000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: with_trigger_store
+Execution Time      Response Time
+ran postgres 1
+0.029000            0.033000
+ran postgres 2
+0.030000            0.035000
+ran postgres 3
+0.028000            0.032000
+ran postgres 4
+0.029000            0.032000
+ran postgres 5
+0.027000            0.033000
+ran postgres 6
+0.031000            0.036000
+ran postgres 7
+0.031000            0.035000
+ran postgres 8
+0.032000            0.037000
+ran postgres 9
+0.029000            0.031000
+ran postgres 10
+0.027000            0.031000
+ran postgres 11
+0.027000            0.031000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+>>> Restoring tables to pre-insertion state after WITH-triggers experiment...
+PG QUERY STARTED
+DELETE 1000
+0.034 0.019 0.007
+PG QUERY DONE
+>>> Dropping triggers and functions (WITHOUT triggers)...
+PG QUERY STARTED
+DROP TRIGGER
+DROP TRIGGER
+DROP FUNCTION
+DROP FUNCTION
+0.028 0.024 0.001
+PG QUERY DONE
+>>> Inserting data row-by-row WITHOUT triggers (11 runs, times recorded by trigger_data_insert.py)...
+
+=== Row-by-row INSERT experiment (without_trigger, PostgreSQL) ===
+
+[INSERT - without_trigger] Run #1
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 706it [00:00, 7057.48it/s]Inserting rows: 1000it [00:00, 6978.63it/s]
+  Response Time: 0.1500s
+  Execution Time: 0.0630s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - without_trigger] Run #2
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 661it [00:00, 6606.43it/s]Inserting rows: 1000it [00:00, 6525.81it/s]
+  Response Time: 0.1544s
+  Execution Time: 0.0616s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - without_trigger] Run #3
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 621it [00:00, 6207.18it/s]Inserting rows: 1000it [00:00, 6328.02it/s]
+  Response Time: 0.1588s
+  Execution Time: 0.0625s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - without_trigger] Run #4
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 636it [00:00, 6354.16it/s]Inserting rows: 1000it [00:00, 6489.12it/s]
+  Response Time: 0.1549s
+  Execution Time: 0.0620s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - without_trigger] Run #5
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 671it [00:00, 6701.81it/s]Inserting rows: 1000it [00:00, 6829.79it/s]
+  Response Time: 0.1471s
+  Execution Time: 0.0582s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - without_trigger] Run #6
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 603it [00:00, 6021.85it/s]Inserting rows: 1000it [00:00, 6095.44it/s]
+  Response Time: 0.1652s
+  Execution Time: 0.0642s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - without_trigger] Run #7
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 762it [00:00, 7617.37it/s]Inserting rows: 1000it [00:00, 7360.06it/s]
+  Response Time: 0.1372s
+  Execution Time: 0.0527s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - without_trigger] Run #8
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 659it [00:00, 6584.23it/s]Inserting rows: 1000it [00:00, 6409.36it/s]
+  Response Time: 0.1572s
+  Execution Time: 0.0627s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - without_trigger] Run #9
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 613it [00:00, 6125.97it/s]Inserting rows: 1000it [00:00, 6425.90it/s]
+  Response Time: 0.1567s
+  Execution Time: 0.0609s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - without_trigger] Run #10
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 653it [00:00, 6526.88it/s]Inserting rows: 1000it [00:00, 6587.29it/s]
+  Response Time: 0.1525s
+  Execution Time: 0.0609s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+
+[INSERT - without_trigger] Run #11
+Inserting rows: 0it [00:00, ?it/s]Inserting rows: 629it [00:00, 6282.74it/s]Inserting rows: 1000it [00:00, 6490.89it/s]
+  Response Time: 0.1548s
+  Execution Time: 0.0613s
+  Rows Inserted (this run): 1000
+  Rows in orders after run: 101000
+>>> Measuring query performance WITHOUT triggers using base_postgres.sh...
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: without_trigger_vendor
+Execution Time      Response Time
+ran postgres 1
+0.027000            0.040000
+ran postgres 2
+0.027000            0.039000
+ran postgres 3
+0.030000            0.042000
+ran postgres 4
+0.030000            0.043000
+ran postgres 5
+0.035000            0.048000
+ran postgres 6
+0.027000            0.039000
+ran postgres 7
+0.029000            0.041000
+ran postgres 8
+0.027000            0.038000
+ran postgres 9
+0.030000            0.041000
+ran postgres 10
+0.029000            0.042000
+ran postgres 11
+0.029000            0.041000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: without_trigger_vendor
+Execution Time      Response Time
+ran postgres 1
+0.028000            0.039000
+ran postgres 2
+0.028000            0.039000
+ran postgres 3
+0.028000            0.039000
+ran postgres 4
+0.027000            0.038000
+ran postgres 5
+0.027000            0.038000
+ran postgres 6
+0.027000            0.041000
+ran postgres 7
+0.026000            0.038000
+ran postgres 8
+0.028000            0.041000
+ran postgres 9
+0.027000            0.039000
+ran postgres 10
+0.028000            0.041000
+ran postgres 11
+0.029000            0.042000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: without_trigger_vendor
+Execution Time      Response Time
+ran postgres 1
+0.030000            0.043000
+ran postgres 2
+0.032000            0.050000
+ran postgres 3
+0.030000            0.042000
+ran postgres 4
+0.028000            0.040000
+ran postgres 5
+0.028000            0.040000
+ran postgres 6
+0.028000            0.041000
+ran postgres 7
+0.029000            0.041000
+ran postgres 8
+0.028000            0.041000
+ran postgres 9
+0.028000            0.039000
+ran postgres 10
+0.027000            0.039000
+ran postgres 11
+0.027000            0.039000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: without_trigger_vendor
+Execution Time      Response Time
+ran postgres 1
+0.029000            0.040000
+ran postgres 2
+0.029000            0.041000
+ran postgres 3
+0.028000            0.040000
+ran postgres 4
+0.028000            0.039000
+ran postgres 5
+0.029000            0.040000
+ran postgres 6
+0.028000            0.040000
+ran postgres 7
+0.031000            0.042000
+ran postgres 8
+0.029000            0.040000
+ran postgres 9
+0.029000            0.041000
+ran postgres 10
+0.030000            0.045000
+ran postgres 11
+0.032000            0.045000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: without_trigger_vendor
+Execution Time      Response Time
+ran postgres 1
+0.028000            0.040000
+ran postgres 2
+0.027000            0.039000
+ran postgres 3
+0.029000            0.042000
+ran postgres 4
+0.029000            0.042000
+ran postgres 5
+0.029000            0.041000
+ran postgres 6
+0.028000            0.039000
+ran postgres 7
+0.028000            0.039000
+ran postgres 8
+0.028000            0.039000
+ran postgres 9
+0.027000            0.038000
+ran postgres 10
+0.028000            0.039000
+ran postgres 11
+0.027000            0.039000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: without_trigger_vendor
+Execution Time      Response Time
+ran postgres 1
+0.027000            0.038000
+ran postgres 2
+0.028000            0.038000
+ran postgres 3
+0.026000            0.038000
+ran postgres 4
+0.031000            0.042000
+ran postgres 5
+0.029000            0.042000
+ran postgres 6
+0.033000            0.045000
+ran postgres 7
+0.031000            0.044000
+ran postgres 8
+0.031000            0.046000
+ran postgres 9
+0.033000            0.044000
+ran postgres 10
+0.028000            0.041000
+ran postgres 11
+0.028000            0.041000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: without_trigger_vendor
+Execution Time      Response Time
+ran postgres 1
+0.028000            0.039000
+ran postgres 2
+0.029000            0.041000
+ran postgres 3
+0.028000            0.040000
+ran postgres 4
+0.027000            0.040000
+ran postgres 5
+0.028000            0.038000
+ran postgres 6
+0.028000            0.039000
+ran postgres 7
+0.028000            0.039000
+ran postgres 8
+0.028000            0.040000
+ran postgres 9
+0.029000            0.041000
+ran postgres 10
+0.028000            0.039000
+ran postgres 11
+0.029000            0.040000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: without_trigger_vendor
+Execution Time      Response Time
+ran postgres 1
+0.028000            0.039000
+ran postgres 2
+0.029000            0.041000
+ran postgres 3
+0.028000            0.039000
+ran postgres 4
+0.028000            0.041000
+ran postgres 5
+0.029000            0.045000
+ran postgres 6
+0.027000            0.039000
+ran postgres 7
+0.027000            0.039000
+ran postgres 8
+0.029000            0.041000
+ran postgres 9
+0.030000            0.042000
+ran postgres 10
+0.028000            0.040000
+ran postgres 11
+0.027000            0.039000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: without_trigger_vendor
+Execution Time      Response Time
+ran postgres 1
+0.028000            0.039000
+ran postgres 2
+0.026000            0.038000
+ran postgres 3
+0.026000            0.038000
+ran postgres 4
+0.029000            0.040000
+ran postgres 5
+0.028000            0.039000
+ran postgres 6
+0.028000            0.040000
+ran postgres 7
+0.027000            0.039000
+ran postgres 8
+0.028000            0.038000
+ran postgres 9
+0.029000            0.040000
+ran postgres 10
+0.028000            0.040000
+ran postgres 11
+0.030000            0.045000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: without_trigger_vendor
+Execution Time      Response Time
+ran postgres 1
+0.029000            0.043000
+ran postgres 2
+0.030000            0.047000
+ran postgres 3
+0.032000            0.046000
+ran postgres 4
+0.034000            0.047000
+ran postgres 5
+0.030000            0.042000
+ran postgres 6
+0.029000            0.041000
+ran postgres 7
+0.028000            0.039000
+ran postgres 8
+0.027000            0.038000
+ran postgres 9
+0.027000            0.038000
+ran postgres 10
+0.026000            0.037000
+ran postgres 11
+0.028000            0.040000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: without_trigger_vendor
+Execution Time      Response Time
+ran postgres 1
+0.027000            0.038000
+ran postgres 2
+0.027000            0.038000
+ran postgres 3
+0.028000            0.040000
+ran postgres 4
+0.032000            0.045000
+ran postgres 5
+0.028000            0.040000
+ran postgres 6
+0.030000            0.042000
+ran postgres 7
+0.029000            0.041000
+ran postgres 8
+0.028000            0.040000
+ran postgres 9
+0.027000            0.038000
+ran postgres 10
+0.031000            0.044000
+ran postgres 11
+0.027000            0.039000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: without_trigger_store
+Execution Time      Response Time
+ran postgres 1
+0.029000            0.040000
+ran postgres 2
+0.028000            0.039000
+ran postgres 3
+0.029000            0.041000
+ran postgres 4
+0.029000            0.039000
+ran postgres 5
+0.028000            0.039000
+ran postgres 6
+0.027000            0.039000
+ran postgres 7
+0.027000            0.040000
+ran postgres 8
+0.027000            0.038000
+ran postgres 9
+0.027000            0.039000
+ran postgres 10
+0.027000            0.038000
+ran postgres 11
+0.027000            0.039000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: without_trigger_store
+Execution Time      Response Time
+ran postgres 1
+0.027000            0.039000
+ran postgres 2
+0.030000            0.041000
+ran postgres 3
+0.029000            0.041000
+ran postgres 4
+0.030000            0.042000
+ran postgres 5
+0.030000            0.042000
+ran postgres 6
+0.030000            0.042000
+ran postgres 7
+0.035000            0.046000
+ran postgres 8
+0.036000            0.047000
+ran postgres 9
+0.033000            0.047000
+ran postgres 10
+0.035000            0.047000
+ran postgres 11
+0.028000            0.038000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: without_trigger_store
+Execution Time      Response Time
+ran postgres 1
+0.026000            0.038000
+ran postgres 2
+0.028000            0.039000
+ran postgres 3
+0.027000            0.038000
+ran postgres 4
+0.027000            0.039000
+ran postgres 5
+0.027000            0.037000
+ran postgres 6
+0.028000            0.038000
+ran postgres 7
+0.028000            0.040000
+ran postgres 8
+0.029000            0.041000
+ran postgres 9
+0.028000            0.040000
+ran postgres 10
+0.030000            0.040000
+ran postgres 11
+0.028000            0.040000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: without_trigger_store
+Execution Time      Response Time
+ran postgres 1
+0.028000            0.040000
+ran postgres 2
+0.028000            0.040000
+ran postgres 3
+0.030000            0.041000
+ran postgres 4
+0.031000            0.043000
+ran postgres 5
+0.032000            0.046000
+ran postgres 6
+0.030000            0.045000
+ran postgres 7
+0.029000            0.042000
+ran postgres 8
+0.029000            0.041000
+ran postgres 9
+0.028000            0.039000
+ran postgres 10
+0.028000            0.039000
+ran postgres 11
+0.027000            0.038000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: without_trigger_store
+Execution Time      Response Time
+ran postgres 1
+0.025000            0.037000
+ran postgres 2
+0.026000            0.038000
+ran postgres 3
+0.026000            0.037000
+ran postgres 4
+0.028000            0.039000
+ran postgres 5
+0.026000            0.039000
+ran postgres 6
+0.029000            0.039000
+ran postgres 7
+0.028000            0.040000
+ran postgres 8
+0.030000            0.041000
+ran postgres 9
+0.029000            0.042000
+ran postgres 10
+0.031000            0.044000
+ran postgres 11
+0.029000            0.040000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: without_trigger_store
+Execution Time      Response Time
+ran postgres 1
+0.027000            0.039000
+ran postgres 2
+0.032000            0.046000
+ran postgres 3
+0.029000            0.040000
+ran postgres 4
+0.031000            0.045000
+ran postgres 5
+0.035000            0.046000
+ran postgres 6
+0.027000            0.039000
+ran postgres 7
+0.028000            0.038000
+ran postgres 8
+0.028000            0.039000
+ran postgres 9
+0.029000            0.040000
+ran postgres 10
+0.026000            0.037000
+ran postgres 11
+0.027000            0.039000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: without_trigger_store
+Execution Time      Response Time
+ran postgres 1
+0.028000            0.041000
+ran postgres 2
+0.029000            0.039000
+ran postgres 3
+0.027000            0.038000
+ran postgres 4
+0.029000            0.041000
+ran postgres 5
+0.029000            0.044000
+ran postgres 6
+0.028000            0.039000
+ran postgres 7
+0.027000            0.038000
+ran postgres 8
+0.028000            0.039000
+ran postgres 9
+0.029000            0.042000
+ran postgres 10
+0.029000            0.046000
+ran postgres 11
+0.029000            0.041000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: without_trigger_store
+Execution Time      Response Time
+ran postgres 1
+0.027000            0.038000
+ran postgres 2
+0.027000            0.038000
+ran postgres 3
+0.028000            0.038000
+ran postgres 4
+0.027000            0.038000
+ran postgres 5
+0.027000            0.039000
+ran postgres 6
+0.027000            0.038000
+ran postgres 7
+0.028000            0.039000
+ran postgres 8
+0.028000            0.038000
+ran postgres 9
+0.028000            0.038000
+ran postgres 10
+0.027000            0.039000
+ran postgres 11
+0.028000            0.040000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: without_trigger_store
+Execution Time      Response Time
+ran postgres 1
+0.030000            0.042000
+ran postgres 2
+0.029000            0.042000
+ran postgres 3
+0.031000            0.042000
+ran postgres 4
+0.032000            0.044000
+ran postgres 5
+0.028000            0.040000
+ran postgres 6
+0.028000            0.040000
+ran postgres 7
+0.036000            0.050000
+ran postgres 8
+0.035000            0.046000
+ran postgres 9
+0.029000            0.041000
+ran postgres 10
+0.030000            0.041000
+ran postgres 11
+0.028000            0.043000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: without_trigger_store
+Execution Time      Response Time
+ran postgres 1
+0.028000            0.040000
+ran postgres 2
+0.028000            0.040000
+ran postgres 3
+0.028000            0.038000
+ran postgres 4
+0.028000            0.039000
+ran postgres 5
+0.029000            0.040000
+ran postgres 6
+0.027000            0.039000
+ran postgres 7
+0.029000            0.040000
+ran postgres 8
+0.028000            0.041000
+ran postgres 9
+0.029000            0.040000
+ran postgres 10
+0.029000            0.042000
+ran postgres 11
+0.027000            0.038000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: store_new_10_5
+Query File: without_trigger_store
+Execution Time      Response Time
+ran postgres 1
+0.027000            0.038000
+ran postgres 2
+0.027000            0.038000
+ran postgres 3
+0.028000            0.040000
+ran postgres 4
+0.031000            0.046000
+ran postgres 5
+0.033000            0.047000
+ran postgres 6
+0.028000            0.040000
+ran postgres 7
+0.032000            0.043000
+ran postgres 8
+0.029000            0.040000
+ran postgres 9
+0.027000            0.038000
+ran postgres 10
+0.030000            0.042000
+ran postgres 11
+0.027000            0.039000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_aggregate_triggers_queries.csv
+>>> Restoring orders table to pre-insertion state after WITHOUT-triggers experiment...
+PG QUERY STARTED
+DELETE 1000
+0.035 0.021 0.005
+PG QUERY DONE
+Aggregate Maintenance (triggers vs no triggers) experiment finished.

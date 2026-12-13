@@ -1,0 +1,56 @@
+MYSQL QUERY STARTED
+MySQL database: student_techdept_small
+Query File: With Distinct
+Execution Time      Response Time
+ran mysql 1
+0.007000            0.025000
+ran mysql 2
+0.006000            0.014000
+ran mysql 3
+0.007000            0.015000
+ran mysql 4
+0.008000            0.014000
+ran mysql 5
+0.007000            0.013000
+ran mysql 6
+0.007000            0.014000
+ran mysql 7
+0.006000            0.012000
+ran mysql 8
+0.006000            0.015000
+ran mysql 9
+0.006000            0.014000
+ran mysql 10
+0.007000            0.015000
+ran mysql 11
+0.006000            0.015000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_small_unneeded_distinct.csv
+MYSQL QUERY STARTED
+MySQL database: student_techdept_small
+Query File: Without Distinct
+Execution Time      Response Time
+ran mysql 1
+0.007000            0.012000
+ran mysql 2
+0.007000            0.012000
+ran mysql 3
+0.006000            0.011000
+ran mysql 4
+0.007000            0.013000
+ran mysql 5
+0.007000            0.013000
+ran mysql 6
+0.007000            0.012000
+ran mysql 7
+0.007000            0.012000
+ran mysql 8
+0.008000            0.013000
+ran mysql 9
+0.007000            0.013000
+ran mysql 10
+0.007000            0.013000
+ran mysql 11
+0.007000            0.014000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_small_unneeded_distinct.csv

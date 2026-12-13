@@ -1,0 +1,35 @@
+=== 10^5: release huge pages, load PostgreSQL, MySQL, DuckDB (2026-12-12 07:42:36)
+HugePages_Total:      72
+  tpch_small.lineitem: postgres=96343
+  tpch_small.lineitem: mysql=96343
+  tpch_big.lineitem: postgres=96343
+  tpch_big.lineitem: mysql=96343
+  BULK_LINEITEM_SMALL=/home/youssef/dbt/mdata5/tpch_small/lineitem.tbl BULK_LINEITEM_BIG=/home/youssef/dbt/mdata5/tpch_big/lineitem.tbl DUCKDB_BULK_DB=/home/youssef/dbt/duckdb/bulk_lineitem
+=== 10^5: PostgreSQL (2026-12-12 07:45:31)
+=== 10^5: MySQL (2026-12-12 08:05:38)
+=== 10^5: DuckDB (2026-12-12 10:12:21)
+=== 10^5: Caracal (SQL front end + native) (2026-12-12 12:05:51)
+HugePages_Total:     173
+=== 10^5: L (2026-12-12 12:06:04)
+HugePages_Total:      72
+=== 10^5 done (2026-12-12 12:06:12)
+Terminated
+=== 10^7: release huge pages, load PostgreSQL, MySQL, DuckDB (2026-12-12 12:06:12)
+HugePages_Total:      72
+  tpch_small.lineitem: postgres=96343
+  tpch_small.lineitem: mysql=96343
+  tpch_big.lineitem: postgres=6001215
+  tpch_big.lineitem: mysql=6001215
+  BULK_LINEITEM_SMALL=/home/youssef/dbt/mdata7/tpch_small/lineitem.tbl BULK_LINEITEM_BIG=/home/youssef/dbt/mdata7/tpch_big/lineitem.tbl DUCKDB_BULK_DB=/home/youssef/dbt/duckdb/bulk_lineitem
+=== 10^7: PostgreSQL (2026-12-12 12:45:29)
+=== 10^7: MySQL (2026-12-12 14:19:32)
+Terminated
+=== 10^7: DuckDB (2026-12-12 23:26:21)
+=== 10^7: Caracal (SQL front end + native) (2026-12-12 23:43:09)
+HugePages_Total:    2816
+=== 10^7: L (2026-12-13 00:09:34)
+HugePages_Total:      72
+run_all_systems.sh: line 78: 268415 Killed                  nohup ./l_l64 -p 5001 -s 8 -q > $L/l_server.log 2>&1 < /dev/null
+=== 10^7 done (2026-12-13 00:12:09)
+HugePages_Total:    2813
+=== ALL DONE (2026-12-13 00:12:10)

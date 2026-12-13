@@ -1,0 +1,1 @@
+TABLE|sw_onepercent|/home/youssef/dbt/mdata5/scanwin_multipoint_10_5.csv|,|1|onepercent1,_rowid|onepercent1:INT,onepercent2:INT,fivepercent1:INT,fivepercent2:INT,tenpercent1:INT,tenpercent2:INT,twentypercent1:INT,twentypercent2:INT

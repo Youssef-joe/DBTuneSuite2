@@ -1,0 +1,1121 @@
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: non-clustered_1pct
+Execution Time      Response Time
+ran duckdb 1
+0.049000            0.049000
+ran duckdb 2
+0.043000            0.039000
+ran duckdb 3
+0.045000            0.040000
+ran duckdb 4
+0.045000            0.040000
+ran duckdb 5
+0.044000            0.041000
+ran duckdb 6
+0.046000            0.041000
+ran duckdb 7
+0.043000            0.039000
+ran duckdb 8
+0.044000            0.039000
+ran duckdb 9
+0.042000            0.040000
+ran duckdb 10
+0.046000            0.041000
+ran duckdb 11
+0.044000            0.040000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: noindex_1pct
+Execution Time      Response Time
+ran duckdb 1
+0.043000            0.040000
+ran duckdb 2
+0.045000            0.041000
+ran duckdb 3
+0.044000            0.040000
+ran duckdb 4
+0.043000            0.040000
+ran duckdb 5
+0.047000            0.043000
+ran duckdb 6
+0.045000            0.040000
+ran duckdb 7
+0.043000            0.039000
+ran duckdb 8
+0.043000            0.040000
+ran duckdb 9
+0.044000            0.040000
+ran duckdb 10
+0.044000            0.039000
+ran duckdb 11
+0.044000            0.040000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: non-clustered_1pct
+Execution Time      Response Time
+ran duckdb 1
+0.045000            0.041000
+ran duckdb 2
+0.045000            0.040000
+ran duckdb 3
+0.045000            0.040000
+ran duckdb 4
+0.044000            0.040000
+ran duckdb 5
+0.048000            0.043000
+ran duckdb 6
+0.044000            0.040000
+ran duckdb 7
+0.045000            0.041000
+ran duckdb 8
+0.044000            0.040000
+ran duckdb 9
+0.047000            0.041000
+ran duckdb 10
+0.045000            0.041000
+ran duckdb 11
+0.044000            0.040000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: noindex_1pct
+Execution Time      Response Time
+ran duckdb 1
+0.043000            0.040000
+ran duckdb 2
+0.044000            0.040000
+ran duckdb 3
+0.042000            0.040000
+ran duckdb 4
+0.044000            0.040000
+ran duckdb 5
+0.043000            0.040000
+ran duckdb 6
+0.044000            0.040000
+ran duckdb 7
+0.041000            0.039000
+ran duckdb 8
+0.044000            0.040000
+ran duckdb 9
+0.043000            0.040000
+ran duckdb 10
+0.043000            0.040000
+ran duckdb 11
+0.044000            0.041000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: non-clustered_1pct
+Execution Time      Response Time
+ran duckdb 1
+0.046000            0.043000
+ran duckdb 2
+0.043000            0.040000
+ran duckdb 3
+0.043000            0.040000
+ran duckdb 4
+0.043000            0.040000
+ran duckdb 5
+0.045000            0.040000
+ran duckdb 6
+0.044000            0.040000
+ran duckdb 7
+0.044000            0.040000
+ran duckdb 8
+0.046000            0.041000
+ran duckdb 9
+0.046000            0.040000
+ran duckdb 10
+0.046000            0.041000
+ran duckdb 11
+0.047000            0.041000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: noindex_1pct
+Execution Time      Response Time
+ran duckdb 1
+0.042000            0.040000
+ran duckdb 2
+0.044000            0.040000
+ran duckdb 3
+0.044000            0.040000
+ran duckdb 4
+0.044000            0.040000
+ran duckdb 5
+0.044000            0.040000
+ran duckdb 6
+0.043000            0.040000
+ran duckdb 7
+0.044000            0.040000
+ran duckdb 8
+0.044000            0.040000
+ran duckdb 9
+0.043000            0.040000
+ran duckdb 10
+0.043000            0.040000
+ran duckdb 11
+0.044000            0.041000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: non-clustered_1pct
+Execution Time      Response Time
+ran duckdb 1
+0.045000            0.042000
+ran duckdb 2
+0.045000            0.040000
+ran duckdb 3
+0.044000            0.040000
+ran duckdb 4
+0.045000            0.040000
+ran duckdb 5
+0.044000            0.040000
+ran duckdb 6
+0.041000            0.039000
+ran duckdb 7
+0.045000            0.040000
+ran duckdb 8
+0.045000            0.041000
+ran duckdb 9
+0.044000            0.040000
+ran duckdb 10
+0.046000            0.041000
+ran duckdb 11
+0.046000            0.040000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: noindex_1pct
+Execution Time      Response Time
+ran duckdb 1
+0.044000            0.040000
+ran duckdb 2
+0.043000            0.040000
+ran duckdb 3
+0.043000            0.040000
+ran duckdb 4
+0.044000            0.040000
+ran duckdb 5
+0.042000            0.040000
+ran duckdb 6
+0.044000            0.040000
+ran duckdb 7
+0.044000            0.040000
+ran duckdb 8
+0.043000            0.040000
+ran duckdb 9
+0.044000            0.040000
+ran duckdb 10
+0.044000            0.040000
+ran duckdb 11
+0.044000            0.040000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: non-clustered_1pct
+Execution Time      Response Time
+ran duckdb 1
+0.043000            0.040000
+ran duckdb 2
+0.044000            0.039000
+ran duckdb 3
+0.044000            0.041000
+ran duckdb 4
+0.044000            0.040000
+ran duckdb 5
+0.044000            0.041000
+ran duckdb 6
+0.045000            0.041000
+ran duckdb 7
+0.042000            0.039000
+ran duckdb 8
+0.043000            0.040000
+ran duckdb 9
+0.042000            0.039000
+ran duckdb 10
+0.043000            0.039000
+ran duckdb 11
+0.045000            0.041000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: noindex_1pct
+Execution Time      Response Time
+ran duckdb 1
+0.042000            0.040000
+ran duckdb 2
+0.043000            0.040000
+ran duckdb 3
+0.043000            0.040000
+ran duckdb 4
+0.043000            0.040000
+ran duckdb 5
+0.046000            0.041000
+ran duckdb 6
+0.046000            0.042000
+ran duckdb 7
+0.043000            0.039000
+ran duckdb 8
+0.043000            0.039000
+ran duckdb 9
+0.044000            0.040000
+ran duckdb 10
+0.044000            0.040000
+ran duckdb 11
+0.042000            0.040000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: non-clustered_5pct
+Execution Time      Response Time
+ran duckdb 1
+0.047000            0.049000
+ran duckdb 2
+0.046000            0.042000
+ran duckdb 3
+0.047000            0.044000
+ran duckdb 4
+0.045000            0.043000
+ran duckdb 5
+0.047000            0.044000
+ran duckdb 6
+0.046000            0.044000
+ran duckdb 7
+0.046000            0.043000
+ran duckdb 8
+0.047000            0.043000
+ran duckdb 9
+0.048000            0.044000
+ran duckdb 10
+0.048000            0.044000
+ran duckdb 11
+0.046000            0.043000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: noindex_5pct
+Execution Time      Response Time
+ran duckdb 1
+0.047000            0.043000
+ran duckdb 2
+0.047000            0.042000
+ran duckdb 3
+0.044000            0.041000
+ran duckdb 4
+0.046000            0.042000
+ran duckdb 5
+0.045000            0.042000
+ran duckdb 6
+0.045000            0.042000
+ran duckdb 7
+0.047000            0.043000
+ran duckdb 8
+0.047000            0.044000
+ran duckdb 9
+0.046000            0.043000
+ran duckdb 10
+0.050000            0.045000
+ran duckdb 11
+0.046000            0.042000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: non-clustered_5pct
+Execution Time      Response Time
+ran duckdb 1
+0.047000            0.044000
+ran duckdb 2
+0.048000            0.045000
+ran duckdb 3
+0.047000            0.044000
+ran duckdb 4
+0.049000            0.045000
+ran duckdb 5
+0.050000            0.045000
+ran duckdb 6
+0.049000            0.044000
+ran duckdb 7
+0.047000            0.044000
+ran duckdb 8
+0.047000            0.043000
+ran duckdb 9
+0.046000            0.043000
+ran duckdb 10
+0.048000            0.044000
+ran duckdb 11
+0.046000            0.043000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: noindex_5pct
+Execution Time      Response Time
+ran duckdb 1
+0.044000            0.042000
+ran duckdb 2
+0.045000            0.042000
+ran duckdb 3
+0.046000            0.042000
+ran duckdb 4
+0.046000            0.043000
+ran duckdb 5
+0.046000            0.043000
+ran duckdb 6
+0.046000            0.043000
+ran duckdb 7
+0.045000            0.042000
+ran duckdb 8
+0.046000            0.043000
+ran duckdb 9
+0.046000            0.043000
+ran duckdb 10
+0.045000            0.042000
+ran duckdb 11
+0.046000            0.043000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: non-clustered_5pct
+Execution Time      Response Time
+ran duckdb 1
+0.048000            0.044000
+ran duckdb 2
+0.050000            0.044000
+ran duckdb 3
+0.050000            0.045000
+ran duckdb 4
+0.047000            0.043000
+ran duckdb 5
+0.049000            0.046000
+ran duckdb 6
+0.050000            0.047000
+ran duckdb 7
+0.048000            0.044000
+ran duckdb 8
+0.048000            0.044000
+ran duckdb 9
+0.046000            0.043000
+ran duckdb 10
+0.050000            0.045000
+ran duckdb 11
+0.047000            0.043000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: noindex_5pct
+Execution Time      Response Time
+ran duckdb 1
+0.045000            0.042000
+ran duckdb 2
+0.047000            0.043000
+ran duckdb 3
+0.048000            0.044000
+ran duckdb 4
+0.050000            0.047000
+ran duckdb 5
+0.044000            0.042000
+ran duckdb 6
+0.044000            0.043000
+ran duckdb 7
+0.046000            0.042000
+ran duckdb 8
+0.045000            0.042000
+ran duckdb 9
+0.048000            0.043000
+ran duckdb 10
+0.044000            0.042000
+ran duckdb 11
+0.044000            0.042000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: non-clustered_5pct
+Execution Time      Response Time
+ran duckdb 1
+0.049000            0.044000
+ran duckdb 2
+0.047000            0.044000
+ran duckdb 3
+0.047000            0.044000
+ran duckdb 4
+0.051000            0.046000
+ran duckdb 5
+0.051000            0.045000
+ran duckdb 6
+0.051000            0.045000
+ran duckdb 7
+0.046000            0.044000
+ran duckdb 8
+0.050000            0.045000
+ran duckdb 9
+0.046000            0.044000
+ran duckdb 10
+0.048000            0.044000
+ran duckdb 11
+0.048000            0.044000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: noindex_5pct
+Execution Time      Response Time
+ran duckdb 1
+0.046000            0.043000
+ran duckdb 2
+0.049000            0.044000
+ran duckdb 3
+0.047000            0.043000
+ran duckdb 4
+0.046000            0.043000
+ran duckdb 5
+0.049000            0.045000
+ran duckdb 6
+0.046000            0.043000
+ran duckdb 7
+0.046000            0.042000
+ran duckdb 8
+0.045000            0.043000
+ran duckdb 9
+0.047000            0.043000
+ran duckdb 10
+0.046000            0.042000
+ran duckdb 11
+0.046000            0.043000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: non-clustered_5pct
+Execution Time      Response Time
+ran duckdb 1
+0.047000            0.043000
+ran duckdb 2
+0.046000            0.043000
+ran duckdb 3
+0.051000            0.046000
+ran duckdb 4
+0.051000            0.046000
+ran duckdb 5
+0.047000            0.043000
+ran duckdb 6
+0.048000            0.045000
+ran duckdb 7
+0.049000            0.045000
+ran duckdb 8
+0.048000            0.045000
+ran duckdb 9
+0.046000            0.043000
+ran duckdb 10
+0.046000            0.043000
+ran duckdb 11
+0.048000            0.044000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: noindex_5pct
+Execution Time      Response Time
+ran duckdb 1
+0.046000            0.043000
+ran duckdb 2
+0.045000            0.042000
+ran duckdb 3
+0.046000            0.042000
+ran duckdb 4
+0.046000            0.043000
+ran duckdb 5
+0.046000            0.043000
+ran duckdb 6
+0.045000            0.042000
+ran duckdb 7
+0.048000            0.043000
+ran duckdb 8
+0.046000            0.042000
+ran duckdb 9
+0.044000            0.042000
+ran duckdb 10
+0.046000            0.042000
+ran duckdb 11
+0.048000            0.044000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: non-clustered_10pct
+Execution Time      Response Time
+ran duckdb 1
+0.051000            0.053000
+ran duckdb 2
+0.051000            0.047000
+ran duckdb 3
+0.051000            0.047000
+ran duckdb 4
+0.049000            0.046000
+ran duckdb 5
+0.051000            0.047000
+ran duckdb 6
+0.049000            0.046000
+ran duckdb 7
+0.050000            0.046000
+ran duckdb 8
+0.050000            0.046000
+ran duckdb 9
+0.050000            0.047000
+ran duckdb 10
+0.052000            0.047000
+ran duckdb 11
+0.053000            0.047000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: noindex_10pct
+Execution Time      Response Time
+ran duckdb 1
+0.049000            0.045000
+ran duckdb 2
+0.048000            0.045000
+ran duckdb 3
+0.047000            0.045000
+ran duckdb 4
+0.048000            0.046000
+ran duckdb 5
+0.049000            0.046000
+ran duckdb 6
+0.048000            0.046000
+ran duckdb 7
+0.049000            0.047000
+ran duckdb 8
+0.050000            0.046000
+ran duckdb 9
+0.049000            0.046000
+ran duckdb 10
+0.050000            0.046000
+ran duckdb 11
+0.048000            0.045000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: non-clustered_10pct
+Execution Time      Response Time
+ran duckdb 1
+0.052000            0.049000
+ran duckdb 2
+0.051000            0.046000
+ran duckdb 3
+0.052000            0.047000
+ran duckdb 4
+0.050000            0.047000
+ran duckdb 5
+0.050000            0.047000
+ran duckdb 6
+0.054000            0.049000
+ran duckdb 7
+0.050000            0.046000
+ran duckdb 8
+0.048000            0.046000
+ran duckdb 9
+0.050000            0.047000
+ran duckdb 10
+0.049000            0.046000
+ran duckdb 11
+0.048000            0.045000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: noindex_10pct
+Execution Time      Response Time
+ran duckdb 1
+0.050000            0.046000
+ran duckdb 2
+0.049000            0.046000
+ran duckdb 3
+0.058000            0.054000
+ran duckdb 4
+0.049000            0.045000
+ran duckdb 5
+0.048000            0.045000
+ran duckdb 6
+0.050000            0.046000
+ran duckdb 7
+0.051000            0.046000
+ran duckdb 8
+0.050000            0.045000
+ran duckdb 9
+0.048000            0.045000
+ran duckdb 10
+0.048000            0.046000
+ran duckdb 11
+0.049000            0.046000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: non-clustered_10pct
+Execution Time      Response Time
+ran duckdb 1
+0.050000            0.047000
+ran duckdb 2
+0.054000            0.049000
+ran duckdb 3
+0.058000            0.054000
+ran duckdb 4
+0.050000            0.046000
+ran duckdb 5
+0.049000            0.046000
+ran duckdb 6
+0.050000            0.046000
+ran duckdb 7
+0.051000            0.047000
+ran duckdb 8
+0.053000            0.048000
+ran duckdb 9
+0.051000            0.047000
+ran duckdb 10
+0.049000            0.046000
+ran duckdb 11
+0.049000            0.046000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: noindex_10pct
+Execution Time      Response Time
+ran duckdb 1
+0.051000            0.047000
+ran duckdb 2
+0.048000            0.045000
+ran duckdb 3
+0.051000            0.046000
+ran duckdb 4
+0.048000            0.045000
+ran duckdb 5
+0.050000            0.046000
+ran duckdb 6
+0.051000            0.046000
+ran duckdb 7
+0.049000            0.045000
+ran duckdb 8
+0.049000            0.045000
+ran duckdb 9
+0.049000            0.046000
+ran duckdb 10
+0.048000            0.045000
+ran duckdb 11
+0.048000            0.045000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: non-clustered_10pct
+Execution Time      Response Time
+ran duckdb 1
+0.049000            0.046000
+ran duckdb 2
+0.050000            0.046000
+ran duckdb 3
+0.048000            0.046000
+ran duckdb 4
+0.050000            0.046000
+ran duckdb 5
+0.050000            0.046000
+ran duckdb 6
+0.049000            0.046000
+ran duckdb 7
+0.049000            0.046000
+ran duckdb 8
+0.050000            0.047000
+ran duckdb 9
+0.050000            0.046000
+ran duckdb 10
+0.050000            0.047000
+ran duckdb 11
+0.049000            0.046000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: noindex_10pct
+Execution Time      Response Time
+ran duckdb 1
+0.049000            0.046000
+ran duckdb 2
+0.050000            0.046000
+ran duckdb 3
+0.047000            0.045000
+ran duckdb 4
+0.050000            0.046000
+ran duckdb 5
+0.051000            0.047000
+ran duckdb 6
+0.049000            0.045000
+ran duckdb 7
+0.049000            0.046000
+ran duckdb 8
+0.051000            0.046000
+ran duckdb 9
+0.049000            0.046000
+ran duckdb 10
+0.048000            0.046000
+ran duckdb 11
+0.048000            0.045000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: non-clustered_10pct
+Execution Time      Response Time
+ran duckdb 1
+0.050000            0.046000
+ran duckdb 2
+0.051000            0.046000
+ran duckdb 3
+0.051000            0.047000
+ran duckdb 4
+0.050000            0.046000
+ran duckdb 5
+0.052000            0.047000
+ran duckdb 6
+0.050000            0.046000
+ran duckdb 7
+0.050000            0.047000
+ran duckdb 8
+0.053000            0.047000
+ran duckdb 9
+0.052000            0.047000
+ran duckdb 10
+0.049000            0.047000
+ran duckdb 11
+0.049000            0.047000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: noindex_10pct
+Execution Time      Response Time
+ran duckdb 1
+0.048000            0.045000
+ran duckdb 2
+0.049000            0.045000
+ran duckdb 3
+0.049000            0.045000
+ran duckdb 4
+0.047000            0.045000
+ran duckdb 5
+0.049000            0.045000
+ran duckdb 6
+0.048000            0.045000
+ran duckdb 7
+0.051000            0.048000
+ran duckdb 8
+0.048000            0.045000
+ran duckdb 9
+0.049000            0.046000
+ran duckdb 10
+0.048000            0.046000
+ran duckdb 11
+0.050000            0.047000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: non-clustered_20pct
+Execution Time      Response Time
+ran duckdb 1
+0.056000            0.059000
+ran duckdb 2
+0.058000            0.053000
+ran duckdb 3
+0.056000            0.052000
+ran duckdb 4
+0.057000            0.054000
+ran duckdb 5
+0.056000            0.053000
+ran duckdb 6
+0.057000            0.054000
+ran duckdb 7
+0.057000            0.054000
+ran duckdb 8
+0.055000            0.052000
+ran duckdb 9
+0.057000            0.053000
+ran duckdb 10
+0.055000            0.052000
+ran duckdb 11
+0.055000            0.053000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: noindex_20pct
+Execution Time      Response Time
+ran duckdb 1
+0.054000            0.052000
+ran duckdb 2
+0.053000            0.050000
+ran duckdb 3
+0.056000            0.052000
+ran duckdb 4
+0.056000            0.052000
+ran duckdb 5
+0.055000            0.052000
+ran duckdb 6
+0.054000            0.050000
+ran duckdb 7
+0.055000            0.052000
+ran duckdb 8
+0.056000            0.052000
+ran duckdb 9
+0.054000            0.051000
+ran duckdb 10
+0.056000            0.052000
+ran duckdb 11
+0.054000            0.051000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: non-clustered_20pct
+Execution Time      Response Time
+ran duckdb 1
+0.055000            0.052000
+ran duckdb 2
+0.056000            0.054000
+ran duckdb 3
+0.058000            0.055000
+ran duckdb 4
+0.057000            0.053000
+ran duckdb 5
+0.056000            0.052000
+ran duckdb 6
+0.057000            0.053000
+ran duckdb 7
+0.056000            0.053000
+ran duckdb 8
+0.057000            0.052000
+ran duckdb 9
+0.057000            0.053000
+ran duckdb 10
+0.056000            0.052000
+ran duckdb 11
+0.058000            0.053000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: noindex_20pct
+Execution Time      Response Time
+ran duckdb 1
+0.055000            0.052000
+ran duckdb 2
+0.057000            0.053000
+ran duckdb 3
+0.056000            0.052000
+ran duckdb 4
+0.054000            0.051000
+ran duckdb 5
+0.054000            0.050000
+ran duckdb 6
+0.055000            0.051000
+ran duckdb 7
+0.055000            0.052000
+ran duckdb 8
+0.054000            0.051000
+ran duckdb 9
+0.056000            0.051000
+ran duckdb 10
+0.053000            0.051000
+ran duckdb 11
+0.054000            0.051000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: non-clustered_20pct
+Execution Time      Response Time
+ran duckdb 1
+0.056000            0.053000
+ran duckdb 2
+0.055000            0.051000
+ran duckdb 3
+0.055000            0.051000
+ran duckdb 4
+0.056000            0.052000
+ran duckdb 5
+0.059000            0.053000
+ran duckdb 6
+0.057000            0.054000
+ran duckdb 7
+0.056000            0.053000
+ran duckdb 8
+0.059000            0.054000
+ran duckdb 9
+0.056000            0.052000
+ran duckdb 10
+0.059000            0.055000
+ran duckdb 11
+0.055000            0.053000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: noindex_20pct
+Execution Time      Response Time
+ran duckdb 1
+0.057000            0.053000
+ran duckdb 2
+0.055000            0.051000
+ran duckdb 3
+0.055000            0.051000
+ran duckdb 4
+0.056000            0.051000
+ran duckdb 5
+0.055000            0.051000
+ran duckdb 6
+0.055000            0.051000
+ran duckdb 7
+0.056000            0.052000
+ran duckdb 8
+0.054000            0.051000
+ran duckdb 9
+0.057000            0.052000
+ran duckdb 10
+0.057000            0.054000
+ran duckdb 11
+0.057000            0.053000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: non-clustered_20pct
+Execution Time      Response Time
+ran duckdb 1
+0.056000            0.053000
+ran duckdb 2
+0.057000            0.054000
+ran duckdb 3
+0.056000            0.054000
+ran duckdb 4
+0.057000            0.052000
+ran duckdb 5
+0.055000            0.052000
+ran duckdb 6
+0.056000            0.053000
+ran duckdb 7
+0.056000            0.052000
+ran duckdb 8
+0.055000            0.052000
+ran duckdb 9
+0.055000            0.052000
+ran duckdb 10
+0.057000            0.053000
+ran duckdb 11
+0.059000            0.055000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: noindex_20pct
+Execution Time      Response Time
+ran duckdb 1
+0.057000            0.053000
+ran duckdb 2
+0.056000            0.051000
+ran duckdb 3
+0.055000            0.053000
+ran duckdb 4
+0.054000            0.051000
+ran duckdb 5
+0.055000            0.052000
+ran duckdb 6
+0.056000            0.051000
+ran duckdb 7
+0.055000            0.051000
+ran duckdb 8
+0.055000            0.052000
+ran duckdb 9
+0.055000            0.051000
+ran duckdb 10
+0.056000            0.052000
+ran duckdb 11
+0.056000            0.052000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: non-clustered_20pct
+Execution Time      Response Time
+ran duckdb 1
+0.056000            0.053000
+ran duckdb 2
+0.055000            0.052000
+ran duckdb 3
+0.056000            0.054000
+ran duckdb 4
+0.057000            0.053000
+ran duckdb 5
+0.058000            0.054000
+ran duckdb 6
+0.058000            0.054000
+ran duckdb 7
+0.058000            0.053000
+ran duckdb 8
+0.056000            0.052000
+ran duckdb 9
+0.056000            0.052000
+ran duckdb 10
+0.054000            0.052000
+ran duckdb 11
+0.058000            0.053000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/scanwin_multipoint
+Query File: noindex_20pct
+Execution Time      Response Time
+ran duckdb 1
+0.056000            0.052000
+ran duckdb 2
+0.056000            0.052000
+ran duckdb 3
+0.054000            0.051000
+ran duckdb 4
+0.056000            0.052000
+ran duckdb 5
+0.056000            0.053000
+ran duckdb 6
+0.055000            0.051000
+ran duckdb 7
+0.057000            0.054000
+ran duckdb 8
+0.057000            0.053000
+ran duckdb 9
+0.055000            0.052000
+ran duckdb 10
+0.054000            0.052000
+ran duckdb 11
+0.055000            0.052000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_fraction_scan_win_multipoint.csv
+DuckDB multipoint fraction-scan benchmark finished. Results saved to: /home/youssef/dbt/DBTuneSuite2-main/scripts/fraction_scan_win/multipoint/../../results/duckdb_fraction_scan_win_multipoint.csv

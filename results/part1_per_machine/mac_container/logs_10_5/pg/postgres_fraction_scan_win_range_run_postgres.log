@@ -1,0 +1,282 @@
+Using thresholds (big, PostgreSQL) as percentages: 1,5,10,20,40
+POSTGRES QUERY STARTED
+PostgreSQL database: employees_index
+Query File: non-clustered_1pct
+Execution Time      Response Time
+ran postgres 1
+0.028000            0.034000
+ran postgres 2
+0.028000            0.033000
+ran postgres 3
+0.029000            0.033000
+ran postgres 4
+0.029000            0.034000
+ran postgres 5
+0.031000            0.035000
+ran postgres 6
+0.032000            0.035000
+ran postgres 7
+0.033000            0.040000
+ran postgres 8
+0.031000            0.035000
+ran postgres 9
+0.031000            0.035000
+ran postgres 10
+0.030000            0.035000
+ran postgres 11
+0.033000            0.038000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_big_fraction_scan_win_range.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: employees_index
+Query File: noindex_1pct
+Execution Time      Response Time
+ran postgres 1
+0.030000            0.041000
+ran postgres 2
+0.031000            0.042000
+ran postgres 3
+0.032000            0.042000
+ran postgres 4
+0.030000            0.039000
+ran postgres 5
+0.028000            0.038000
+ran postgres 6
+0.033000            0.043000
+ran postgres 7
+0.029000            0.039000
+ran postgres 8
+0.031000            0.040000
+ran postgres 9
+0.030000            0.040000
+ran postgres 10
+0.032000            0.044000
+ran postgres 11
+0.032000            0.045000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_big_fraction_scan_win_range.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: employees_index
+Query File: non-clustered_5pct
+Execution Time      Response Time
+ran postgres 1
+0.037000            0.042000
+ran postgres 2
+0.042000            0.048000
+ran postgres 3
+0.039000            0.045000
+ran postgres 4
+0.039000            0.046000
+ran postgres 5
+0.037000            0.044000
+ran postgres 6
+0.036000            0.042000
+ran postgres 7
+0.036000            0.042000
+ran postgres 8
+0.037000            0.044000
+ran postgres 9
+0.044000            0.053000
+ran postgres 10
+0.040000            0.046000
+ran postgres 11
+0.036000            0.043000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_big_fraction_scan_win_range.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: employees_index
+Query File: noindex_5pct
+Execution Time      Response Time
+ran postgres 1
+0.036000            0.047000
+ran postgres 2
+0.036000            0.047000
+ran postgres 3
+0.037000            0.048000
+ran postgres 4
+0.037000            0.047000
+ran postgres 5
+0.036000            0.047000
+ran postgres 6
+0.037000            0.047000
+ran postgres 7
+0.038000            0.047000
+ran postgres 8
+0.040000            0.051000
+ran postgres 9
+0.040000            0.050000
+ran postgres 10
+0.044000            0.055000
+ran postgres 11
+0.039000            0.049000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_big_fraction_scan_win_range.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: employees_index
+Query File: non-clustered_10pct
+Execution Time      Response Time
+ran postgres 1
+0.046000            0.054000
+ran postgres 2
+0.049000            0.057000
+ran postgres 3
+0.050000            0.058000
+ran postgres 4
+0.050000            0.057000
+ran postgres 5
+0.046000            0.053000
+ran postgres 6
+0.046000            0.054000
+ran postgres 7
+0.046000            0.053000
+ran postgres 8
+0.045000            0.053000
+ran postgres 9
+0.046000            0.055000
+ran postgres 10
+0.050000            0.057000
+ran postgres 11
+0.054000            0.061000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_big_fraction_scan_win_range.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: employees_index
+Query File: noindex_10pct
+Execution Time      Response Time
+ran postgres 1
+0.050000            0.062000
+ran postgres 2
+0.048000            0.061000
+ran postgres 3
+0.046000            0.058000
+ran postgres 4
+0.046000            0.060000
+ran postgres 5
+0.047000            0.059000
+ran postgres 6
+0.053000            0.064000
+ran postgres 7
+0.051000            0.064000
+ran postgres 8
+0.047000            0.058000
+ran postgres 9
+0.047000            0.059000
+ran postgres 10
+0.046000            0.057000
+ran postgres 11
+0.046000            0.057000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_big_fraction_scan_win_range.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: employees_index
+Query File: non-clustered_20pct
+Execution Time      Response Time
+ran postgres 1
+0.061000            0.070000
+ran postgres 2
+0.068000            0.078000
+ran postgres 3
+0.069000            0.079000
+ran postgres 4
+0.069000            0.079000
+ran postgres 5
+0.076000            0.086000
+ran postgres 6
+0.065000            0.074000
+ran postgres 7
+0.065000            0.076000
+ran postgres 8
+0.066000            0.077000
+ran postgres 9
+0.067000            0.076000
+ran postgres 10
+0.065000            0.075000
+ran postgres 11
+0.065000            0.075000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_big_fraction_scan_win_range.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: employees_index
+Query File: noindex_20pct
+Execution Time      Response Time
+ran postgres 1
+0.063000            0.077000
+ran postgres 2
+0.063000            0.076000
+ran postgres 3
+0.087000            0.105000
+ran postgres 4
+0.079000            0.094000
+ran postgres 5
+0.067000            0.080000
+ran postgres 6
+0.067000            0.080000
+ran postgres 7
+0.074000            0.089000
+ran postgres 8
+0.069000            0.086000
+ran postgres 9
+0.064000            0.077000
+ran postgres 10
+0.063000            0.077000
+ran postgres 11
+0.064000            0.077000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_big_fraction_scan_win_range.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: employees_index
+Query File: non-clustered_40pct
+Execution Time      Response Time
+ran postgres 1
+0.100000            0.113000
+ran postgres 2
+0.101000            0.117000
+ran postgres 3
+0.109000            0.123000
+ran postgres 4
+0.108000            0.125000
+ran postgres 5
+0.118000            0.132000
+ran postgres 6
+0.100000            0.114000
+ran postgres 7
+0.099000            0.111000
+ran postgres 8
+0.101000            0.114000
+ran postgres 9
+0.107000            0.120000
+ran postgres 10
+0.115000            0.131000
+ran postgres 11
+0.106000            0.119000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_big_fraction_scan_win_range.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: employees_index
+Query File: noindex_40pct
+Execution Time      Response Time
+ran postgres 1
+0.104000            0.124000
+ran postgres 2
+0.119000            0.139000
+ran postgres 3
+0.099000            0.115000
+ran postgres 4
+0.099000            0.115000
+ran postgres 5
+0.099000            0.115000
+ran postgres 6
+0.104000            0.122000
+ran postgres 7
+0.100000            0.117000
+ran postgres 8
+0.116000            0.137000
+ran postgres 9
+0.102000            0.119000
+ran postgres 10
+0.098000            0.114000
+ran postgres 11
+0.101000            0.119000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_big_fraction_scan_win_range.csv
+PostgreSQL fraction-scan window (big, range) benchmark finished. Results saved to: /root/dbt/DBTuneSuite2/scripts/fraction_scan_win/range/../../results/postgres_big_fraction_scan_win_range.csv

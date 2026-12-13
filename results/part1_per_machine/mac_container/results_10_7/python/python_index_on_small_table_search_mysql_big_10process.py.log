@@ -1,0 +1,450 @@
+
+[Run 1/10] Running experiment with SCAN index (MySQL)...
+Process 1 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.3272 seconds
+  Execution Time (CPU):   0.2209 seconds
+
+[Run 2/10] Running experiment with SCAN index (MySQL)...
+Process 1 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.3406 seconds
+  Execution Time (CPU):   0.2195 seconds
+
+[Run 3/10] Running experiment with SCAN index (MySQL)...
+Process 1 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.3147 seconds
+  Execution Time (CPU):   0.1944 seconds
+
+[Run 4/10] Running experiment with SCAN index (MySQL)...
+Process 4 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.3100 seconds
+  Execution Time (CPU):   0.1944 seconds
+
+[Run 5/10] Running experiment with SCAN index (MySQL)...
+Process 7 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.3147 seconds
+  Execution Time (CPU):   0.1857 seconds
+
+[Run 6/10] Running experiment with SCAN index (MySQL)...
+Process 2 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.3361 seconds
+  Execution Time (CPU):   0.1872 seconds
+
+[Run 7/10] Running experiment with SCAN index (MySQL)...
+Process 2 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.3042 seconds
+  Execution Time (CPU):   0.1897 seconds
+
+[Run 8/10] Running experiment with SCAN index (MySQL)...
+Process 7 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.3303 seconds
+  Execution Time (CPU):   0.1827 seconds
+
+[Run 9/10] Running experiment with SCAN index (MySQL)...
+Process 1 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.3033 seconds
+  Execution Time (CPU):   0.1773 seconds
+
+[Run 10/10] Running experiment with SCAN index (MySQL)...
+Process 6 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.3121 seconds
+  Execution Time (CPU):   0.1743 seconds
+
+[Run 1/10] Running experiment with NONCLUSTERED index (MySQL)...
+Process 1 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.1025 seconds
+  Execution Time (CPU):   0.1510 seconds
+
+[Run 2/10] Running experiment with NONCLUSTERED index (MySQL)...
+Process 2 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.1199 seconds
+  Execution Time (CPU):   0.1609 seconds
+
+[Run 3/10] Running experiment with NONCLUSTERED index (MySQL)...
+Process 1 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.1193 seconds
+  Execution Time (CPU):   0.1681 seconds
+
+[Run 4/10] Running experiment with NONCLUSTERED index (MySQL)...
+Process 2 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.1147 seconds
+  Execution Time (CPU):   0.1567 seconds
+
+[Run 5/10] Running experiment with NONCLUSTERED index (MySQL)...
+Process 1 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.1185 seconds
+  Execution Time (CPU):   0.1714 seconds
+
+[Run 6/10] Running experiment with NONCLUSTERED index (MySQL)...
+Process 6 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.1402 seconds
+  Execution Time (CPU):   0.1766 seconds
+
+[Run 7/10] Running experiment with NONCLUSTERED index (MySQL)...
+Process 3 completed 100 SELECTs.Process 1 completed 100 SELECTs.
+
+Process 2 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.1210 seconds
+  Execution Time (CPU):   0.1660 seconds
+
+[Run 8/10] Running experiment with NONCLUSTERED index (MySQL)...
+Process 1 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.1286 seconds
+  Execution Time (CPU):   0.1711 seconds
+
+[Run 9/10] Running experiment with NONCLUSTERED index (MySQL)...
+Process 5 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.1063 seconds
+  Execution Time (CPU):   0.1524 seconds
+
+[Run 10/10] Running experiment with NONCLUSTERED index (MySQL)...
+Process 1 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.1038 seconds
+  Execution Time (CPU):   0.1546 seconds
+
+[Run 1/10] Running experiment with CLUSTERED index (MySQL)...
+Process 4 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.1334 seconds
+  Execution Time (CPU):   0.1661 seconds
+
+[Run 2/10] Running experiment with CLUSTERED index (MySQL)...
+Process 2 completed 100 SELECTs.Process 3 completed 100 SELECTs.
+
+Process 4 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.1382 seconds
+  Execution Time (CPU):   0.1744 seconds
+
+[Run 3/10] Running experiment with CLUSTERED index (MySQL)...
+Process 1 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.1259 seconds
+  Execution Time (CPU):   0.1752 seconds
+
+[Run 4/10] Running experiment with CLUSTERED index (MySQL)...
+Process 1 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.0899 seconds
+  Execution Time (CPU):   0.1434 seconds
+
+[Run 5/10] Running experiment with CLUSTERED index (MySQL)...
+Process 1 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.1203 seconds
+  Execution Time (CPU):   0.1724 seconds
+
+[Run 6/10] Running experiment with CLUSTERED index (MySQL)...
+Process 3 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.1259 seconds
+  Execution Time (CPU):   0.1665 seconds
+
+[Run 7/10] Running experiment with CLUSTERED index (MySQL)...
+Process 4 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.1299 seconds
+  Execution Time (CPU):   0.1653 seconds
+
+[Run 8/10] Running experiment with CLUSTERED index (MySQL)...
+Process 3 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.1280 seconds
+  Execution Time (CPU):   0.1708 seconds
+
+[Run 9/10] Running experiment with CLUSTERED index (MySQL)...
+Process 2 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.1207 seconds
+  Execution Time (CPU):   0.1661 seconds
+
+[Run 10/10] Running experiment with CLUSTERED index (MySQL)...
+Process 2 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.1200 seconds
+  Execution Time (CPU):   0.1566 seconds

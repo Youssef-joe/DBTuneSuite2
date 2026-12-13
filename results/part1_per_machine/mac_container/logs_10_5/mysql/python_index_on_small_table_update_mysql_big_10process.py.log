@@ -1,0 +1,450 @@
+
+[Run 1/10] Running experiment with SCAN index (MySQL)...
+Process 6 completed 100 updates.
+Process 5 completed 100 updates.
+Process 2 completed 100 updates.
+Process 4 completed 100 updates.
+Process 7 completed 100 updates.
+Process 1 completed 100 updates.
+Process 9 completed 100 updates.
+Process 8 completed 100 updates.
+Process 3 completed 100 updates.
+Process 10 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   6.3817 seconds
+  Execution Time (CPU):   0.3208 seconds
+
+[Run 2/10] Running experiment with SCAN index (MySQL)...
+Process 2 completed 100 updates.
+Process 6 completed 100 updates.
+Process 1 completed 100 updates.
+Process 4 completed 100 updates.
+Process 3 completed 100 updates.
+Process 5 completed 100 updates.
+Process 10 completed 100 updates.
+Process 7 completed 100 updates.
+Process 9 completed 100 updates.
+Process 8 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   6.1640 seconds
+  Execution Time (CPU):   0.3125 seconds
+
+[Run 3/10] Running experiment with SCAN index (MySQL)...
+Process 3 completed 100 updates.
+Process 6 completed 100 updates.
+Process 1 completed 100 updates.
+Process 5 completed 100 updates.
+Process 4 completed 100 updates.
+Process 2 completed 100 updates.
+Process 7 completed 100 updates.
+Process 9 completed 100 updates.
+Process 10 completed 100 updates.
+Process 8 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   6.2814 seconds
+  Execution Time (CPU):   0.3093 seconds
+
+[Run 4/10] Running experiment with SCAN index (MySQL)...
+Process 1 completed 100 updates.
+Process 5 completed 100 updates.
+Process 4 completed 100 updates.
+Process 6 completed 100 updates.
+Process 3 completed 100 updates.
+Process 2 completed 100 updates.
+Process 10 completed 100 updates.
+Process 7 completed 100 updates.
+Process 8 completed 100 updates.
+Process 9 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   5.9118 seconds
+  Execution Time (CPU):   0.2963 seconds
+
+[Run 5/10] Running experiment with SCAN index (MySQL)...
+Process 3 completed 100 updates.
+Process 4 completed 100 updates.
+Process 5 completed 100 updates.
+Process 1 completed 100 updates.
+Process 2 completed 100 updates.
+Process 6 completed 100 updates.
+Process 10 completed 100 updates.
+Process 7 completed 100 updates.
+Process 9 completed 100 updates.
+Process 8 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   5.9147 seconds
+  Execution Time (CPU):   0.2929 seconds
+
+[Run 6/10] Running experiment with SCAN index (MySQL)...
+Process 5 completed 100 updates.
+Process 4 completed 100 updates.
+Process 3 completed 100 updates.
+Process 6 completed 100 updates.
+Process 9 completed 100 updates.
+Process 2 completed 100 updates.
+Process 1 completed 100 updates.
+Process 8 completed 100 updates.
+Process 10 completed 100 updates.
+Process 7 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   5.9811 seconds
+  Execution Time (CPU):   0.2973 seconds
+
+[Run 7/10] Running experiment with SCAN index (MySQL)...
+Process 1 completed 100 updates.
+Process 4 completed 100 updates.
+Process 5 completed 100 updates.
+Process 6 completed 100 updates.
+Process 2 completed 100 updates.
+Process 3 completed 100 updates.
+Process 9 completed 100 updates.
+Process 10 completed 100 updates.
+Process 8 completed 100 updates.
+Process 7 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   5.9490 seconds
+  Execution Time (CPU):   0.2959 seconds
+
+[Run 8/10] Running experiment with SCAN index (MySQL)...
+Process 4 completed 100 updates.
+Process 2 completed 100 updates.
+Process 1 completed 100 updates.
+Process 6 completed 100 updates.
+Process 3 completed 100 updates.
+Process 5 completed 100 updates.
+Process 7 completed 100 updates.
+Process 8 completed 100 updates.
+Process 10 completed 100 updates.
+Process 9 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   6.0492 seconds
+  Execution Time (CPU):   0.2976 seconds
+
+[Run 9/10] Running experiment with SCAN index (MySQL)...
+Process 1 completed 100 updates.
+Process 4 completed 100 updates.
+Process 3 completed 100 updates.
+Process 2 completed 100 updates.
+Process 5 completed 100 updates.
+Process 6 completed 100 updates.
+Process 7 completed 100 updates.
+Process 8 completed 100 updates.
+Process 10 completed 100 updates.
+Process 9 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   6.0793 seconds
+  Execution Time (CPU):   0.3072 seconds
+
+[Run 10/10] Running experiment with SCAN index (MySQL)...
+Process 6 completed 100 updates.
+Process 4 completed 100 updates.
+Process 1 completed 100 updates.
+Process 2 completed 100 updates.
+Process 5 completed 100 updates.
+Process 9 completed 100 updates.
+Process 3 completed 100 updates.
+Process 7 completed 100 updates.
+Process 8 completed 100 updates.
+Process 10 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   6.1068 seconds
+  Execution Time (CPU):   0.3102 seconds
+
+[Run 1/10] Running experiment with NONCLUSTERED index (MySQL)...
+Process 3 completed 100 updates.
+Process 6 completed 100 updates.
+Process 1 completed 100 updates.
+Process 5 completed 100 updates.
+Process 2 completed 100 updates.
+Process 4 completed 100 updates.
+Process 9 completed 100 updates.
+Process 7 completed 100 updates.
+Process 8 completed 100 updates.
+Process 10 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   0.3713 seconds
+  Execution Time (CPU):   0.2410 seconds
+
+[Run 2/10] Running experiment with NONCLUSTERED index (MySQL)...
+Process 2 completed 100 updates.
+Process 3 completed 100 updates.
+Process 1 completed 100 updates.
+Process 6 completed 100 updates.
+Process 4 completed 100 updates.
+Process 7 completed 100 updates.
+Process 9 completed 100 updates.
+Process 8 completed 100 updates.
+Process 10 completed 100 updates.
+Process 5 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   0.3803 seconds
+  Execution Time (CPU):   0.2347 seconds
+
+[Run 3/10] Running experiment with NONCLUSTERED index (MySQL)...
+Process 2 completed 100 updates.
+Process 9 completed 100 updates.
+Process 3 completed 100 updates.
+Process 5 completed 100 updates.
+Process 8 completed 100 updates.
+Process 4 completed 100 updates.
+Process 6 completed 100 updates.
+Process 1 completed 100 updates.
+Process 7 completed 100 updates.
+Process 10 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   0.3948 seconds
+  Execution Time (CPU):   0.2359 seconds
+
+[Run 4/10] Running experiment with NONCLUSTERED index (MySQL)...
+Process 2 completed 100 updates.
+Process 5 completed 100 updates.
+Process 3 completed 100 updates.
+Process 4 completed 100 updates.
+Process 1 completed 100 updates.
+Process 8 completed 100 updates.
+Process 6 completed 100 updates.
+Process 7 completed 100 updates.
+Process 9 completed 100 updates.
+Process 10 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   0.3665 seconds
+  Execution Time (CPU):   0.2289 seconds
+
+[Run 5/10] Running experiment with NONCLUSTERED index (MySQL)...
+Process 2 completed 100 updates.
+Process 1 completed 100 updates.
+Process 3 completed 100 updates.
+Process 5 completed 100 updates.
+Process 10 completed 100 updates.
+Process 9 completed 100 updates.
+Process 6 completed 100 updates.
+Process 4 completed 100 updates.
+Process 8 completed 100 updates.
+Process 7 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   0.3888 seconds
+  Execution Time (CPU):   0.2375 seconds
+
+[Run 6/10] Running experiment with NONCLUSTERED index (MySQL)...
+Process 1 completed 100 updates.
+Process 4 completed 100 updates.
+Process 10 completed 100 updates.
+Process 2 completed 100 updates.
+Process 9 completed 100 updates.
+Process 6 completed 100 updates.
+Process 5 completed 100 updates.
+Process 8 completed 100 updates.
+Process 3 completed 100 updates.
+Process 7 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   0.3801 seconds
+  Execution Time (CPU):   0.2281 seconds
+
+[Run 7/10] Running experiment with NONCLUSTERED index (MySQL)...
+Process 1 completed 100 updates.
+Process 5 completed 100 updates.
+Process 6 completed 100 updates.
+Process 10 completed 100 updates.
+Process 3 completed 100 updates.
+Process 2 completed 100 updates.
+Process 4 completed 100 updates.
+Process 8 completed 100 updates.
+Process 7 completed 100 updates.
+Process 9 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   0.3894 seconds
+  Execution Time (CPU):   0.2294 seconds
+
+[Run 8/10] Running experiment with NONCLUSTERED index (MySQL)...
+Process 4 completed 100 updates.
+Process 3 completed 100 updates.
+Process 9 completed 100 updates.
+Process 1 completed 100 updates.
+Process 5 completed 100 updates.
+Process 2 completed 100 updates.
+Process 7 completed 100 updates.
+Process 6 completed 100 updates.
+Process 8 completed 100 updates.
+Process 10 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   0.4105 seconds
+  Execution Time (CPU):   0.2272 seconds
+
+[Run 9/10] Running experiment with NONCLUSTERED index (MySQL)...
+Process 6 completed 100 updates.
+Process 3 completed 100 updates.
+Process 1 completed 100 updates.
+Process 5 completed 100 updates.
+Process 4 completed 100 updates.
+Process 10 completed 100 updates.
+Process 2 completed 100 updates.
+Process 7 completed 100 updates.
+Process 8 completed 100 updates.
+Process 9 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   0.3940 seconds
+  Execution Time (CPU):   0.2300 seconds
+
+[Run 10/10] Running experiment with NONCLUSTERED index (MySQL)...
+Process 5 completed 100 updates.
+Process 4 completed 100 updates.
+Process 3 completed 100 updates.
+Process 2 completed 100 updates.
+Process 1 completed 100 updates.
+Process 8 completed 100 updates.
+Process 6 completed 100 updates.
+Process 9 completed 100 updates.
+Process 10 completed 100 updates.
+Process 7 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   0.4042 seconds
+  Execution Time (CPU):   0.2375 seconds
+
+[Run 1/10] Running experiment with CLUSTERED index (MySQL)...
+Process 2 completed 100 updates.
+Process 1 completed 100 updates.
+Process 6 completed 100 updates.
+Process 3 completed 100 updates.
+Process 5 completed 100 updates.
+Process 4 completed 100 updates.
+Process 9 completed 100 updates.
+Process 7 completed 100 updates.
+Process 8 completed 100 updates.
+Process 10 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   0.3915 seconds
+  Execution Time (CPU):   0.2297 seconds
+
+[Run 2/10] Running experiment with CLUSTERED index (MySQL)...
+Process 10 completed 100 updates.
+Process 9 completed 100 updates.
+Process 3 completed 100 updates.
+Process 5 completed 100 updates.
+Process 2 completed 100 updates.
+Process 1 completed 100 updates.
+Process 6 completed 100 updates.
+Process 4 completed 100 updates.
+Process 8 completed 100 updates.
+Process 7 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   0.3863 seconds
+  Execution Time (CPU):   0.2264 seconds
+
+[Run 3/10] Running experiment with CLUSTERED index (MySQL)...
+Process 6 completed 100 updates.
+Process 4 completed 100 updates.
+Process 5 completed 100 updates.
+Process 3 completed 100 updates.
+Process 8 completed 100 updates.
+Process 9 completed 100 updates.
+Process 2 completed 100 updates.
+Process 1 completed 100 updates.
+Process 7 completed 100 updates.
+Process 10 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   0.3847 seconds
+  Execution Time (CPU):   0.2282 seconds
+
+[Run 4/10] Running experiment with CLUSTERED index (MySQL)...
+Process 9 completed 100 updates.
+Process 1 completed 100 updates.
+Process 4 completed 100 updates.
+Process 6 completed 100 updates.
+Process 2 completed 100 updates.
+Process 3 completed 100 updates.
+Process 5 completed 100 updates.
+Process 8 completed 100 updates.
+Process 10 completed 100 updates.
+Process 7 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   0.3766 seconds
+  Execution Time (CPU):   0.2280 seconds
+
+[Run 5/10] Running experiment with CLUSTERED index (MySQL)...
+Process 2 completed 100 updates.
+Process 3 completed 100 updates.
+Process 1 completed 100 updates.
+Process 5 completed 100 updates.
+Process 4 completed 100 updates.
+Process 10 completed 100 updates.
+Process 9 completed 100 updates.
+Process 8 completed 100 updates.
+Process 6 completed 100 updates.
+Process 7 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   0.3915 seconds
+  Execution Time (CPU):   0.2354 seconds
+
+[Run 6/10] Running experiment with CLUSTERED index (MySQL)...
+Process 3 completed 100 updates.
+Process 6 completed 100 updates.
+Process 5 completed 100 updates.
+Process 2 completed 100 updates.
+Process 1 completed 100 updates.
+Process 7 completed 100 updates.
+Process 4 completed 100 updates.
+Process 8 completed 100 updates.
+Process 9 completed 100 updates.
+Process 10 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   0.4241 seconds
+  Execution Time (CPU):   0.2319 seconds
+
+[Run 7/10] Running experiment with CLUSTERED index (MySQL)...
+Process 1 completed 100 updates.
+Process 5 completed 100 updates.
+Process 3 completed 100 updates.
+Process 2 completed 100 updates.
+Process 6 completed 100 updates.
+Process 8 completed 100 updates.
+Process 7 completed 100 updates.
+Process 4 completed 100 updates.
+Process 10 completed 100 updates.
+Process 9 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   0.3792 seconds
+  Execution Time (CPU):   0.2248 seconds
+
+[Run 8/10] Running experiment with CLUSTERED index (MySQL)...
+Process 3 completed 100 updates.
+Process 5 completed 100 updates.
+Process 10 completed 100 updates.
+Process 4 completed 100 updates.
+Process 9 completed 100 updates.
+Process 1 completed 100 updates.
+Process 6 completed 100 updates.
+Process 2 completed 100 updates.
+Process 7 completed 100 updates.
+Process 8 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   0.4099 seconds
+  Execution Time (CPU):   0.2284 seconds
+
+[Run 9/10] Running experiment with CLUSTERED index (MySQL)...
+Process 3 completed 100 updates.
+Process 6 completed 100 updates.
+Process 1 completed 100 updates.
+Process 7 completed 100 updates.
+Process 5 completed 100 updates.
+Process 9 completed 100 updates.
+Process 4 completed 100 updates.
+Process 2 completed 100 updates.
+Process 10 completed 100 updates.
+Process 8 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   0.3849 seconds
+  Execution Time (CPU):   0.2257 seconds
+
+[Run 10/10] Running experiment with CLUSTERED index (MySQL)...
+Process 10 completed 100 updates.
+Process 8 completed 100 updates.
+Process 4 completed 100 updates.
+Process 3 completed 100 updates.
+Process 2 completed 100 updates.
+Process 6 completed 100 updates.
+Process 1 completed 100 updates.
+Process 5 completed 100 updates.
+Process 7 completed 100 updates.
+Process 9 completed 100 updates.
+Experiment completed.
+  Response Time (Real):   0.3837 seconds
+  Execution Time (CPU):   0.2320 seconds

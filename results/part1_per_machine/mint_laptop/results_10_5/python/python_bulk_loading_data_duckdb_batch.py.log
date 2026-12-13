@@ -1,0 +1,246 @@
+=== Testing with BATCH_SIZE=1 ===
+Run #1 with batch size 1
+Real Time: 425.213863s
+Execution Time (CPU): 225.372865s
+Inserted Rows: 96343
+Run #2 with batch size 1
+Real Time: 330.272257s
+Execution Time (CPU): 203.458344s
+Inserted Rows: 96343
+Run #3 with batch size 1
+Real Time: 332.996338s
+Execution Time (CPU): 204.427564s
+Inserted Rows: 96343
+Run #4 with batch size 1
+Real Time: 337.769443s
+Execution Time (CPU): 206.590018s
+Inserted Rows: 96343
+Run #5 with batch size 1
+Real Time: 355.102095s
+Execution Time (CPU): 212.626102s
+Inserted Rows: 96343
+Run #6 with batch size 1
+Real Time: 335.444755s
+Execution Time (CPU): 205.276294s
+Inserted Rows: 96343
+Run #7 with batch size 1
+Real Time: 335.447213s
+Execution Time (CPU): 205.725376s
+Inserted Rows: 96343
+Run #8 with batch size 1
+Real Time: 336.440557s
+Execution Time (CPU): 206.150771s
+Inserted Rows: 96343
+Run #9 with batch size 1
+Real Time: 346.527487s
+Execution Time (CPU): 209.573805s
+Inserted Rows: 96343
+Run #10 with batch size 1
+Real Time: 350.745145s
+Execution Time (CPU): 207.741513s
+Inserted Rows: 96343
+=== Testing with BATCH_SIZE=100 ===
+Run #1 with batch size 100
+Real Time: 7.319751s
+Execution Time (CPU): 6.288376s
+Inserted Rows: 96343
+Run #2 with batch size 100
+Real Time: 7.448423s
+Execution Time (CPU): 6.44049s
+Inserted Rows: 96343
+Run #3 with batch size 100
+Real Time: 7.495432s
+Execution Time (CPU): 6.466174s
+Inserted Rows: 96343
+Run #4 with batch size 100
+Real Time: 7.549032s
+Execution Time (CPU): 6.542962s
+Inserted Rows: 96343
+Run #5 with batch size 100
+Real Time: 7.650342s
+Execution Time (CPU): 6.628668s
+Inserted Rows: 96343
+Run #6 with batch size 100
+Real Time: 7.478712s
+Execution Time (CPU): 6.498094s
+Inserted Rows: 96343
+Run #7 with batch size 100
+Real Time: 7.223318s
+Execution Time (CPU): 6.225063s
+Inserted Rows: 96343
+Run #8 with batch size 100
+Real Time: 7.255704s
+Execution Time (CPU): 6.257293s
+Inserted Rows: 96343
+Run #9 with batch size 100
+Real Time: 7.436512s
+Execution Time (CPU): 6.414313s
+Inserted Rows: 96343
+Run #10 with batch size 100
+Real Time: 7.780574s
+Execution Time (CPU): 6.765391s
+Inserted Rows: 96343
+=== Testing with BATCH_SIZE=1000 ===
+Run #1 with batch size 1000
+Real Time: 5.574107s
+Execution Time (CPU): 4.32873s
+Inserted Rows: 96343
+Run #2 with batch size 1000
+Real Time: 5.57783s
+Execution Time (CPU): 4.453319s
+Inserted Rows: 96343
+Run #3 with batch size 1000
+Real Time: 5.563157s
+Execution Time (CPU): 4.440404s
+Inserted Rows: 96343
+Run #4 with batch size 1000
+Real Time: 5.725024s
+Execution Time (CPU): 4.4359s
+Inserted Rows: 96343
+Run #5 with batch size 1000
+Real Time: 5.163167s
+Execution Time (CPU): 3.969448s
+Inserted Rows: 96343
+Run #6 with batch size 1000
+Real Time: 5.194983s
+Execution Time (CPU): 4.216131s
+Inserted Rows: 96343
+Run #7 with batch size 1000
+Real Time: 5.029197s
+Execution Time (CPU): 3.971265s
+Inserted Rows: 96343
+Run #8 with batch size 1000
+Real Time: 5.499504s
+Execution Time (CPU): 4.463544s
+Inserted Rows: 96343
+Run #9 with batch size 1000
+Real Time: 5.646372s
+Execution Time (CPU): 4.474436s
+Inserted Rows: 96343
+Run #10 with batch size 1000
+Real Time: 5.460576s
+Execution Time (CPU): 4.453539s
+Inserted Rows: 96343
+=== Testing with BATCH_SIZE=10000 ===
+Run #1 with batch size 10000
+Real Time: 0.57332s
+Execution Time (CPU): 0.498457s
+Inserted Rows: 96343
+Run #2 with batch size 10000
+Real Time: 0.565775s
+Execution Time (CPU): 0.504401s
+Inserted Rows: 96343
+Run #3 with batch size 10000
+Real Time: 0.558062s
+Execution Time (CPU): 0.506599s
+Inserted Rows: 96343
+Run #4 with batch size 10000
+Real Time: 0.583638s
+Execution Time (CPU): 0.507753s
+Inserted Rows: 96343
+Run #5 with batch size 10000
+Real Time: 0.555624s
+Execution Time (CPU): 0.460856s
+Inserted Rows: 96343
+Run #6 with batch size 10000
+Real Time: 0.599712s
+Execution Time (CPU): 0.523222s
+Inserted Rows: 96343
+Run #7 with batch size 10000
+Real Time: 0.577534s
+Execution Time (CPU): 0.524952s
+Inserted Rows: 96343
+Run #8 with batch size 10000
+Real Time: 0.563787s
+Execution Time (CPU): 0.478022s
+Inserted Rows: 96343
+Run #9 with batch size 10000
+Real Time: 0.555191s
+Execution Time (CPU): 0.467177s
+Inserted Rows: 96343
+Run #10 with batch size 10000
+Real Time: 0.564516s
+Execution Time (CPU): 0.4632s
+Inserted Rows: 96343
+=== Testing with BATCH_SIZE=50000 ===
+Run #1 with batch size 50000
+Real Time: 0.286604s
+Execution Time (CPU): 0.256245s
+Inserted Rows: 96343
+Run #2 with batch size 50000
+Real Time: 0.289629s
+Execution Time (CPU): 0.250495s
+Inserted Rows: 96343
+Run #3 with batch size 50000
+Real Time: 0.281949s
+Execution Time (CPU): 0.253409s
+Inserted Rows: 96343
+Run #4 with batch size 50000
+Real Time: 0.271377s
+Execution Time (CPU): 0.254452s
+Inserted Rows: 96343
+Run #5 with batch size 50000
+Real Time: 0.295199s
+Execution Time (CPU): 0.255725s
+Inserted Rows: 96343
+Run #6 with batch size 50000
+Real Time: 0.298273s
+Execution Time (CPU): 0.254688s
+Inserted Rows: 96343
+Run #7 with batch size 50000
+Real Time: 0.282004s
+Execution Time (CPU): 0.254875s
+Inserted Rows: 96343
+Run #8 with batch size 50000
+Real Time: 0.275536s
+Execution Time (CPU): 0.250886s
+Inserted Rows: 96343
+Run #9 with batch size 50000
+Real Time: 0.287762s
+Execution Time (CPU): 0.269342s
+Inserted Rows: 96343
+Run #10 with batch size 50000
+Real Time: 0.30596s
+Execution Time (CPU): 0.278425s
+Inserted Rows: 96343
+=== Testing with BATCH_SIZE=100000 ===
+Run #1 with batch size 100000
+Real Time: 0.220921s
+Execution Time (CPU): 0.246151s
+Inserted Rows: 96343
+Run #2 with batch size 100000
+Real Time: 0.210829s
+Execution Time (CPU): 0.228209s
+Inserted Rows: 96343
+Run #3 with batch size 100000
+Real Time: 0.213762s
+Execution Time (CPU): 0.225916s
+Inserted Rows: 96343
+Run #4 with batch size 100000
+Real Time: 0.221548s
+Execution Time (CPU): 0.229082s
+Inserted Rows: 96343
+Run #5 with batch size 100000
+Real Time: 0.199806s
+Execution Time (CPU): 0.208038s
+Inserted Rows: 96343
+Run #6 with batch size 100000
+Real Time: 0.209841s
+Execution Time (CPU): 0.224715s
+Inserted Rows: 96343
+Run #7 with batch size 100000
+Real Time: 0.230393s
+Execution Time (CPU): 0.228209s
+Inserted Rows: 96343
+Run #8 with batch size 100000
+Real Time: 0.196306s
+Execution Time (CPU): 0.202865s
+Inserted Rows: 96343
+Run #9 with batch size 100000
+Real Time: 0.205593s
+Execution Time (CPU): 0.218597s
+Inserted Rows: 96343
+Run #10 with batch size 100000
+Real Time: 0.217645s
+Execution Time (CPU): 0.228029s
+Inserted Rows: 96343

@@ -1,0 +1,34 @@
+dbms,label,iteration,execution_time,response_time
+postgres,Correlated Subquery,1,0.027000,4.926000
+postgres,Correlated Subquery,2,0.035000,4.819000
+postgres,Correlated Subquery,3,0.036000,5.680000
+postgres,Correlated Subquery,4,0.031000,4.898000
+postgres,Correlated Subquery,5,0.034000,4.867000
+postgres,Correlated Subquery,6,0.027000,5.168000
+postgres,Correlated Subquery,7,0.027000,4.845000
+postgres,Correlated Subquery,8,0.027000,4.799000
+postgres,Correlated Subquery,9,0.035000,4.867000
+postgres,Correlated Subquery,10,0.032000,4.920000
+postgres,Correlated Subquery,11,0.027000,4.832000
+postgres,Using Temporary Table,1,0.036000,0.044000
+postgres,Using Temporary Table,2,0.033000,0.041000
+postgres,Using Temporary Table,3,0.029000,0.037000
+postgres,Using Temporary Table,4,0.028000,0.036000
+postgres,Using Temporary Table,5,0.026000,0.034000
+postgres,Using Temporary Table,6,0.029000,0.037000
+postgres,Using Temporary Table,7,0.028000,0.035000
+postgres,Using Temporary Table,8,0.029000,0.035000
+postgres,Using Temporary Table,9,0.029000,0.039000
+postgres,Using Temporary Table,10,0.029000,0.037000
+postgres,Using Temporary Table,11,0.027000,0.034000
+postgres,Using WITH Clause,1,0.027000,0.035000
+postgres,Using WITH Clause,2,0.028000,0.036000
+postgres,Using WITH Clause,3,0.029000,0.040000
+postgres,Using WITH Clause,4,0.031000,0.041000
+postgres,Using WITH Clause,5,0.027000,0.035000
+postgres,Using WITH Clause,6,0.027000,0.037000
+postgres,Using WITH Clause,7,0.028000,0.036000
+postgres,Using WITH Clause,8,0.027000,0.034000
+postgres,Using WITH Clause,9,0.027000,0.035000
+postgres,Using WITH Clause,10,0.030000,0.038000
+postgres,Using WITH Clause,11,0.030000,0.038000

@@ -1,0 +1,56 @@
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/tpch_big
+Query File: Without Denormalization
+Execution Time      Response Time
+ran duckdb 1
+0.094000            0.090000
+ran duckdb 2
+0.090000            0.087000
+ran duckdb 3
+0.091000            0.088000
+ran duckdb 4
+0.091000            0.086000
+ran duckdb 5
+0.092000            0.088000
+ran duckdb 6
+0.091000            0.088000
+ran duckdb 7
+0.094000            0.090000
+ran duckdb 8
+0.097000            0.093000
+ran duckdb 9
+0.091000            0.087000
+ran duckdb 10
+0.099000            0.094000
+ran duckdb 11
+0.101000            0.096000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_big_denormalization.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/tpch_big
+Query File: With Denormalization
+Execution Time      Response Time
+ran duckdb 1
+0.092000            0.078000
+ran duckdb 2
+0.093000            0.078000
+ran duckdb 3
+0.087000            0.084000
+ran duckdb 4
+0.089000            0.085000
+ran duckdb 5
+0.097000            0.083000
+ran duckdb 6
+0.089000            0.085000
+ran duckdb 7
+0.091000            0.088000
+ran duckdb 8
+0.095000            0.092000
+ran duckdb 9
+0.089000            0.086000
+ran duckdb 10
+0.098000            0.095000
+ran duckdb 11
+0.097000            0.080000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_big_denormalization.csv

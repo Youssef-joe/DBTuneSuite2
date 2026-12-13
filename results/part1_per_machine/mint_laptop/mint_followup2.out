@@ -1,0 +1,12 @@
+HugePages_Total:      72
+=== 10^7: load PostgreSQL, MySQL, DuckDB (2026-12-13 07:53:49)
+  tpch_small.lineitem: postgres=96343
+  tpch_small.lineitem: mysql=96343
+  tpch_big.lineitem: postgres=6001215
+  tpch_big.lineitem: mysql=6001215
+  BULK_LINEITEM_SMALL=/home/youssef/dbt/mdata7/tpch_small/lineitem.tbl BULK_LINEITEM_BIG=/home/youssef/dbt/mdata7/tpch_big/lineitem.tbl DUCKDB_BULK_DB=/home/youssef/dbt/duckdb/bulk_lineitem
+=== 10^7: MySQL (2026-12-13 08:37:21)
+=== 10^7 done (2026-12-13 12:07:16)
+HugePages_Total:    1821
+=== ALL DONE (2026-12-13 12:08:12)
+FOLLOWUP2 DONE Sun Dec 13 12:08:12 PM EET 2026

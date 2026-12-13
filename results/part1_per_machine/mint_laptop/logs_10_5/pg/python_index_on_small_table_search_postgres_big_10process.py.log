@@ -1,0 +1,450 @@
+
+[Run 1/10] Running experiment with SCAN index (Postgres)...
+Process 1 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.2401 seconds
+  Execution Time (CPU):   0.0479 seconds
+
+[Run 2/10] Running experiment with SCAN index (Postgres)...
+Process 1 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.2369 seconds
+  Execution Time (CPU):   0.0485 seconds
+
+[Run 3/10] Running experiment with SCAN index (Postgres)...
+Process 7 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.2443 seconds
+  Execution Time (CPU):   0.0492 seconds
+
+[Run 4/10] Running experiment with SCAN index (Postgres)...
+Process 3 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.2430 seconds
+  Execution Time (CPU):   0.0484 seconds
+
+[Run 5/10] Running experiment with SCAN index (Postgres)...
+Process 3 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.2359 seconds
+  Execution Time (CPU):   0.0472 seconds
+
+[Run 6/10] Running experiment with SCAN index (Postgres)...
+Process 2 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.2493 seconds
+  Execution Time (CPU):   0.0499 seconds
+
+[Run 7/10] Running experiment with SCAN index (Postgres)...
+Process 3 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.2380 seconds
+  Execution Time (CPU):   0.0494 seconds
+
+[Run 8/10] Running experiment with SCAN index (Postgres)...
+Process 2 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.2463 seconds
+  Execution Time (CPU):   0.0498 seconds
+
+[Run 9/10] Running experiment with SCAN index (Postgres)...
+Process 2 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.2502 seconds
+  Execution Time (CPU):   0.0491 seconds
+
+[Run 10/10] Running experiment with SCAN index (Postgres)...
+Process 2 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.2483 seconds
+  Execution Time (CPU):   0.0483 seconds
+
+[Run 1/10] Running experiment with NONCLUSTERED index (Postgres)...
+Process 3 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.0336 seconds
+  Execution Time (CPU):   0.0344 seconds
+
+[Run 2/10] Running experiment with NONCLUSTERED index (Postgres)...
+Process 2 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.0336 seconds
+  Execution Time (CPU):   0.0352 seconds
+
+[Run 3/10] Running experiment with NONCLUSTERED index (Postgres)...
+Process 2 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.0366 seconds
+  Execution Time (CPU):   0.0372 seconds
+
+[Run 4/10] Running experiment with NONCLUSTERED index (Postgres)...
+Process 1 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.0391 seconds
+  Execution Time (CPU):   0.0402 seconds
+
+[Run 5/10] Running experiment with NONCLUSTERED index (Postgres)...
+Process 2 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.0361 seconds
+  Execution Time (CPU):   0.0372 seconds
+
+[Run 6/10] Running experiment with NONCLUSTERED index (Postgres)...
+Process 1 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.0365 seconds
+  Execution Time (CPU):   0.0359 seconds
+
+[Run 7/10] Running experiment with NONCLUSTERED index (Postgres)...
+Process 3 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.0346 seconds
+  Execution Time (CPU):   0.0365 seconds
+
+[Run 8/10] Running experiment with NONCLUSTERED index (Postgres)...
+Process 1 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.0352 seconds
+  Execution Time (CPU):   0.0376 seconds
+
+[Run 9/10] Running experiment with NONCLUSTERED index (Postgres)...
+Process 1 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.0380 seconds
+  Execution Time (CPU):   0.0415 seconds
+
+[Run 10/10] Running experiment with NONCLUSTERED index (Postgres)...
+Process 3 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.0367 seconds
+  Execution Time (CPU):   0.0364 seconds
+
+[Run 1/10] Running experiment with CLUSTERED index (Postgres)...
+Process 2 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.0370 seconds
+  Execution Time (CPU):   0.0370 seconds
+
+[Run 2/10] Running experiment with CLUSTERED index (Postgres)...
+Process 3 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.0346 seconds
+  Execution Time (CPU):   0.0375 seconds
+
+[Run 3/10] Running experiment with CLUSTERED index (Postgres)...
+Process 2 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.0372 seconds
+  Execution Time (CPU):   0.0378 seconds
+
+[Run 4/10] Running experiment with CLUSTERED index (Postgres)...
+Process 2 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.0344 seconds
+  Execution Time (CPU):   0.0369 seconds
+
+[Run 5/10] Running experiment with CLUSTERED index (Postgres)...
+Process 1 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.0377 seconds
+  Execution Time (CPU):   0.0396 seconds
+
+[Run 6/10] Running experiment with CLUSTERED index (Postgres)...
+Process 1 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.0344 seconds
+  Execution Time (CPU):   0.0376 seconds
+
+[Run 7/10] Running experiment with CLUSTERED index (Postgres)...
+Process 1 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.0372 seconds
+  Execution Time (CPU):   0.0373 seconds
+
+[Run 8/10] Running experiment with CLUSTERED index (Postgres)...
+Process 1 completed 100 SELECTs.
+Process 2 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.0369 seconds
+  Execution Time (CPU):   0.0419 seconds
+
+[Run 9/10] Running experiment with CLUSTERED index (Postgres)...
+Process 2 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.0388 seconds
+  Execution Time (CPU):   0.0418 seconds
+
+[Run 10/10] Running experiment with CLUSTERED index (Postgres)...
+Process 2 completed 100 SELECTs.
+Process 1 completed 100 SELECTs.
+Process 5 completed 100 SELECTs.
+Process 3 completed 100 SELECTs.
+Process 7 completed 100 SELECTs.
+Process 6 completed 100 SELECTs.
+Process 4 completed 100 SELECTs.
+Process 10 completed 100 SELECTs.
+Process 8 completed 100 SELECTs.
+Process 9 completed 100 SELECTs.
+Experiment completed.
+  Response Time (Real):   0.0361 seconds
+  Execution Time (CPU):   0.0372 seconds

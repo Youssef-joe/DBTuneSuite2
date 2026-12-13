@@ -1,0 +1,97 @@
+MYSQL QUERY STARTED
+mysql: [Warning] Using a password on the command line interface can be insecure.
+MYSQL QUERY DONE
+MYSQL QUERY STARTED
+MySQL database: employees_index
+Query File: ordered covering
+Execution Time      Response Time
+ran mysql 1
+0.011000            0.012000
+ran mysql 2
+0.011000            0.012000
+ran mysql 3
+0.011000            0.011000
+ran mysql 4
+0.008000            0.008000
+ran mysql 5
+0.010000            0.010000
+ran mysql 6
+0.011000            0.011000
+ran mysql 7
+0.011000            0.011000
+ran mysql 8
+0.011000            0.011000
+ran mysql 9
+0.010000            0.011000
+ran mysql 10
+0.010000            0.012000
+ran mysql 11
+0.011000            0.011000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_covering_index.csv
+MYSQL QUERY STARTED
+mysql: [Warning] Using a password on the command line interface can be insecure.
+MYSQL QUERY DONE
+MYSQL QUERY STARTED
+MySQL database: employees_index
+Query File: unordered covering
+Execution Time      Response Time
+ran mysql 1
+0.010000            0.056000
+ran mysql 2
+0.004000            0.034000
+ran mysql 3
+0.004000            0.033000
+ran mysql 4
+0.004000            0.034000
+ran mysql 5
+0.005000            0.034000
+ran mysql 6
+0.004000            0.033000
+ran mysql 7
+0.005000            0.034000
+ran mysql 8
+0.004000            0.034000
+ran mysql 9
+0.004000            0.033000
+ran mysql 10
+0.005000            0.033000
+ran mysql 11
+0.005000            0.034000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_covering_index.csv
+MYSQL QUERY STARTED
+mysql: [Warning] Using a password on the command line interface can be insecure.
+MYSQL QUERY DONE
+MYSQL QUERY STARTED
+MySQL database: employees_index
+Query File: non-clustered non-covering
+Execution Time      Response Time
+ran mysql 1
+0.011000            0.012000
+ran mysql 2
+0.010000            0.011000
+ran mysql 3
+0.009000            0.010000
+ran mysql 4
+0.010000            0.011000
+ran mysql 5
+0.011000            0.011000
+ran mysql 6
+0.009000            0.010000
+ran mysql 7
+0.010000            0.011000
+ran mysql 8
+0.010000            0.011000
+ran mysql 9
+0.010000            0.011000
+ran mysql 10
+0.007000            0.008000
+ran mysql 11
+0.007000            0.008000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_covering_index.csv
+MYSQL QUERY STARTED
+mysql: [Warning] Using a password on the command line interface can be insecure.
+MYSQL QUERY DONE
+MySQL covering index benchmark finished. Results saved to: /home/youssef/dbt/DBTuneSuite2-main/scripts/covering_index/../results/mysql_covering_index.csv

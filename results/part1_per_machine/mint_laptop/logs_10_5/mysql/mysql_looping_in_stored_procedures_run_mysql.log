@@ -1,0 +1,56 @@
+MYSQL QUERY STARTED
+MySQL database: tpch_big
+Query File: Without Loop
+Execution Time      Response Time
+ran mysql 1
+0.013000            0.061000
+ran mysql 2
+0.012000            0.059000
+ran mysql 3
+0.011000            0.059000
+ran mysql 4
+0.011000            0.060000
+ran mysql 5
+0.012000            0.059000
+ran mysql 6
+0.011000            0.059000
+ran mysql 7
+0.011000            0.060000
+ran mysql 8
+0.012000            0.060000
+ran mysql 9
+0.011000            0.059000
+ran mysql 10
+0.012000            0.059000
+ran mysql 11
+0.012000            0.059000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_big_looping.csv
+MYSQL QUERY STARTED
+MySQL database: tpch_big
+Query File: With Loop
+Execution Time      Response Time
+ran mysql 1
+0.017000            9.494000
+ran mysql 2
+0.018000            10.543000
+ran mysql 3
+0.017000            9.452000
+ran mysql 4
+0.018000            9.477000
+ran mysql 5
+0.017000            9.477000
+ran mysql 6
+0.016000            9.563000
+ran mysql 7
+0.017000            9.522000
+ran mysql 8
+0.017000            9.545000
+ran mysql 9
+0.017000            9.571000
+ran mysql 10
+0.017000            9.622000
+ran mysql 11
+0.017000            9.599000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_big_looping.csv

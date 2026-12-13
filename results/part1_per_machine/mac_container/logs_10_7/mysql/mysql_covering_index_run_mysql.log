@@ -1,0 +1,93 @@
+MYSQL QUERY STARTED
+MYSQL QUERY DONE
+MYSQL QUERY STARTED
+MySQL database: employees_index
+Query File: ordered covering
+Execution Time      Response Time
+ran mysql 1
+0.006000            0.017000
+ran mysql 2
+0.006000            0.007000
+ran mysql 3
+0.006000            0.007000
+ran mysql 4
+0.005000            0.007000
+ran mysql 5
+0.006000            0.008000
+ran mysql 6
+0.006000            0.007000
+ran mysql 7
+0.005000            0.006000
+ran mysql 8
+0.006000            0.007000
+ran mysql 9
+0.007000            0.008000
+ran mysql 10
+0.006000            0.007000
+ran mysql 11
+0.005000            0.007000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_covering_index.csv
+MYSQL QUERY STARTED
+MYSQL QUERY DONE
+MYSQL QUERY STARTED
+MySQL database: employees_index
+Query File: unordered covering
+Execution Time      Response Time
+ran mysql 1
+0.006000            5.377000
+ran mysql 2
+0.009000            4.480000
+ran mysql 3
+0.006000            4.346000
+ran mysql 4
+0.008000            4.200000
+ran mysql 5
+0.006000            4.343000
+ran mysql 6
+0.005000            4.192000
+ran mysql 7
+0.006000            4.249000
+ran mysql 8
+0.006000            4.314000
+ran mysql 9
+0.005000            4.513000
+ran mysql 10
+0.005000            4.261000
+ran mysql 11
+0.006000            4.467000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_covering_index.csv
+MYSQL QUERY STARTED
+MYSQL QUERY DONE
+MYSQL QUERY STARTED
+MySQL database: employees_index
+Query File: non-clustered non-covering
+Execution Time      Response Time
+ran mysql 1
+0.006000            0.017000
+ran mysql 2
+0.006000            0.007000
+ran mysql 3
+0.005000            0.006000
+ran mysql 4
+0.006000            0.008000
+ran mysql 5
+0.005000            0.007000
+ran mysql 6
+0.005000            0.007000
+ran mysql 7
+0.006000            0.007000
+ran mysql 8
+0.006000            0.007000
+ran mysql 9
+0.006000            0.007000
+ran mysql 10
+0.005000            0.007000
+ran mysql 11
+0.005000            0.007000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_covering_index.csv
+MYSQL QUERY STARTED
+MYSQL QUERY DONE
+MySQL covering index benchmark finished. Results saved to: /root/dbt/DBTuneSuite2/scripts/covering_index/../results/mysql_covering_index.csv

@@ -1,0 +1,45 @@
+dbms,label,iteration,execution_time,response_time
+postgres,SELECT * FROM account;,1,89.795000,93.354000
+postgres,SELECT * FROM account;,2,91.982000,95.209000
+postgres,SELECT * FROM account;,3,84.293000,86.306000
+postgres,SELECT * FROM account;,4,92.620000,94.531000
+postgres,SELECT * FROM account;,5,84.588000,86.556000
+postgres,SELECT * FROM account;,6,84.355000,86.239000
+postgres,SELECT * FROM account;,7,87.533000,89.326000
+postgres,SELECT * FROM account;,8,85.402000,87.278000
+postgres,SELECT * FROM account;,9,87.318000,89.127000
+postgres,SELECT * FROM account;,10,84.953000,86.782000
+postgres,SELECT * FROM account;,11,83.581000,85.397000
+postgres,SELECT id, balance FROM account;,1,0.691000,0.800000
+postgres,SELECT id, balance FROM account;,2,0.770000,0.868000
+postgres,SELECT id, balance FROM account;,3,0.777000,0.877000
+postgres,SELECT id, balance FROM account;,4,0.747000,0.848000
+postgres,SELECT id, balance FROM account;,5,0.756000,0.860000
+postgres,SELECT id, balance FROM account;,6,0.693000,0.807000
+postgres,SELECT id, balance FROM account;,7,0.766000,0.869000
+postgres,SELECT id, balance FROM account;,8,0.750000,0.864000
+postgres,SELECT id, balance FROM account;,9,0.693000,0.791000
+postgres,SELECT id, balance FROM account;,10,0.685000,0.799000
+postgres,SELECT id, balance FROM account;,11,0.771000,0.870000
+postgres,Select account1.id, balance, homeaddress from account1, account2 where account1.id = account2.id;,1,85.494000,135.388000
+postgres,Select account1.id, balance, homeaddress from account1, account2 where account1.id = account2.id;,2,92.690000,103.961000
+postgres,Select account1.id, balance, homeaddress from account1, account2 where account1.id = account2.id;,3,92.338000,96.065000
+postgres,Select account1.id, balance, homeaddress from account1, account2 where account1.id = account2.id;,4,91.987000,95.578000
+postgres,Select account1.id, balance, homeaddress from account1, account2 where account1.id = account2.id;,5,82.878000,86.607000
+postgres,Select account1.id, balance, homeaddress from account1, account2 where account1.id = account2.id;,6,83.718000,87.675000
+postgres,Select account1.id, balance, homeaddress from account1, account2 where account1.id = account2.id;,7,89.794000,93.406000
+postgres,Select account1.id, balance, homeaddress from account1, account2 where account1.id = account2.id;,8,92.192000,95.954000
+postgres,Select account1.id, balance, homeaddress from account1, account2 where account1.id = account2.id;,9,92.189000,95.689000
+postgres,Select account1.id, balance, homeaddress from account1, account2 where account1.id = account2.id;,10,82.885000,86.526000
+postgres,Select account1.id, balance, homeaddress from account1, account2 where account1.id = account2.id;,11,84.872000,88.767000
+postgres,SELECT id, balance FROM account1;,1,0.754000,0.855000
+postgres,SELECT id, balance FROM account1;,2,0.698000,0.794000
+postgres,SELECT id, balance FROM account1;,3,0.751000,0.838000
+postgres,SELECT id, balance FROM account1;,4,0.751000,0.845000
+postgres,SELECT id, balance FROM account1;,5,0.779000,0.875000
+postgres,SELECT id, balance FROM account1;,6,0.779000,0.871000
+postgres,SELECT id, balance FROM account1;,7,0.698000,0.789000
+postgres,SELECT id, balance FROM account1;,8,0.769000,0.859000
+postgres,SELECT id, balance FROM account1;,9,0.748000,0.848000
+postgres,SELECT id, balance FROM account1;,10,0.684000,0.778000
+postgres,SELECT id, balance FROM account1;,11,0.753000,0.843000

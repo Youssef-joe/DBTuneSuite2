@@ -1,0 +1,45 @@
+dbms,label,iteration,execution_time,response_time
+caracal,Correlated,1,6.729674,6.733595
+caracal,Correlated,2,6.774832,6.779084
+caracal,Correlated,3,6.532855,6.541457
+caracal,Correlated,4,6.453232,6.457454
+caracal,Correlated,5,6.468545,6.470547
+caracal,Correlated,6,6.520368,6.520903
+caracal,Correlated,7,6.757382,6.758270
+caracal,Correlated,8,6.890949,6.892593
+caracal,Correlated,9,6.573701,6.575111
+caracal,Correlated,10,6.512624,6.523420
+caracal,Correlated,11,6.687004,6.690686
+caracal,Join with derived table,1,0.008122,0.007749
+caracal,Join with derived table,2,0.006056,0.006364
+caracal,Join with derived table,3,0.006018,0.005513
+caracal,Join with derived table,4,0.004729,0.005364
+caracal,Join with derived table,5,0.005114,0.005304
+caracal,Join with derived table,6,0.006286,0.005595
+caracal,Join with derived table,7,0.005614,0.005429
+caracal,Join with derived table,8,0.005061,0.005270
+caracal,Join with derived table,9,0.005928,0.005888
+caracal,Join with derived table,10,0.006211,0.006073
+caracal,Join with derived table,11,0.005902,0.005522
+caracal_native,Join with derived table,1,0.000000,0.000762
+caracal_native,Join with derived table,2,0.000921,0.000776
+caracal_native,Join with derived table,3,0.000000,0.000782
+caracal_native,Join with derived table,4,0.002107,0.000966
+caracal_native,Join with derived table,5,0.000977,0.000769
+caracal_native,Join with derived table,6,0.000000,0.000754
+caracal_native,Join with derived table,7,0.000000,0.000884
+caracal_native,Join with derived table,8,0.001430,0.000781
+caracal_native,Join with derived table,9,0.000798,0.000769
+caracal_native,Join with derived table,10,0.000959,0.000784
+caracal_native,Join with derived table,11,0.000908,0.000942
+caracal,WITH clause,1,0.005184,0.005993
+caracal,WITH clause,2,0.005895,0.005430
+caracal,WITH clause,3,0.004990,0.005525
+caracal,WITH clause,4,0.005889,0.005352
+caracal,WITH clause,5,0.004928,0.005352
+caracal,WITH clause,6,0.005997,0.005680
+caracal,WITH clause,7,0.005102,0.005491
+caracal,WITH clause,8,0.004918,0.005220
+caracal,WITH clause,9,0.006231,0.005487
+caracal,WITH clause,10,0.005813,0.005622
+caracal,WITH clause,11,0.004977,0.005555

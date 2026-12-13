@@ -1,0 +1,283 @@
+mysql: [Warning] Using a password on the command line interface can be insecure.
+Using thresholds (big, MySQL) as percentages: 1,5,10,20,40
+MYSQL QUERY STARTED
+MySQL database: employees_index
+Query File: non-clustered_1pct
+Execution Time      Response Time
+ran mysql 1
+0.045000            0.379000
+ran mysql 2
+0.043000            0.381000
+ran mysql 3
+0.043000            0.360000
+ran mysql 4
+0.044000            0.396000
+ran mysql 5
+0.042000            0.364000
+ran mysql 6
+0.044000            0.391000
+ran mysql 7
+0.042000            0.476000
+ran mysql 8
+0.044000            0.548000
+ran mysql 9
+0.045000            0.319000
+ran mysql 10
+0.044000            0.223000
+ran mysql 11
+0.045000            0.213000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_big_fraction_scan_win_range.csv
+MYSQL QUERY STARTED
+MySQL database: employees_index
+Query File: noindex_1pct
+Execution Time      Response Time
+ran mysql 1
+0.044000            4.079000
+ran mysql 2
+0.045000            3.954000
+ran mysql 3
+0.050000            4.470000
+ran mysql 4
+0.045000            4.407000
+ran mysql 5
+0.049000            4.153000
+ran mysql 6
+0.045000            4.128000
+ran mysql 7
+0.044000            4.179000
+ran mysql 8
+0.050000            3.910000
+ran mysql 9
+0.046000            4.282000
+ran mysql 10
+0.043000            4.366000
+ran mysql 11
+0.047000            4.198000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_big_fraction_scan_win_range.csv
+MYSQL QUERY STARTED
+MySQL database: employees_index
+Query File: non-clustered_5pct
+Execution Time      Response Time
+ran mysql 1
+0.214000            1.273000
+ran mysql 2
+0.205000            1.060000
+ran mysql 3
+0.212000            1.095000
+ran mysql 4
+0.213000            1.050000
+ran mysql 5
+0.212000            1.096000
+ran mysql 6
+0.203000            1.046000
+ran mysql 7
+0.207000            1.082000
+ran mysql 8
+0.197000            1.022000
+ran mysql 9
+0.213000            1.005000
+ran mysql 10
+0.202000            1.039000
+ran mysql 11
+0.208000            0.979000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_big_fraction_scan_win_range.csv
+MYSQL QUERY STARTED
+MySQL database: employees_index
+Query File: noindex_5pct
+Execution Time      Response Time
+ran mysql 1
+0.204000            4.168000
+ran mysql 2
+0.205000            4.094000
+ran mysql 3
+0.214000            4.322000
+ran mysql 4
+0.213000            4.106000
+ran mysql 5
+0.199000            4.369000
+ran mysql 6
+0.219000            4.122000
+ran mysql 7
+0.211000            4.381000
+ran mysql 8
+0.215000            4.081000
+ran mysql 9
+0.205000            4.126000
+ran mysql 10
+0.212000            4.123000
+ran mysql 11
+0.196000            4.089000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_big_fraction_scan_win_range.csv
+MYSQL QUERY STARTED
+MySQL database: employees_index
+Query File: non-clustered_10pct
+Execution Time      Response Time
+ran mysql 1
+0.406000            4.296000
+ran mysql 2
+0.404000            4.867000
+ran mysql 3
+0.404000            4.245000
+ran mysql 4
+0.406000            4.782000
+ran mysql 5
+0.417000            4.318000
+ran mysql 6
+0.395000            4.607000
+ran mysql 7
+0.393000            4.291000
+ran mysql 8
+0.413000            4.611000
+ran mysql 9
+0.395000            4.523000
+ran mysql 10
+0.465000            4.719000
+ran mysql 11
+0.404000            4.696000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_big_fraction_scan_win_range.csv
+MYSQL QUERY STARTED
+MySQL database: employees_index
+Query File: noindex_10pct
+Execution Time      Response Time
+ran mysql 1
+0.411000            4.598000
+ran mysql 2
+0.404000            4.277000
+ran mysql 3
+0.381000            4.551000
+ran mysql 4
+0.409000            4.344000
+ran mysql 5
+0.392000            4.296000
+ran mysql 6
+0.400000            4.766000
+ran mysql 7
+0.387000            4.326000
+ran mysql 8
+0.409000            4.770000
+ran mysql 9
+0.376000            4.242000
+ran mysql 10
+0.386000            4.713000
+ran mysql 11
+0.391000            4.589000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_big_fraction_scan_win_range.csv
+MYSQL QUERY STARTED
+MySQL database: employees_index
+Query File: non-clustered_20pct
+Execution Time      Response Time
+ran mysql 1
+0.869000            5.305000
+ran mysql 2
+0.795000            4.995000
+ran mysql 3
+0.838000            5.259000
+ran mysql 4
+0.794000            5.036000
+ran mysql 5
+0.807000            5.236000
+ran mysql 6
+0.862000            5.075000
+ran mysql 7
+0.803000            5.065000
+ran mysql 8
+0.778000            5.001000
+ran mysql 9
+0.785000            5.193000
+ran mysql 10
+0.833000            5.000000
+ran mysql 11
+0.852000            4.893000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_big_fraction_scan_win_range.csv
+MYSQL QUERY STARTED
+MySQL database: employees_index
+Query File: noindex_20pct
+Execution Time      Response Time
+ran mysql 1
+0.786000            4.832000
+ran mysql 2
+0.834000            5.004000
+ran mysql 3
+0.780000            4.723000
+ran mysql 4
+0.804000            5.037000
+ran mysql 5
+0.781000            4.829000
+ran mysql 6
+0.766000            4.694000
+ran mysql 7
+0.853000            4.803000
+ran mysql 8
+0.858000            5.174000
+ran mysql 9
+0.818000            4.818000
+ran mysql 10
+0.798000            5.098000
+ran mysql 11
+0.818000            5.205000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_big_fraction_scan_win_range.csv
+MYSQL QUERY STARTED
+MySQL database: employees_index
+Query File: non-clustered_40pct
+Execution Time      Response Time
+ran mysql 1
+1.695000            5.848000
+ran mysql 2
+1.623000            6.181000
+ran mysql 3
+1.613000            6.117000
+ran mysql 4
+1.622000            6.124000
+ran mysql 5
+1.614000            6.141000
+ran mysql 6
+1.593000            5.977000
+ran mysql 7
+1.642000            6.135000
+ran mysql 8
+1.714000            6.096000
+ran mysql 9
+1.631000            6.116000
+ran mysql 10
+1.588000            5.919000
+ran mysql 11
+1.584000            5.934000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_big_fraction_scan_win_range.csv
+MYSQL QUERY STARTED
+MySQL database: employees_index
+Query File: noindex_40pct
+Execution Time      Response Time
+ran mysql 1
+1.773000            6.264000
+ran mysql 2
+1.715000            6.065000
+ran mysql 3
+1.719000            6.119000
+ran mysql 4
+1.605000            6.048000
+ran mysql 5
+1.717000            6.068000
+ran mysql 6
+1.677000            5.679000
+ran mysql 7
+1.596000            5.966000
+ran mysql 8
+1.687000            5.726000
+ran mysql 9
+1.615000            6.198000
+ran mysql 10
+1.588000            6.027000
+ran mysql 11
+1.763000            6.038000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_big_fraction_scan_win_range.csv
+MySQL fraction-scan window (big, range) benchmark finished. Results saved to: /home/youssef/dbt/DBTuneSuite2-main/scripts/fraction_scan_win/range/../../results/mysql_big_fraction_scan_win_range.csv

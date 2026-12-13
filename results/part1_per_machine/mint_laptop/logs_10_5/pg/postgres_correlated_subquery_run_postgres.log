@@ -1,0 +1,84 @@
+POSTGRES QUERY STARTED
+PostgreSQL database: student_techdept_small
+Query File: Correlated Subquery
+Execution Time      Response Time
+ran postgres 1
+0.027000            5.202000
+ran postgres 2
+0.025000            5.121000
+ran postgres 3
+0.025000            5.118000
+ran postgres 4
+0.025000            5.060000
+ran postgres 5
+0.025000            5.048000
+ran postgres 6
+0.025000            5.052000
+ran postgres 7
+0.025000            5.045000
+ran postgres 8
+0.025000            4.480000
+ran postgres 9
+0.024000            4.477000
+ran postgres 10
+0.025000            4.487000
+ran postgres 11
+0.024000            5.023000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_small_correlated_subquery.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: student_techdept_small
+Query File: Using Temporary Table
+Execution Time      Response Time
+ran postgres 1
+0.027000            0.034000
+ran postgres 2
+0.024000            0.031000
+ran postgres 3
+0.024000            0.031000
+ran postgres 4
+0.024000            0.031000
+ran postgres 5
+0.026000            0.032000
+ran postgres 6
+0.027000            0.034000
+ran postgres 7
+0.026000            0.033000
+ran postgres 8
+0.026000            0.033000
+ran postgres 9
+0.025000            0.032000
+ran postgres 10
+0.024000            0.031000
+ran postgres 11
+0.026000            0.033000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_small_correlated_subquery.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: student_techdept_small
+Query File: Using WITH Clause
+Execution Time      Response Time
+ran postgres 1
+0.024000            0.031000
+ran postgres 2
+0.027000            0.034000
+ran postgres 3
+0.024000            0.031000
+ran postgres 4
+0.026000            0.033000
+ran postgres 5
+0.025000            0.032000
+ran postgres 6
+0.024000            0.031000
+ran postgres 7
+0.025000            0.031000
+ran postgres 8
+0.024000            0.031000
+ran postgres 9
+0.026000            0.032000
+ran postgres 10
+0.024000            0.031000
+ran postgres 11
+0.024000            0.031000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_small_correlated_subquery.csv

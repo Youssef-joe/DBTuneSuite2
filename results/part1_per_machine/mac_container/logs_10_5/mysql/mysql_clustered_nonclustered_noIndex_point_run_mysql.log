@@ -1,0 +1,85 @@
+MYSQL QUERY STARTED
+MySQL database: employees
+Query File: clustered
+Execution Time      Response Time
+ran mysql 1
+0.006000            0.009000
+ran mysql 2
+0.005000            0.007000
+ran mysql 3
+0.006000            0.007000
+ran mysql 4
+0.006000            0.006000
+ran mysql 5
+0.006000            0.006000
+ran mysql 6
+0.007000            0.007000
+ran mysql 7
+0.006000            0.008000
+ran mysql 8
+0.006000            0.007000
+ran mysql 9
+0.005000            0.006000
+ran mysql 10
+0.005000            0.006000
+ran mysql 11
+0.006000            0.007000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_clustered_nonclustered_noindex_point.csv
+MYSQL QUERY STARTED
+MySQL database: employees
+Query File: non-clustered
+Execution Time      Response Time
+ran mysql 1
+0.007000            0.009000
+ran mysql 2
+0.006000            0.007000
+ran mysql 3
+0.006000            0.007000
+ran mysql 4
+0.006000            0.023000
+ran mysql 5
+0.005000            0.007000
+ran mysql 6
+0.006000            0.007000
+ran mysql 7
+0.006000            0.007000
+ran mysql 8
+0.006000            0.008000
+ran mysql 9
+0.006000            0.007000
+ran mysql 10
+0.005000            0.007000
+ran mysql 11
+0.006000            0.007000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_clustered_nonclustered_noindex_point.csv
+MYSQL QUERY STARTED
+MySQL database: employees
+Query File: noindex
+Execution Time      Response Time
+ran mysql 1
+0.006000            0.115000
+ran mysql 2
+0.006000            0.039000
+ran mysql 3
+0.006000            0.041000
+ran mysql 4
+0.007000            0.046000
+ran mysql 5
+0.006000            0.038000
+ran mysql 6
+0.007000            0.039000
+ran mysql 7
+0.008000            0.043000
+ran mysql 8
+0.006000            0.039000
+ran mysql 9
+0.006000            0.038000
+ran mysql 10
+0.007000            0.039000
+ran mysql 11
+0.006000            0.048000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_clustered_nonclustered_noindex_point.csv
+MySQL clustered/non-clustered/noindex (point) benchmark finished. Results saved to: /root/dbt/DBTuneSuite2/scripts/clustered_nonclustered_noIndex/point/../../results/mysql_clustered_nonclustered_noindex_point.csv

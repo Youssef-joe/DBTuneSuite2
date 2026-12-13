@@ -1,0 +1,59 @@
+MYSQL QUERY STARTED
+MySQL database: tpch_big
+Query File: Without Denormalization
+Execution Time      Response Time
+ran mysql 1
+0.036000            0.301000
+ran mysql 2
+0.035000            0.295000
+ran mysql 3
+0.033000            0.293000
+ran mysql 4
+0.033000            0.283000
+ran mysql 5
+0.035000            0.282000
+ran mysql 6
+0.033000            0.282000
+ran mysql 7
+0.036000            0.312000
+ran mysql 8
+0.033000            0.277000
+ran mysql 9
+0.036000            0.281000
+ran mysql 10
+0.034000            0.281000
+ran mysql 11
+0.035000            0.281000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_big_denormalization.csv
+MYSQL QUERY STARTED
+mysql: [Warning] Using a password on the command line interface can be insecure.
+MYSQL QUERY DONE
+MYSQL QUERY STARTED
+MySQL database: tpch_big
+Query File: With Denormalization
+Execution Time      Response Time
+ran mysql 1
+0.038000            0.113000
+ran mysql 2
+0.035000            0.108000
+ran mysql 3
+0.033000            0.098000
+ran mysql 4
+0.036000            0.102000
+ran mysql 5
+0.036000            0.102000
+ran mysql 6
+0.036000            0.103000
+ran mysql 7
+0.036000            0.103000
+ran mysql 8
+0.037000            0.103000
+ran mysql 9
+0.042000            0.108000
+ran mysql 10
+0.034000            0.100000
+ran mysql 11
+0.033000            0.101000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_big_denormalization.csv

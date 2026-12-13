@@ -1,0 +1,104 @@
+===== NO INDEX BENCHMARK =====
+POSTGRES QUERY STARTED
+PostgreSQL database: employees_index
+Query File: no_index
+Execution Time      Response Time
+ran postgres 1
+0.250000            0.338000
+ran postgres 2
+0.262000            0.312000
+ran postgres 3
+0.257000            0.306000
+ran postgres 4
+0.252000            0.306000
+ran postgres 5
+0.249000            0.300000
+ran postgres 6
+0.245000            0.299000
+ran postgres 7
+0.242000            0.294000
+ran postgres 8
+0.248000            0.296000
+ran postgres 9
+0.255000            0.309000
+ran postgres 10
+0.257000            0.312000
+ran postgres 11
+0.246000            0.301000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_big_hash_vs_btree_range.csv
+===== HASH INDEX BENCHMARK =====
+PG QUERY STARTED
+CREATE INDEX
+103.726 0.022 0.007
+PG QUERY DONE
+POSTGRES QUERY STARTED
+PostgreSQL database: employees_index
+Query File: hash_index
+Execution Time      Response Time
+ran postgres 1
+0.247000            7.537000
+ran postgres 2
+0.240000            0.924000
+ran postgres 3
+0.240000            0.820000
+ran postgres 4
+0.264000            0.910000
+ran postgres 5
+0.247000            0.833000
+ran postgres 6
+0.240000            0.824000
+ran postgres 7
+0.236000            0.803000
+ran postgres 8
+0.260000            0.852000
+ran postgres 9
+0.239000            0.804000
+ran postgres 10
+0.239000            0.841000
+ran postgres 11
+0.246000            0.839000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_big_hash_vs_btree_range.csv
+PG QUERY STARTED
+DROP INDEX
+0.070 0.022 0.005
+PG QUERY DONE
+===== BTREE INDEX BENCHMARK =====
+PG QUERY STARTED
+CREATE INDEX
+24.141 0.024 0.005
+PG QUERY DONE
+POSTGRES QUERY STARTED
+PostgreSQL database: employees_index
+Query File: btree_index
+Execution Time      Response Time
+ran postgres 1
+0.242000            0.353000
+ran postgres 2
+0.256000            0.328000
+ran postgres 3
+0.298000            0.374000
+ran postgres 4
+0.246000            0.320000
+ran postgres 5
+0.244000            0.318000
+ran postgres 6
+0.255000            0.329000
+ran postgres 7
+0.252000            0.326000
+ran postgres 8
+0.245000            0.320000
+ran postgres 9
+0.280000            0.354000
+ran postgres 10
+0.234000            0.302000
+ran postgres 11
+0.248000            0.321000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_big_hash_vs_btree_range.csv
+PG QUERY STARTED
+DROP INDEX
+0.063 0.024 0.006
+PG QUERY DONE
+Benchmark finished. Results saved to: /root/dbt/DBTuneSuite2/scripts/hash_vs_btree_range/../results/postgres_big_hash_vs_btree_range.csv

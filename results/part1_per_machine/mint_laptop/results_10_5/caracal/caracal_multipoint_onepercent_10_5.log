@@ -1,0 +1,78 @@
+Found module logging(required): Logging
+Found module allocator: Memory Allocator
+Found module coroutine(required): Coroutine Thread Pool
+Found module node-server: Server for a database node
+Found module config(required): Configuration and monitoring interface for the controller WebUI
+Found module tpcc: TPC-C
+Found module ycsb: YCSB (range-partitioned multi-node extension)
+Found module dbtune: DBTuneSuite 2: first paper's tables and SELECT queries through SQLite over Caracal storage
+
+
+Loading logging module...
+Loading coroutine module...
+Loading config module...
+Console Client connecting to controller 127.0.0.1 on port 3148
+[00:12:50.149 thr-268685] Limit number of node to 1
+[00:12:50.153 thr-268685] Starting node server with id 1
+Loading dbtune module...
+Loading node-server module...
+Loading allocator module...
+Initialized 47 metaslabs on numa node 0, memsz = 3221225472 bytes
+chunk_size 32 nr_buffer 0
+chunk_size 128 nr_buffer 0
+chunk_size 64 nr_buffer 0
+[00:12:50.326 thr-268707] 0x4e1090 per_core pool capacity 32768, element size 40
+chunk_size 256 nr_buffer 0
+[00:12:50.328 thr-268709] Allocating EpochMemory
+chunk_size 512 nr_buffer 0
+chunk_size 1024 nr_buffer 0
+chunk_size 2048 nr_buffer 0
+chunk_size 4096 nr_buffer 0
+chunk_size 8192 nr_buffer 0
+chunk_size 16384 nr_buffer 0
+chunk_size 32768 nr_buffer 0
+chunk_size 65536 nr_buffer 0
+chunk_size 131072 nr_buffer 0
+chunk_size 262144 nr_buffer 0
+chunk_size 524288 nr_buffer 0
+chunk_size 1048576 nr_buffer 0
+chunk_size 2097152 nr_buffer 0
+chunk_size 4194304 nr_buffer 0
+chunk_size 8388608 nr_buffer 0
+chunk_size 16777216 nr_buffer 0
+General memory statistics:
+   generic: 3072 MB
+   epoch queue item: 69 MB
+   epoch queue promise: 4 MB
+   txn input and state: 24 MB
+   promise: 1088 MB
+   epoch: 128 MB
+Pool usage statistics:
+    ^pool:contention manager: 0/0 MB used (max 0 MB)
+    ^pool:row entity: 0/64 MB used (max 0 MB)
+    ^pool:vhandle: 0/384 MB used (max 0 MB)
+    ^pool:region: 0/0 MB used (max 0 MB)
+    coroutine: 0/504 MB used (max 2 MB)
+[00:12:50.423 thr-268685] Memory allocated: 5337MB in total
+[00:12:50.501 thr-268688] dbtune: loaded sw_onepercent (100000 rows) in 0.1 s
+[00:12:50.505 thr-268688] dbtune: key_1pct_v1: 1000 rows in the last statement
+[00:12:50.508 thr-268688] dbtune: key_1pct_v1: native 1000 rows (same), SQL 1000 rows
+[00:12:50.544 thr-268688] dbtune: noindex_1pct_v1: 1000 rows in the last statement
+[00:12:50.562 thr-268688] dbtune: noindex_1pct_v1: native 1000 rows (same), SQL 1000 rows
+[00:12:50.566 thr-268688] dbtune: key_1pct_v2: 1000 rows in the last statement
+[00:12:50.570 thr-268688] dbtune: key_1pct_v2: native 1000 rows (same), SQL 1000 rows
+[00:12:50.606 thr-268688] dbtune: noindex_1pct_v2: 1000 rows in the last statement
+[00:12:50.624 thr-268688] dbtune: noindex_1pct_v2: native 1000 rows (same), SQL 1000 rows
+[00:12:50.628 thr-268688] dbtune: key_1pct_v3: 1000 rows in the last statement
+[00:12:50.632 thr-268688] dbtune: key_1pct_v3: native 1000 rows (same), SQL 1000 rows
+[00:12:50.669 thr-268688] dbtune: noindex_1pct_v3: 1000 rows in the last statement
+[00:12:50.687 thr-268688] dbtune: noindex_1pct_v3: native 1000 rows (same), SQL 1000 rows
+[00:12:50.691 thr-268688] dbtune: key_1pct_v4: 1000 rows in the last statement
+[00:12:50.695 thr-268688] dbtune: key_1pct_v4: native 1000 rows (same), SQL 1000 rows
+[00:12:50.733 thr-268688] dbtune: noindex_1pct_v4: 1000 rows in the last statement
+[00:12:50.751 thr-268688] dbtune: noindex_1pct_v4: native 1000 rows (same), SQL 1000 rows
+[00:12:50.755 thr-268688] dbtune: key_1pct_v5: 1000 rows in the last statement
+[00:12:50.759 thr-268688] dbtune: key_1pct_v5: native 1000 rows (same), SQL 1000 rows
+[00:12:50.797 thr-268688] dbtune: noindex_1pct_v5: 1000 rows in the last statement
+[00:12:50.815 thr-268688] dbtune: noindex_1pct_v5: native 1000 rows (same), SQL 1000 rows
+[00:12:50.823 thr-268685] dbtune: done

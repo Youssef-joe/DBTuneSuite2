@@ -1,0 +1,150 @@
+clustered: loadSsnum in 3.0 s
+    point_sorted: 1 rows
+    point_grouped: 1 rows
+    point_noindex: 1 rows
+    range_sorted: 1001 rows
+    range_noindex: 1001 rows
+    point_sorted                   0.0000 s
+    point_grouped                  0.0000 s
+    point_noindex                  0.0021 s
+    range_sorted                   0.0001 s
+    range_noindex                  0.0031 s
+scanrange: loadEmployee in 1.6 s
+    sorted_1pct: 99900 rows
+    noindex_1pct: 99900 rows
+    sorted_5pct: 499900 rows
+    noindex_5pct: 499900 rows
+    sorted_10pct: 999900 rows
+    noindex_10pct: 999900 rows
+    sorted_20pct: 1999900 rows
+    noindex_20pct: 1999900 rows
+    sorted_40pct: 3999900 rows
+    noindex_40pct: 3999900 rows
+    sorted_1pct                    0.0158 s
+    noindex_1pct                   0.0233 s
+    sorted_5pct                    0.0766 s
+    noindex_5pct                   0.0502 s
+    sorted_10pct                   0.1531 s
+    noindex_10pct                  0.0758 s
+    sorted_20pct                   0.3026 s
+    noindex_20pct                  0.1428 s
+    sorted_40pct                   0.6056 s
+    noindex_40pct                  0.2807 s
+multipoint: loadScanwin in 0.7 s
+    grouped_1pct_v1: 100000 rows
+    noindex_1pct_v1: 100000 rows
+    grouped_1pct_v2: 100000 rows
+    noindex_1pct_v2: 100000 rows
+    grouped_1pct_v3: 100000 rows
+    noindex_1pct_v3: 100000 rows
+    grouped_1pct_v4: 100000 rows
+    noindex_1pct_v4: 100000 rows
+    grouped_1pct_v5: 100000 rows
+    noindex_1pct_v5: 100000 rows
+    grouped_5pct_v1: 500000 rows
+    noindex_5pct_v1: 500000 rows
+    grouped_5pct_v2: 500000 rows
+    noindex_5pct_v2: 500000 rows
+    grouped_5pct_v3: 500000 rows
+    noindex_5pct_v3: 500000 rows
+    grouped_5pct_v4: 500000 rows
+    noindex_5pct_v4: 500000 rows
+    grouped_5pct_v5: 500000 rows
+    noindex_5pct_v5: 500000 rows
+    grouped_10pct_v1: 1000000 rows
+    noindex_10pct_v1: 1000000 rows
+    grouped_10pct_v2: 1000000 rows
+    noindex_10pct_v2: 1000000 rows
+    grouped_10pct_v3: 1000000 rows
+    noindex_10pct_v3: 1000000 rows
+    grouped_10pct_v4: 1000000 rows
+    noindex_10pct_v4: 1000000 rows
+    grouped_10pct_v5: 1000000 rows
+    noindex_10pct_v5: 1000000 rows
+    grouped_20pct_v1: 2000000 rows
+    noindex_20pct_v1: 2000000 rows
+    grouped_20pct_v2: 2000000 rows
+    noindex_20pct_v2: 2000000 rows
+    grouped_20pct_v3: 2000000 rows
+    noindex_20pct_v3: 2000000 rows
+    grouped_20pct_v4: 2000000 rows
+    noindex_20pct_v4: 2000000 rows
+    grouped_20pct_v5: 2000000 rows
+    noindex_20pct_v5: 2000000 rows
+    grouped_1pct_v1                0.0030 s
+    noindex_1pct_v1                0.0044 s
+    grouped_1pct_v2                0.0032 s
+    noindex_1pct_v2                0.0043 s
+    grouped_1pct_v3                0.0032 s
+    noindex_1pct_v3                0.0043 s
+    grouped_1pct_v4                0.0032 s
+    noindex_1pct_v4                0.0043 s
+    grouped_1pct_v5                0.0031 s
+    noindex_1pct_v5                0.0043 s
+    grouped_5pct_v1                0.0138 s
+    noindex_5pct_v1                0.0233 s
+    grouped_5pct_v2                0.0220 s
+    noindex_5pct_v2                0.0234 s
+    grouped_5pct_v3                0.0219 s
+    noindex_5pct_v3                0.0235 s
+    grouped_5pct_v4                0.0220 s
+    noindex_5pct_v4                0.0234 s
+    grouped_5pct_v5                0.0220 s
+    noindex_5pct_v5                0.0235 s
+    grouped_10pct_v1               0.0408 s
+    noindex_10pct_v1               0.0431 s
+    grouped_10pct_v2               0.0411 s
+    noindex_10pct_v2               0.0432 s
+    grouped_10pct_v3               0.0412 s
+    noindex_10pct_v3               0.0433 s
+    grouped_10pct_v4               0.0412 s
+    noindex_10pct_v4               0.0440 s
+    grouped_10pct_v5               0.0444 s
+    noindex_10pct_v5               0.0459 s
+    grouped_20pct_v1               0.0874 s
+    noindex_20pct_v1               0.0903 s
+    grouped_20pct_v2               0.0880 s
+    noindex_20pct_v2               0.0904 s
+    grouped_20pct_v3               0.0879 s
+    noindex_20pct_v3               0.0906 s
+    grouped_20pct_v4               0.0883 s
+    noindex_20pct_v4               0.0914 s
+    grouped_20pct_v5               0.0887 s
+    noindex_20pct_v5               0.0912 s
+retrieve: loadLineitem in 4.5 s
+    All Columns: 6001215 rows
+    Needed Columns: 6001215 rows
+    All Columns                    1.3972 s
+    Needed Columns                 0.1278 s
+denorm: loadTpchSmall in 0.0 s
+denorm: loadLineitem in 3.3 s
+denorm: makeDenormalized in 0.0 s
+    Normalized: 1191757 rows
+    Denormalized: 1191757 rows
+    Normalized                     0.3312 s
+    Denormalized                   0.3136 s
+distinct: loadStudentTechdept in 0.0 s
+    With DISTINCT: 10000 rows
+    Without DISTINCT: 10000 rows
+    With DISTINCT                  0.0002 s
+    Without DISTINCT               0.0001 s
+correlated: loadStudentTechdept in 0.0 s
+    per-group max (update by): 100 rows
+    Join with derived table: 100 rows
+    per-group max (update by)      0.0002 s
+    Join with derived table        0.0001 s
+loop: loadLineitem in 3.7 s
+    loop on the server (each): 199 rows
+    loop on the server (each)      0.3616 s
+    loop in the client             0.3234 s
+Traceback (most recent call last):
+  File "/home/youssef/dbt/DBTuneSuite2-main/scripts/l/run_l.py", line 195, in <module>
+    main()
+  File "/home/youssef/dbt/DBTuneSuite2-main/scripts/l/run_l.py", line 148, in main
+    c.query(l)
+  File "/home/youssef/dbt/DBTuneSuite2-main/scripts/l/run_l.py", line 49, in query
+    hdr = self._recv(8)
+          ^^^^^^^^^^^^^
+  File "/home/youssef/dbt/DBTuneSuite2-main/scripts/l/run_l.py", line 41, in _recv
+    raise RuntimeError("connection closed")
+RuntimeError: connection closed

@@ -1,0 +1,112 @@
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/generated1
+Query File: without_vp_all_fields
+Execution Time      Response Time
+ran duckdb 1
+1.477000            0.918000
+ran duckdb 2
+1.482000            0.984000
+ran duckdb 3
+1.482000            0.983000
+ran duckdb 4
+1.322000            0.878000
+ran duckdb 5
+1.504000            0.997000
+ran duckdb 6
+1.361000            0.895000
+ran duckdb 7
+1.488000            0.992000
+ran duckdb 8
+1.338000            0.885000
+ran duckdb 9
+1.305000            0.863000
+ran duckdb 10
+1.356000            0.898000
+ran duckdb 11
+1.362000            0.905000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_small_vp_scan.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/generated1
+Query File: without_vp_partial_fields
+Execution Time      Response Time
+ran duckdb 1
+0.068000            0.064000
+ran duckdb 2
+0.062000            0.056000
+ran duckdb 3
+0.061000            0.058000
+ran duckdb 4
+0.061000            0.057000
+ran duckdb 5
+0.062000            0.059000
+ran duckdb 6
+0.062000            0.060000
+ran duckdb 7
+0.061000            0.057000
+ran duckdb 8
+0.059000            0.056000
+ran duckdb 9
+0.059000            0.056000
+ran duckdb 10
+0.059000            0.057000
+ran duckdb 11
+0.063000            0.056000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_small_vp_scan.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/generated1
+Query File: with_vp_all_fields
+Execution Time      Response Time
+ran duckdb 1
+1.584000            1.498000
+ran duckdb 2
+1.360000            1.239000
+ran duckdb 3
+1.391000            1.264000
+ran duckdb 4
+1.358000            1.237000
+ran duckdb 5
+1.390000            1.266000
+ran duckdb 6
+1.394000            1.270000
+ran duckdb 7
+1.411000            1.281000
+ran duckdb 8
+1.356000            1.233000
+ran duckdb 9
+1.538000            1.400000
+ran duckdb 10
+1.527000            1.389000
+ran duckdb 11
+1.518000            1.383000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_small_vp_scan.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/generated1
+Query File: with_vp_partial_fields
+Execution Time      Response Time
+ran duckdb 1
+0.064000            0.059000
+ran duckdb 2
+0.061000            0.058000
+ran duckdb 3
+0.060000            0.057000
+ran duckdb 4
+0.061000            0.057000
+ran duckdb 5
+0.061000            0.058000
+ran duckdb 6
+0.062000            0.059000
+ran duckdb 7
+0.062000            0.058000
+ran duckdb 8
+0.066000            0.057000
+ran duckdb 9
+0.063000            0.059000
+ran duckdb 10
+0.065000            0.057000
+ran duckdb 11
+0.064000            0.060000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_small_vp_scan.csv

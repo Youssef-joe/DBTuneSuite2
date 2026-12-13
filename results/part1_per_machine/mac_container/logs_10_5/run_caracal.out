@@ -1,0 +1,166 @@
+clustered    exit 0  dbtune: loaded employee_ssnum (100000 rows) in 0.4 s 
+    caracal point_clustered                    0.0000 s
+    caracal point_noindex                      0.0043 s
+    caracal range_clustered                    0.0004 s
+    caracal range_noindex                      0.0050 s
+    caracal_native point_clustered             0.0000 s
+    caracal_native point_noindex               0.0023 s
+    caracal_native range_clustered             0.0004 s
+    caracal_native range_noindex               0.0028 s
+scanrange    exit 0  dbtune: loaded employee (100000 rows) in 0.1 s 
+    caracal key_10pct                          0.0029 s
+    caracal key_1pct                           0.0003 s
+    caracal key_20pct                          0.0064 s
+    caracal key_40pct                          0.0182 s
+    caracal key_5pct                           0.0017 s
+    caracal noindex_10pct                      0.0056 s
+    caracal noindex_1pct                       0.0037 s
+    caracal noindex_20pct                      0.0088 s
+    caracal noindex_40pct                      0.0115 s
+    caracal noindex_5pct                       0.0047 s
+    caracal_native key_10pct                   0.0029 s
+    caracal_native key_1pct                    0.0003 s
+    caracal_native key_20pct                   0.0075 s
+    caracal_native key_40pct                   0.0188 s
+    caracal_native key_5pct                    0.0014 s
+    caracal_native noindex_10pct               0.0040 s
+    caracal_native noindex_1pct                0.0020 s
+    caracal_native noindex_20pct               0.0064 s
+    caracal_native noindex_40pct               0.0127 s
+    caracal_native noindex_5pct                0.0029 s
+multipoint_onepercent exit 0  dbtune: loaded sw_onepercent (100000 rows) in 0.1 s 
+    caracal key_1pct_v1                        0.0004 s
+    caracal key_1pct_v2                        0.0004 s
+    caracal key_1pct_v3                        0.0005 s
+    caracal key_1pct_v4                        0.0005 s
+    caracal key_1pct_v5                        0.0004 s
+    caracal noindex_1pct_v1                    0.0052 s
+    caracal noindex_1pct_v2                    0.0046 s
+    caracal noindex_1pct_v3                    0.0057 s
+    caracal noindex_1pct_v4                    0.0047 s
+    caracal noindex_1pct_v5                    0.0048 s
+    caracal_native key_1pct_v1                 0.0005 s
+    caracal_native key_1pct_v2                 0.0005 s
+    caracal_native key_1pct_v3                 0.0006 s
+    caracal_native key_1pct_v4                 0.0005 s
+    caracal_native key_1pct_v5                 0.0005 s
+    caracal_native noindex_1pct_v1             0.0072 s
+    caracal_native noindex_1pct_v2             0.0044 s
+    caracal_native noindex_1pct_v3             0.0033 s
+    caracal_native noindex_1pct_v4             0.0028 s
+    caracal_native noindex_1pct_v5             0.0028 s
+multipoint_fivepercent exit 0  dbtune: loaded sw_fivepercent (100000 rows) in 0.1 s 
+    caracal key_5pct_v1                        0.0016 s
+    caracal key_5pct_v2                        0.0021 s
+    caracal key_5pct_v3                        0.0018 s
+    caracal key_5pct_v4                        0.0017 s
+    caracal key_5pct_v5                        0.0017 s
+    caracal noindex_5pct_v1                    0.0056 s
+    caracal noindex_5pct_v2                    0.0050 s
+    caracal noindex_5pct_v3                    0.0048 s
+    caracal noindex_5pct_v4                    0.0049 s
+    caracal noindex_5pct_v5                    0.0051 s
+    caracal_native key_5pct_v1                 0.0024 s
+    caracal_native key_5pct_v2                 0.0023 s
+    caracal_native key_5pct_v3                 0.0019 s
+    caracal_native key_5pct_v4                 0.0020 s
+    caracal_native key_5pct_v5                 0.0019 s
+    caracal_native noindex_5pct_v1             0.0043 s
+    caracal_native noindex_5pct_v2             0.0042 s
+    caracal_native noindex_5pct_v3             0.0039 s
+    caracal_native noindex_5pct_v4             0.0037 s
+    caracal_native noindex_5pct_v5             0.0040 s
+multipoint_tenpercent exit 0  dbtune: loaded sw_tenpercent (100000 rows) in 0.1 s 
+    caracal key_10pct_v1                       0.0033 s
+    caracal key_10pct_v2                       0.0031 s
+    caracal key_10pct_v3                       0.0033 s
+    caracal key_10pct_v4                       0.0034 s
+    caracal key_10pct_v5                       0.0033 s
+    caracal noindex_10pct_v1                   0.0061 s
+    caracal noindex_10pct_v2                   0.0066 s
+    caracal noindex_10pct_v3                   0.0064 s
+    caracal noindex_10pct_v4                   0.0065 s
+    caracal noindex_10pct_v5                   0.0066 s
+    caracal_native key_10pct_v1                0.0040 s
+    caracal_native key_10pct_v2                0.0056 s
+    caracal_native key_10pct_v3                0.0039 s
+    caracal_native key_10pct_v4                0.0042 s
+    caracal_native key_10pct_v5                0.0040 s
+    caracal_native noindex_10pct_v1            0.0055 s
+    caracal_native noindex_10pct_v2            0.0056 s
+    caracal_native noindex_10pct_v3            0.0058 s
+    caracal_native noindex_10pct_v4            0.0054 s
+    caracal_native noindex_10pct_v5            0.0056 s
+multipoint_twentypercent exit 0  dbtune: loaded sw_twentypercent (100000 rows) in 0.1 s 
+    caracal key_20pct_v1                       0.0083 s
+    caracal key_20pct_v2                       0.0102 s
+    caracal key_20pct_v3                       0.0068 s
+    caracal key_20pct_v4                       0.0068 s
+    caracal key_20pct_v5                       0.0083 s
+    caracal noindex_20pct_v1                   0.0088 s
+    caracal noindex_20pct_v2                   0.0091 s
+    caracal noindex_20pct_v3                   0.0091 s
+    caracal noindex_20pct_v4                   0.0091 s
+    caracal noindex_20pct_v5                   0.0091 s
+    caracal_native key_20pct_v1                0.0113 s
+    caracal_native key_20pct_v2                0.0107 s
+    caracal_native key_20pct_v3                0.0079 s
+    caracal_native key_20pct_v4                0.0084 s
+    caracal_native key_20pct_v5                0.0106 s
+    caracal_native noindex_20pct_v1            0.0091 s
+    caracal_native noindex_20pct_v2            0.0092 s
+    caracal_native noindex_20pct_v3            0.0093 s
+    caracal_native noindex_20pct_v4            0.0106 s
+    caracal_native noindex_20pct_v5            0.0115 s
+retrieve     exit 0  dbtune: loaded lineitem (96343 rows) in 0.2 s 
+    caracal All Columns                        0.0902 s
+    caracal Needed Columns                     0.0218 s
+    caracal_native All Columns                 0.1363 s
+    caracal_native Needed Columns              0.0166 s
+denorm       exit 0  dbtune: loaded region (5 rows) in 0.0 s dbtune: loaded nation (25 rows) in 0.0 s dbtune: loaded supplier (160 rows) in 0.0 s dbtune: loaded lineitem (96343 rows) in 0.2 s dbtune: derived lineitemdenormalized (96343 rows) in 0.2 s 
+    caracal Denormalized                       0.0304 s
+    caracal Normalized                         0.0687 s
+    caracal_native Denormalized                0.0363 s
+    caracal_native Normalized                  0.0383 s
+distinct     exit 0  dbtune: loaded employee (10000 rows) in 0.0 s dbtune: loaded techdept (100 rows) in 0.0 s 
+    caracal With DISTINCT                      0.0646 s
+    caracal Without DISTINCT                   0.0738 s
+    caracal_native With DISTINCT               0.0018 s
+    caracal_native Without DISTINCT            0.0008 s
+correlated   exit 0  dbtune: loaded employee (10000 rows) in 0.0 s dbtune: loaded techdept (100 rows) in 0.0 s 
+    caracal Correlated                         6.6210 s
+    caracal Join with derived table            0.0056 s
+    caracal WITH clause                        0.0055 s
+    caracal_native Join with derived table     0.0008 s
+vpscan       exit 0  dbtune: loaded account (100000 rows) in 6.4 s dbtune: loaded account1 (100000 rows) in 0.0 s dbtune: loaded account2 (100000 rows) in 4.4 s 
+    caracal account all columns                0.0633 s
+    caracal account id balance                 0.0230 s
+    caracal account1 id balance                0.0108 s
+    caracal_native account all columns         0.0180 s
+    caracal_native account id balance          0.0183 s
+    caracal_native account1 id balance         0.0057 s
+vppoint      exit 0  dbtune: loaded account (100000 rows) in 2.2 s dbtune: loaded account1 (100000 rows) in 0.0 s dbtune: loaded account2 (100000 rows) in 2.1 s 
+    caracal with_vp_n0                         0.0006 s
+    caracal with_vp_n100                       0.0002 s
+    caracal with_vp_n20                        0.0005 s
+    caracal with_vp_n40                        0.0004 s
+    caracal with_vp_n60                        0.0004 s
+    caracal with_vp_n80                        0.0003 s
+    caracal without_vp_n0                      0.0003 s
+    caracal without_vp_n100                    0.0002 s
+    caracal without_vp_n20                     0.0003 s
+    caracal without_vp_n40                     0.0003 s
+    caracal without_vp_n60                     0.0003 s
+    caracal without_vp_n80                     0.0003 s
+    caracal_native with_vp_n0                  0.0001 s
+    caracal_native with_vp_n100                0.0000 s
+    caracal_native with_vp_n20                 0.0001 s
+    caracal_native with_vp_n40                 0.0001 s
+    caracal_native with_vp_n60                 0.0001 s
+    caracal_native with_vp_n80                 0.0001 s
+    caracal_native without_vp_n0               0.0000 s
+    caracal_native without_vp_n100             0.0000 s
+    caracal_native without_vp_n20              0.0000 s
+    caracal_native without_vp_n40              0.0000 s
+    caracal_native without_vp_n60              0.0000 s
+    caracal_native without_vp_n80              0.0000 s

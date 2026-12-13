@@ -1,0 +1,100 @@
+===== NO INDEX BENCHMARK =====
+MYSQL QUERY STARTED
+MYSQL QUERY DONE
+MYSQL QUERY STARTED
+MySQL database: employees_index
+Query File: no_index
+Execution Time      Response Time
+ran mysql 1
+0.044000            0.066000
+ran mysql 2
+0.043000            0.064000
+ran mysql 3
+0.042000            0.066000
+ran mysql 4
+0.044000            0.064000
+ran mysql 5
+0.047000            0.069000
+ran mysql 6
+0.043000            0.067000
+ran mysql 7
+0.046000            0.075000
+ran mysql 8
+0.073000            0.110000
+ran mysql 9
+0.049000            0.075000
+ran mysql 10
+0.045000            0.069000
+ran mysql 11
+0.045000            0.065000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_big_hash_vs_btree_range.csv
+===== HASH INDEX BENCHMARK =====
+MYSQL QUERY STARTED
+MYSQL QUERY DONE
+MYSQL QUERY STARTED
+MySQL database: employees_index
+Query File: hash_index
+Execution Time      Response Time
+ran mysql 1
+0.045000            0.068000
+ran mysql 2
+0.053000            0.077000
+ran mysql 3
+0.044000            0.067000
+ran mysql 4
+0.045000            0.067000
+ran mysql 5
+0.047000            0.068000
+ran mysql 6
+0.044000            0.065000
+ran mysql 7
+0.046000            0.066000
+ran mysql 8
+0.043000            0.066000
+ran mysql 9
+0.043000            0.066000
+ran mysql 10
+0.045000            0.067000
+ran mysql 11
+0.044000            0.066000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_big_hash_vs_btree_range.csv
+MYSQL QUERY STARTED
+MYSQL QUERY DONE
+===== BTREE INDEX BENCHMARK =====
+MYSQL QUERY STARTED
+MYSQL QUERY DONE
+MYSQL QUERY STARTED
+MySQL database: employees_index
+Query File: btree_index
+Execution Time      Response Time
+ran mysql 1
+0.045000            0.110000
+ran mysql 2
+0.046000            0.094000
+ran mysql 3
+0.046000            0.096000
+ran mysql 4
+0.046000            0.092000
+ran mysql 5
+0.047000            0.092000
+ran mysql 6
+0.047000            0.093000
+ran mysql 7
+0.045000            0.089000
+ran mysql 8
+0.046000            0.090000
+ran mysql 9
+0.046000            0.092000
+ran mysql 10
+0.045000            0.092000
+ran mysql 11
+0.045000            0.089000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_big_hash_vs_btree_range.csv
+MYSQL QUERY STARTED
+MYSQL QUERY DONE
+MYSQL QUERY STARTED
+MYSQL QUERY DONE
+Benchmark finished. Results saved to: /root/dbt/DBTuneSuite2/scripts/hash_vs_btree_range/../results/mysql_big_hash_vs_btree_range.csv

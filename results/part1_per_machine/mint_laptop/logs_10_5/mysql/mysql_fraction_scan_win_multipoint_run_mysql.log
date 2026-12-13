@@ -1,0 +1,1121 @@
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: non-clustered_1pct
+Execution Time      Response Time
+ran mysql 1
+0.008000            0.031000
+ran mysql 2
+0.005000            0.007000
+ran mysql 3
+0.010000            0.013000
+ran mysql 4
+0.011000            0.014000
+ran mysql 5
+0.010000            0.015000
+ran mysql 6
+0.011000            0.015000
+ran mysql 7
+0.011000            0.014000
+ran mysql 8
+0.010000            0.015000
+ran mysql 9
+0.010000            0.014000
+ran mysql 10
+0.010000            0.015000
+ran mysql 11
+0.011000            0.014000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: noindex_1pct
+Execution Time      Response Time
+ran mysql 1
+0.010000            0.058000
+ran mysql 2
+0.006000            0.038000
+ran mysql 3
+0.006000            0.039000
+ran mysql 4
+0.005000            0.038000
+ran mysql 5
+0.005000            0.038000
+ran mysql 6
+0.005000            0.038000
+ran mysql 7
+0.005000            0.038000
+ran mysql 8
+0.005000            0.038000
+ran mysql 9
+0.005000            0.038000
+ran mysql 10
+0.005000            0.039000
+ran mysql 11
+0.006000            0.038000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: non-clustered_1pct
+Execution Time      Response Time
+ran mysql 1
+0.006000            0.013000
+ran mysql 2
+0.011000            0.014000
+ran mysql 3
+0.012000            0.015000
+ran mysql 4
+0.011000            0.014000
+ran mysql 5
+0.009000            0.012000
+ran mysql 6
+0.011000            0.015000
+ran mysql 7
+0.011000            0.015000
+ran mysql 8
+0.011000            0.014000
+ran mysql 9
+0.011000            0.014000
+ran mysql 10
+0.011000            0.014000
+ran mysql 11
+0.011000            0.014000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: noindex_1pct
+Execution Time      Response Time
+ran mysql 1
+0.010000            0.048000
+ran mysql 2
+0.005000            0.037000
+ran mysql 3
+0.005000            0.038000
+ran mysql 4
+0.005000            0.038000
+ran mysql 5
+0.005000            0.038000
+ran mysql 6
+0.005000            0.038000
+ran mysql 7
+0.005000            0.038000
+ran mysql 8
+0.005000            0.037000
+ran mysql 9
+0.005000            0.037000
+ran mysql 10
+0.005000            0.038000
+ran mysql 11
+0.005000            0.038000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: non-clustered_1pct
+Execution Time      Response Time
+ran mysql 1
+0.006000            0.013000
+ran mysql 2
+0.010000            0.013000
+ran mysql 3
+0.011000            0.014000
+ran mysql 4
+0.010000            0.013000
+ran mysql 5
+0.011000            0.014000
+ran mysql 6
+0.011000            0.015000
+ran mysql 7
+0.011000            0.013000
+ran mysql 8
+0.010000            0.014000
+ran mysql 9
+0.011000            0.014000
+ran mysql 10
+0.010000            0.013000
+ran mysql 11
+0.010000            0.013000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: noindex_1pct
+Execution Time      Response Time
+ran mysql 1
+0.010000            0.049000
+ran mysql 2
+0.005000            0.037000
+ran mysql 3
+0.005000            0.038000
+ran mysql 4
+0.005000            0.037000
+ran mysql 5
+0.005000            0.037000
+ran mysql 6
+0.005000            0.038000
+ran mysql 7
+0.005000            0.037000
+ran mysql 8
+0.005000            0.037000
+ran mysql 9
+0.005000            0.037000
+ran mysql 10
+0.005000            0.037000
+ran mysql 11
+0.005000            0.038000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: non-clustered_1pct
+Execution Time      Response Time
+ran mysql 1
+0.006000            0.013000
+ran mysql 2
+0.009000            0.012000
+ran mysql 3
+0.008000            0.010000
+ran mysql 4
+0.010000            0.013000
+ran mysql 5
+0.011000            0.013000
+ran mysql 6
+0.010000            0.014000
+ran mysql 7
+0.011000            0.015000
+ran mysql 8
+0.011000            0.014000
+ran mysql 9
+0.011000            0.014000
+ran mysql 10
+0.010000            0.014000
+ran mysql 11
+0.009000            0.012000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: noindex_1pct
+Execution Time      Response Time
+ran mysql 1
+0.010000            0.049000
+ran mysql 2
+0.005000            0.038000
+ran mysql 3
+0.005000            0.037000
+ran mysql 4
+0.005000            0.037000
+ran mysql 5
+0.005000            0.038000
+ran mysql 6
+0.005000            0.038000
+ran mysql 7
+0.005000            0.038000
+ran mysql 8
+0.005000            0.038000
+ran mysql 9
+0.005000            0.038000
+ran mysql 10
+0.005000            0.038000
+ran mysql 11
+0.005000            0.038000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: non-clustered_1pct
+Execution Time      Response Time
+ran mysql 1
+0.005000            0.013000
+ran mysql 2
+0.009000            0.013000
+ran mysql 3
+0.009000            0.012000
+ran mysql 4
+0.011000            0.014000
+ran mysql 5
+0.011000            0.014000
+ran mysql 6
+0.009000            0.012000
+ran mysql 7
+0.009000            0.012000
+ran mysql 8
+0.011000            0.014000
+ran mysql 9
+0.011000            0.014000
+ran mysql 10
+0.011000            0.014000
+ran mysql 11
+0.010000            0.013000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: noindex_1pct
+Execution Time      Response Time
+ran mysql 1
+0.010000            0.050000
+ran mysql 2
+0.005000            0.037000
+ran mysql 3
+0.005000            0.038000
+ran mysql 4
+0.005000            0.037000
+ran mysql 5
+0.005000            0.038000
+ran mysql 6
+0.005000            0.038000
+ran mysql 7
+0.005000            0.038000
+ran mysql 8
+0.005000            0.038000
+ran mysql 9
+0.005000            0.038000
+ran mysql 10
+0.005000            0.038000
+ran mysql 11
+0.005000            0.038000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: non-clustered_5pct
+Execution Time      Response Time
+ran mysql 1
+0.007000            0.023000
+ran mysql 2
+0.010000            0.020000
+ran mysql 3
+0.009000            0.018000
+ran mysql 4
+0.008000            0.016000
+ran mysql 5
+0.007000            0.015000
+ran mysql 6
+0.007000            0.015000
+ran mysql 7
+0.007000            0.016000
+ran mysql 8
+0.008000            0.014000
+ran mysql 9
+0.006000            0.014000
+ran mysql 10
+0.009000            0.018000
+ran mysql 11
+0.008000            0.016000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: noindex_5pct
+Execution Time      Response Time
+ran mysql 1
+0.009000            0.046000
+ran mysql 2
+0.006000            0.039000
+ran mysql 3
+0.006000            0.039000
+ran mysql 4
+0.006000            0.039000
+ran mysql 5
+0.006000            0.038000
+ran mysql 6
+0.006000            0.039000
+ran mysql 7
+0.006000            0.039000
+ran mysql 8
+0.007000            0.038000
+ran mysql 9
+0.006000            0.039000
+ran mysql 10
+0.006000            0.039000
+ran mysql 11
+0.006000            0.039000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: non-clustered_5pct
+Execution Time      Response Time
+ran mysql 1
+0.006000            0.021000
+ran mysql 2
+0.010000            0.019000
+ran mysql 3
+0.010000            0.020000
+ran mysql 4
+0.011000            0.019000
+ran mysql 5
+0.010000            0.018000
+ran mysql 6
+0.010000            0.019000
+ran mysql 7
+0.009000            0.018000
+ran mysql 8
+0.009000            0.015000
+ran mysql 9
+0.008000            0.016000
+ran mysql 10
+0.008000            0.015000
+ran mysql 11
+0.007000            0.013000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: noindex_5pct
+Execution Time      Response Time
+ran mysql 1
+0.007000            0.040000
+ran mysql 2
+0.007000            0.039000
+ran mysql 3
+0.006000            0.039000
+ran mysql 4
+0.007000            0.038000
+ran mysql 5
+0.006000            0.039000
+ran mysql 6
+0.006000            0.039000
+ran mysql 7
+0.006000            0.040000
+ran mysql 8
+0.006000            0.039000
+ran mysql 9
+0.007000            0.039000
+ran mysql 10
+0.007000            0.039000
+ran mysql 11
+0.007000            0.039000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: non-clustered_5pct
+Execution Time      Response Time
+ran mysql 1
+0.007000            0.013000
+ran mysql 2
+0.008000            0.017000
+ran mysql 3
+0.010000            0.020000
+ran mysql 4
+0.009000            0.017000
+ran mysql 5
+0.007000            0.014000
+ran mysql 6
+0.008000            0.016000
+ran mysql 7
+0.008000            0.016000
+ran mysql 8
+0.007000            0.016000
+ran mysql 9
+0.007000            0.015000
+ran mysql 10
+0.007000            0.014000
+ran mysql 11
+0.007000            0.015000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: noindex_5pct
+Execution Time      Response Time
+ran mysql 1
+0.006000            0.040000
+ran mysql 2
+0.006000            0.039000
+ran mysql 3
+0.006000            0.040000
+ran mysql 4
+0.006000            0.039000
+ran mysql 5
+0.006000            0.040000
+ran mysql 6
+0.006000            0.039000
+ran mysql 7
+0.007000            0.040000
+ran mysql 8
+0.006000            0.040000
+ran mysql 9
+0.007000            0.040000
+ran mysql 10
+0.006000            0.040000
+ran mysql 11
+0.007000            0.040000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: non-clustered_5pct
+Execution Time      Response Time
+ran mysql 1
+0.007000            0.020000
+ran mysql 2
+0.010000            0.020000
+ran mysql 3
+0.010000            0.020000
+ran mysql 4
+0.008000            0.017000
+ran mysql 5
+0.008000            0.013000
+ran mysql 6
+0.006000            0.013000
+ran mysql 7
+0.007000            0.013000
+ran mysql 8
+0.007000            0.014000
+ran mysql 9
+0.006000            0.014000
+ran mysql 10
+0.007000            0.015000
+ran mysql 11
+0.009000            0.017000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: noindex_5pct
+Execution Time      Response Time
+ran mysql 1
+0.010000            0.048000
+ran mysql 2
+0.006000            0.039000
+ran mysql 3
+0.006000            0.039000
+ran mysql 4
+0.007000            0.040000
+ran mysql 5
+0.007000            0.040000
+ran mysql 6
+0.006000            0.040000
+ran mysql 7
+0.006000            0.040000
+ran mysql 8
+0.006000            0.040000
+ran mysql 9
+0.007000            0.040000
+ran mysql 10
+0.006000            0.040000
+ran mysql 11
+0.006000            0.040000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: non-clustered_5pct
+Execution Time      Response Time
+ran mysql 1
+0.007000            0.023000
+ran mysql 2
+0.011000            0.021000
+ran mysql 3
+0.012000            0.021000
+ran mysql 4
+0.007000            0.014000
+ran mysql 5
+0.007000            0.014000
+ran mysql 6
+0.009000            0.017000
+ran mysql 7
+0.007000            0.014000
+ran mysql 8
+0.010000            0.019000
+ran mysql 9
+0.010000            0.018000
+ran mysql 10
+0.011000            0.023000
+ran mysql 11
+0.012000            0.023000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: noindex_5pct
+Execution Time      Response Time
+ran mysql 1
+0.011000            0.052000
+ran mysql 2
+0.006000            0.039000
+ran mysql 3
+0.006000            0.039000
+ran mysql 4
+0.007000            0.039000
+ran mysql 5
+0.006000            0.039000
+ran mysql 6
+0.007000            0.040000
+ran mysql 7
+0.006000            0.039000
+ran mysql 8
+0.007000            0.040000
+ran mysql 9
+0.006000            0.040000
+ran mysql 10
+0.006000            0.039000
+ran mysql 11
+0.007000            0.039000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: non-clustered_10pct
+Execution Time      Response Time
+ran mysql 1
+0.008000            0.030000
+ran mysql 2
+0.010000            0.022000
+ran mysql 3
+0.008000            0.019000
+ran mysql 4
+0.008000            0.020000
+ran mysql 5
+0.009000            0.020000
+ran mysql 6
+0.008000            0.020000
+ran mysql 7
+0.008000            0.019000
+ran mysql 8
+0.008000            0.020000
+ran mysql 9
+0.008000            0.020000
+ran mysql 10
+0.008000            0.019000
+ran mysql 11
+0.008000            0.020000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: noindex_10pct
+Execution Time      Response Time
+ran mysql 1
+0.009000            0.041000
+ran mysql 2
+0.008000            0.041000
+ran mysql 3
+0.008000            0.041000
+ran mysql 4
+0.008000            0.041000
+ran mysql 5
+0.008000            0.041000
+ran mysql 6
+0.008000            0.041000
+ran mysql 7
+0.008000            0.041000
+ran mysql 8
+0.008000            0.041000
+ran mysql 9
+0.008000            0.041000
+ran mysql 10
+0.008000            0.041000
+ran mysql 11
+0.008000            0.041000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: non-clustered_10pct
+Execution Time      Response Time
+ran mysql 1
+0.008000            0.029000
+ran mysql 2
+0.009000            0.022000
+ran mysql 3
+0.009000            0.022000
+ran mysql 4
+0.008000            0.021000
+ran mysql 5
+0.008000            0.021000
+ran mysql 6
+0.009000            0.021000
+ran mysql 7
+0.009000            0.024000
+ran mysql 8
+0.008000            0.020000
+ran mysql 9
+0.008000            0.020000
+ran mysql 10
+0.008000            0.020000
+ran mysql 11
+0.010000            0.023000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: noindex_10pct
+Execution Time      Response Time
+ran mysql 1
+0.011000            0.047000
+ran mysql 2
+0.008000            0.041000
+ran mysql 3
+0.008000            0.041000
+ran mysql 4
+0.008000            0.041000
+ran mysql 5
+0.009000            0.042000
+ran mysql 6
+0.008000            0.041000
+ran mysql 7
+0.008000            0.042000
+ran mysql 8
+0.008000            0.042000
+ran mysql 9
+0.008000            0.042000
+ran mysql 10
+0.008000            0.042000
+ran mysql 11
+0.008000            0.041000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: non-clustered_10pct
+Execution Time      Response Time
+ran mysql 1
+0.008000            0.029000
+ran mysql 2
+0.009000            0.023000
+ran mysql 3
+0.009000            0.022000
+ran mysql 4
+0.009000            0.020000
+ran mysql 5
+0.009000            0.020000
+ran mysql 6
+0.009000            0.020000
+ran mysql 7
+0.009000            0.020000
+ran mysql 8
+0.009000            0.023000
+ran mysql 9
+0.009000            0.023000
+ran mysql 10
+0.008000            0.020000
+ran mysql 11
+0.008000            0.020000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: noindex_10pct
+Execution Time      Response Time
+ran mysql 1
+0.009000            0.046000
+ran mysql 2
+0.008000            0.041000
+ran mysql 3
+0.008000            0.042000
+ran mysql 4
+0.008000            0.041000
+ran mysql 5
+0.008000            0.041000
+ran mysql 6
+0.008000            0.043000
+ran mysql 7
+0.008000            0.041000
+ran mysql 8
+0.008000            0.041000
+ran mysql 9
+0.008000            0.042000
+ran mysql 10
+0.008000            0.041000
+ran mysql 11
+0.008000            0.041000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: non-clustered_10pct
+Execution Time      Response Time
+ran mysql 1
+0.008000            0.029000
+ran mysql 2
+0.009000            0.022000
+ran mysql 3
+0.009000            0.021000
+ran mysql 4
+0.008000            0.020000
+ran mysql 5
+0.008000            0.020000
+ran mysql 6
+0.008000            0.020000
+ran mysql 7
+0.008000            0.019000
+ran mysql 8
+0.008000            0.020000
+ran mysql 9
+0.008000            0.019000
+ran mysql 10
+0.008000            0.020000
+ran mysql 11
+0.008000            0.020000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: noindex_10pct
+Execution Time      Response Time
+ran mysql 1
+0.009000            0.042000
+ran mysql 2
+0.008000            0.041000
+ran mysql 3
+0.008000            0.041000
+ran mysql 4
+0.008000            0.041000
+ran mysql 5
+0.008000            0.042000
+ran mysql 6
+0.008000            0.041000
+ran mysql 7
+0.008000            0.041000
+ran mysql 8
+0.008000            0.041000
+ran mysql 9
+0.008000            0.041000
+ran mysql 10
+0.008000            0.041000
+ran mysql 11
+0.008000            0.041000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: non-clustered_10pct
+Execution Time      Response Time
+ran mysql 1
+0.008000            0.028000
+ran mysql 2
+0.009000            0.021000
+ran mysql 3
+0.009000            0.021000
+ran mysql 4
+0.008000            0.020000
+ran mysql 5
+0.008000            0.020000
+ran mysql 6
+0.009000            0.021000
+ran mysql 7
+0.008000            0.020000
+ran mysql 8
+0.009000            0.021000
+ran mysql 9
+0.008000            0.019000
+ran mysql 10
+0.009000            0.021000
+ran mysql 11
+0.009000            0.020000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: noindex_10pct
+Execution Time      Response Time
+ran mysql 1
+0.008000            0.043000
+ran mysql 2
+0.008000            0.042000
+ran mysql 3
+0.008000            0.042000
+ran mysql 4
+0.008000            0.041000
+ran mysql 5
+0.008000            0.041000
+ran mysql 6
+0.008000            0.042000
+ran mysql 7
+0.008000            0.042000
+ran mysql 8
+0.008000            0.042000
+ran mysql 9
+0.008000            0.041000
+ran mysql 10
+0.008000            0.041000
+ran mysql 11
+0.008000            0.042000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: non-clustered_20pct
+Execution Time      Response Time
+ran mysql 1
+0.012000            0.043000
+ran mysql 2
+0.012000            0.033000
+ran mysql 3
+0.011000            0.033000
+ran mysql 4
+0.012000            0.032000
+ran mysql 5
+0.011000            0.033000
+ran mysql 6
+0.011000            0.032000
+ran mysql 7
+0.011000            0.032000
+ran mysql 8
+0.011000            0.032000
+ran mysql 9
+0.011000            0.032000
+ran mysql 10
+0.011000            0.033000
+ran mysql 11
+0.011000            0.032000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: noindex_20pct
+Execution Time      Response Time
+ran mysql 1
+0.011000            0.046000
+ran mysql 2
+0.011000            0.045000
+ran mysql 3
+0.012000            0.044000
+ran mysql 4
+0.011000            0.045000
+ran mysql 5
+0.011000            0.044000
+ran mysql 6
+0.011000            0.044000
+ran mysql 7
+0.011000            0.045000
+ran mysql 8
+0.011000            0.045000
+ran mysql 9
+0.011000            0.044000
+ran mysql 10
+0.011000            0.044000
+ran mysql 11
+0.011000            0.044000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: non-clustered_20pct
+Execution Time      Response Time
+ran mysql 1
+0.011000            0.043000
+ran mysql 2
+0.011000            0.032000
+ran mysql 3
+0.011000            0.032000
+ran mysql 4
+0.011000            0.032000
+ran mysql 5
+0.011000            0.032000
+ran mysql 6
+0.011000            0.032000
+ran mysql 7
+0.011000            0.032000
+ran mysql 8
+0.011000            0.032000
+ran mysql 9
+0.011000            0.032000
+ran mysql 10
+0.011000            0.032000
+ran mysql 11
+0.011000            0.033000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: noindex_20pct
+Execution Time      Response Time
+ran mysql 1
+0.012000            0.047000
+ran mysql 2
+0.011000            0.045000
+ran mysql 3
+0.011000            0.045000
+ran mysql 4
+0.011000            0.044000
+ran mysql 5
+0.011000            0.045000
+ran mysql 6
+0.011000            0.044000
+ran mysql 7
+0.010000            0.045000
+ran mysql 8
+0.011000            0.045000
+ran mysql 9
+0.011000            0.044000
+ran mysql 10
+0.011000            0.045000
+ran mysql 11
+0.011000            0.045000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: non-clustered_20pct
+Execution Time      Response Time
+ran mysql 1
+0.011000            0.044000
+ran mysql 2
+0.012000            0.033000
+ran mysql 3
+0.011000            0.033000
+ran mysql 4
+0.011000            0.032000
+ran mysql 5
+0.012000            0.033000
+ran mysql 6
+0.011000            0.032000
+ran mysql 7
+0.011000            0.032000
+ran mysql 8
+0.012000            0.032000
+ran mysql 9
+0.011000            0.033000
+ran mysql 10
+0.011000            0.032000
+ran mysql 11
+0.011000            0.032000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: noindex_20pct
+Execution Time      Response Time
+ran mysql 1
+0.011000            0.047000
+ran mysql 2
+0.011000            0.046000
+ran mysql 3
+0.011000            0.045000
+ran mysql 4
+0.011000            0.045000
+ran mysql 5
+0.012000            0.046000
+ran mysql 6
+0.011000            0.046000
+ran mysql 7
+0.012000            0.049000
+ran mysql 8
+0.012000            0.047000
+ran mysql 9
+0.012000            0.047000
+ran mysql 10
+0.011000            0.047000
+ran mysql 11
+0.012000            0.047000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: non-clustered_20pct
+Execution Time      Response Time
+ran mysql 1
+0.012000            0.036000
+ran mysql 2
+0.012000            0.033000
+ran mysql 3
+0.012000            0.033000
+ran mysql 4
+0.012000            0.033000
+ran mysql 5
+0.011000            0.033000
+ran mysql 6
+0.012000            0.033000
+ran mysql 7
+0.012000            0.033000
+ran mysql 8
+0.011000            0.032000
+ran mysql 9
+0.011000            0.032000
+ran mysql 10
+0.012000            0.033000
+ran mysql 11
+0.012000            0.033000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: noindex_20pct
+Execution Time      Response Time
+ran mysql 1
+0.013000            0.049000
+ran mysql 2
+0.012000            0.047000
+ran mysql 3
+0.016000            0.050000
+ran mysql 4
+0.012000            0.047000
+ran mysql 5
+0.012000            0.047000
+ran mysql 6
+0.012000            0.047000
+ran mysql 7
+0.012000            0.048000
+ran mysql 8
+0.012000            0.047000
+ran mysql 9
+0.012000            0.047000
+ran mysql 10
+0.012000            0.047000
+ran mysql 11
+0.012000            0.047000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: non-clustered_20pct
+Execution Time      Response Time
+ran mysql 1
+0.012000            0.045000
+ran mysql 2
+0.012000            0.033000
+ran mysql 3
+0.011000            0.032000
+ran mysql 4
+0.011000            0.033000
+ran mysql 5
+0.011000            0.033000
+ran mysql 6
+0.011000            0.033000
+ran mysql 7
+0.012000            0.033000
+ran mysql 8
+0.011000            0.033000
+ran mysql 9
+0.012000            0.033000
+ran mysql 10
+0.012000            0.033000
+ran mysql 11
+0.012000            0.033000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MYSQL QUERY STARTED
+MySQL database: scanwin_multipoint
+Query File: noindex_20pct
+Execution Time      Response Time
+ran mysql 1
+0.013000            0.048000
+ran mysql 2
+0.012000            0.047000
+ran mysql 3
+0.011000            0.046000
+ran mysql 4
+0.012000            0.046000
+ran mysql 5
+0.012000            0.047000
+ran mysql 6
+0.012000            0.046000
+ran mysql 7
+0.012000            0.047000
+ran mysql 8
+0.012000            0.047000
+ran mysql 9
+0.012000            0.046000
+ran mysql 10
+0.012000            0.046000
+ran mysql 11
+0.012000            0.047000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_fraction_scan_win_multipoint.csv
+MySQL multipoint fraction-scan benchmark finished. Results saved to: /home/youssef/dbt/DBTuneSuite2-main/scripts/fraction_scan_win/multipoint/../../results/mysql_fraction_scan_win_multipoint.csv

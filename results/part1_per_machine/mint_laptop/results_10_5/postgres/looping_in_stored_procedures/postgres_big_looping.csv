@@ -1,0 +1,23 @@
+dbms,label,iteration,execution_time,response_time
+postgres,Without Loop,1,0.064000,0.074000
+postgres,Without Loop,2,0.062000,0.072000
+postgres,Without Loop,3,0.060000,0.070000
+postgres,Without Loop,4,0.062000,0.072000
+postgres,Without Loop,5,0.060000,0.070000
+postgres,Without Loop,6,0.065000,0.075000
+postgres,Without Loop,7,0.062000,0.072000
+postgres,Without Loop,8,0.063000,0.074000
+postgres,Without Loop,9,0.060000,0.070000
+postgres,Without Loop,10,0.064000,0.075000
+postgres,Without Loop,11,0.060000,0.070000
+postgres,With Loop,1,0.025000,1.113000
+postgres,With Loop,2,0.025000,0.947000
+postgres,With Loop,3,0.024000,1.081000
+postgres,With Loop,4,0.024000,1.089000
+postgres,With Loop,5,0.024000,0.948000
+postgres,With Loop,6,0.024000,0.992000
+postgres,With Loop,7,0.024000,0.964000
+postgres,With Loop,8,0.024000,1.089000
+postgres,With Loop,9,0.024000,0.965000
+postgres,With Loop,10,0.025000,0.945000
+postgres,With Loop,11,0.025000,0.962000

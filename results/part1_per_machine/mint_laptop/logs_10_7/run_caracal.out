@@ -1,0 +1,140 @@
+clustered    exit 0  dbtune: loaded employee_ssnum (10000000 rows) in 10.8 s 
+    caracal_native point_clustered             0.0000 s
+    caracal_native point_noindex               0.1482 s
+    caracal_native range_clustered             0.0004 s
+    caracal_native range_noindex               0.1470 s
+    caracal point_clustered                    0.0000 s
+    caracal point_noindex                      0.3437 s
+    caracal range_clustered                    0.0004 s
+    caracal range_noindex                      0.3706 s
+scanrange    exit 0  dbtune: loaded employee (10000000 rows) in 10.5 s 
+    caracal key_10pct                          0.4392 s
+    caracal key_1pct                           0.0436 s
+    caracal key_20pct                          0.8738 s
+    caracal key_40pct                          1.7359 s
+    caracal key_5pct                           0.2198 s
+    caracal_native key_10pct                   0.4164 s
+    caracal_native key_1pct                    0.0410 s
+    caracal_native key_20pct                   0.8338 s
+    caracal_native key_40pct                   1.6630 s
+    caracal_native key_5pct                    0.2069 s
+    caracal_native noindex_10pct               0.3712 s
+    caracal_native noindex_1pct                0.1528 s
+    caracal_native noindex_20pct               0.6208 s
+    caracal_native noindex_40pct               1.1107 s
+    caracal_native noindex_5pct                0.2598 s
+    caracal noindex_10pct                      0.5683 s
+    caracal noindex_1pct                       0.3604 s
+    caracal noindex_20pct                      0.7960 s
+    caracal noindex_40pct                      1.2510 s
+    caracal noindex_5pct                       0.4607 s
+multipoint_onepercent exit 0  dbtune: loaded sw_onepercent (10000000 rows) in 7.4 s 
+    caracal key_1pct_v1                        0.0485 s
+    caracal key_1pct_v2                        0.0488 s
+    caracal key_1pct_v3                        0.0488 s
+    caracal key_1pct_v4                        0.0488 s
+    caracal key_1pct_v5                        0.0489 s
+    caracal_native key_1pct_v1                 0.0534 s
+    caracal_native key_1pct_v2                 0.0536 s
+    caracal_native key_1pct_v3                 0.0533 s
+    caracal_native key_1pct_v4                 0.0536 s
+    caracal_native key_1pct_v5                 0.0537 s
+    caracal_native noindex_1pct_v1             0.1819 s
+    caracal_native noindex_1pct_v2             0.1818 s
+    caracal_native noindex_1pct_v3             0.1821 s
+    caracal_native noindex_1pct_v4             0.1824 s
+    caracal_native noindex_1pct_v5             0.1819 s
+    caracal noindex_1pct_v1                    0.3738 s
+    caracal noindex_1pct_v2                    0.3759 s
+    caracal noindex_1pct_v3                    0.3769 s
+    caracal noindex_1pct_v4                    0.3788 s
+    caracal noindex_1pct_v5                    0.3807 s
+multipoint_fivepercent exit 0  dbtune: loaded sw_fivepercent (10000000 rows) in 7.3 s 
+    caracal key_5pct_v1                        0.2286 s
+    caracal key_5pct_v2                        0.2292 s
+    caracal key_5pct_v3                        0.2293 s
+    caracal key_5pct_v4                        0.2291 s
+    caracal key_5pct_v5                        0.2293 s
+    caracal_native key_5pct_v1                 0.2554 s
+    caracal_native key_5pct_v2                 0.2557 s
+    caracal_native key_5pct_v3                 0.2553 s
+    caracal_native key_5pct_v4                 0.2552 s
+    caracal_native key_5pct_v5                 0.2545 s
+    caracal_native noindex_5pct_v1             0.3410 s
+    caracal_native noindex_5pct_v2             0.3407 s
+    caracal_native noindex_5pct_v3             0.3397 s
+    caracal_native noindex_5pct_v4             0.3397 s
+    caracal_native noindex_5pct_v5             0.3385 s
+    caracal noindex_5pct_v1                    0.4976 s
+    caracal noindex_5pct_v2                    0.5084 s
+    caracal noindex_5pct_v3                    0.5129 s
+    caracal noindex_5pct_v4                    0.5193 s
+    caracal noindex_5pct_v5                    0.5260 s
+multipoint_tenpercent exit 0  dbtune: loaded sw_tenpercent (10000000 rows) in 7.2 s 
+    caracal key_10pct_v1                       0.4408 s
+    caracal key_10pct_v2                       0.4403 s
+    caracal key_10pct_v3                       0.4405 s
+    caracal key_10pct_v4                       0.4391 s
+    caracal key_10pct_v5                       0.4398 s
+    caracal_native key_10pct_v1                0.4899 s
+    caracal_native key_10pct_v2                0.4885 s
+    caracal_native key_10pct_v3                0.4886 s
+    caracal_native key_10pct_v4                0.4875 s
+    caracal_native key_10pct_v5                0.4889 s
+    caracal_native noindex_10pct_v1            0.5376 s
+    caracal_native noindex_10pct_v2            0.5369 s
+    caracal_native noindex_10pct_v3            0.5363 s
+    caracal_native noindex_10pct_v4            0.5380 s
+    caracal_native noindex_10pct_v5            0.5372 s
+    caracal noindex_10pct_v1                   0.6564 s
+    caracal noindex_10pct_v2                   0.6746 s
+    caracal noindex_10pct_v3                   0.6903 s
+    caracal noindex_10pct_v4                   0.7086 s
+    caracal noindex_10pct_v5                   0.7148 s
+multipoint_twentypercent exit 0  dbtune: loaded sw_twentypercent (10000000 rows) in 7.1 s 
+    caracal key_20pct_v1                       0.8128 s
+    caracal key_20pct_v2                       0.8125 s
+    caracal key_20pct_v3                       0.8136 s
+    caracal key_20pct_v4                       0.8107 s
+    caracal key_20pct_v5                       0.8113 s
+    caracal_native key_20pct_v1                0.9009 s
+    caracal_native key_20pct_v2                0.9014 s
+    caracal_native key_20pct_v3                0.8974 s
+    caracal_native key_20pct_v4                0.8969 s
+    caracal_native key_20pct_v5                0.8983 s
+    caracal_native noindex_20pct_v1            0.9253 s
+    caracal_native noindex_20pct_v2            0.9279 s
+    caracal_native noindex_20pct_v3            0.9253 s
+    caracal_native noindex_20pct_v4            0.9250 s
+    caracal_native noindex_20pct_v5            0.9236 s
+    caracal noindex_20pct_v1                   0.9646 s
+    caracal noindex_20pct_v2                   1.0154 s
+    caracal noindex_20pct_v3                   1.0226 s
+    caracal noindex_20pct_v4                   0.9948 s
+    caracal noindex_20pct_v5                   0.9643 s
+retrieve     exit 0  dbtune: loaded lineitem (6001215 rows) in 14.4 s 
+    caracal All Columns                        6.4830 s
+    caracal_native All Columns                 7.4607 s
+    caracal_native Needed Columns              1.0990 s
+    caracal Needed Columns                     1.4602 s
+mmap superpage: Cannot allocate memory
+run_caracal_sql.sh: line 35: 267755 Aborted                 ( cd "$FELIS" && ulimit -l unlimited && timeout ${TIMEOUT:-7200} ./release/db -c 127.0.0.1:3148 -n host1 -XMaxNodeLimit1 -w dbtune -Xcpu$CPU -Xmem$MEM -XEpochQueueLength256K -XEpochSize10000 -XNrEpoch2 -XDbtuneSpec$W/$n.spec -XDbtuneQueries$W/$n.sql -XDbtuneOut$out -XDbtuneRuns$RUNS $NATIVE_OPT ) > "$log" 2>&1 < /dev/null
+denorm       exit 134  dbtune: loaded region (5 rows) in 0.0 s dbtune: loaded nation (25 rows) in 0.0 s dbtune: loaded supplier (10000 rows) in 0.0 s dbtune: loaded lineitem (6001215 rows) in 14.3 s 
+mmap superpage: Cannot allocate memory
+Cannot find any memory from global slabs! chunk_size 256
+distinct     exit 0  dbtune: loaded employee (10000 rows) in 0.0 s dbtune: loaded techdept (100 rows) in 0.0 s 
+    caracal_native With DISTINCT               0.0013 s
+    caracal_native Without DISTINCT            0.0009 s
+    caracal With DISTINCT                      0.0614 s
+    caracal Without DISTINCT                   0.0607 s
+correlated   exit 0  dbtune: loaded employee (10000 rows) in 0.0 s dbtune: loaded techdept (100 rows) in 0.0 s 
+    caracal Correlated                         7.1348 s
+    caracal Join with derived table            0.0062 s
+    caracal_native Join with derived table     0.0009 s
+    caracal WITH clause                        0.0062 s
+run_caracal_sql.sh: line 35: 268059 Aborted                 ( cd "$FELIS" && ulimit -l unlimited && timeout ${TIMEOUT:-7200} ./release/db -c 127.0.0.1:3148 -n host1 -XMaxNodeLimit1 -w dbtune -Xcpu$CPU -Xmem$MEM -XEpochQueueLength256K -XEpochSize10000 -XNrEpoch2 -XDbtuneSpec$W/$n.spec -XDbtuneQueries$W/$n.sql -XDbtuneOut$out -XDbtuneRuns$RUNS $NATIVE_OPT ) > "$log" 2>&1 < /dev/null
+vpscan       exit 134  
+Cannot find any memory from global slabs! chunk_size 4096
+run_caracal_sql.sh: line 35: 268243 Aborted                 ( cd "$FELIS" && ulimit -l unlimited && timeout ${TIMEOUT:-7200} ./release/db -c 127.0.0.1:3148 -n host1 -XMaxNodeLimit1 -w dbtune -Xcpu$CPU -Xmem$MEM -XEpochQueueLength256K -XEpochSize10000 -XNrEpoch2 -XDbtuneSpec$W/$n.spec -XDbtuneQueries$W/$n.sql -XDbtuneOut$out -XDbtuneRuns$RUNS $NATIVE_OPT ) > "$log" 2>&1 < /dev/null
+vppoint      exit 134  
+Cannot find any memory from global slabs! chunk_size 4096

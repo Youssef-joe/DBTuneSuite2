@@ -1,0 +1,106 @@
+===== NO INDEX BENCHMARK =====
+MYSQL QUERY STARTED
+mysql: [Warning] Using a password on the command line interface can be insecure.
+MYSQL QUERY DONE
+MYSQL QUERY STARTED
+MySQL database: employees_index
+Query File: no_index
+Execution Time      Response Time
+ran mysql 1
+0.040000            0.057000
+ran mysql 2
+0.031000            0.044000
+ran mysql 3
+0.031000            0.044000
+ran mysql 4
+0.031000            0.043000
+ran mysql 5
+0.032000            0.043000
+ran mysql 6
+0.031000            0.044000
+ran mysql 7
+0.033000            0.046000
+ran mysql 8
+0.033000            0.045000
+ran mysql 9
+0.033000            0.044000
+ran mysql 10
+0.033000            0.044000
+ran mysql 11
+0.031000            0.045000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_big_hash_vs_btree_range.csv
+===== HASH INDEX BENCHMARK =====
+MYSQL QUERY STARTED
+mysql: [Warning] Using a password on the command line interface can be insecure.
+MYSQL QUERY DONE
+MYSQL QUERY STARTED
+MySQL database: employees_index
+Query File: hash_index
+Execution Time      Response Time
+ran mysql 1
+0.039000            0.052000
+ran mysql 2
+0.034000            0.046000
+ran mysql 3
+0.031000            0.043000
+ran mysql 4
+0.035000            0.047000
+ran mysql 5
+0.031000            0.043000
+ran mysql 6
+0.032000            0.044000
+ran mysql 7
+0.033000            0.046000
+ran mysql 8
+0.031000            0.043000
+ran mysql 9
+0.032000            0.045000
+ran mysql 10
+0.032000            0.044000
+ran mysql 11
+0.031000            0.044000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_big_hash_vs_btree_range.csv
+MYSQL QUERY STARTED
+mysql: [Warning] Using a password on the command line interface can be insecure.
+MYSQL QUERY DONE
+===== BTREE INDEX BENCHMARK =====
+MYSQL QUERY STARTED
+mysql: [Warning] Using a password on the command line interface can be insecure.
+MYSQL QUERY DONE
+MYSQL QUERY STARTED
+MySQL database: employees_index
+Query File: btree_index
+Execution Time      Response Time
+ran mysql 1
+0.041000            0.075000
+ran mysql 2
+0.032000            0.061000
+ran mysql 3
+0.032000            0.062000
+ran mysql 4
+0.033000            0.062000
+ran mysql 5
+0.032000            0.061000
+ran mysql 6
+0.032000            0.061000
+ran mysql 7
+0.032000            0.062000
+ran mysql 8
+0.032000            0.061000
+ran mysql 9
+0.032000            0.062000
+ran mysql 10
+0.032000            0.061000
+ran mysql 11
+0.032000            0.061000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_big_hash_vs_btree_range.csv
+MYSQL QUERY STARTED
+mysql: [Warning] Using a password on the command line interface can be insecure.
+MYSQL QUERY DONE
+MYSQL QUERY STARTED
+mysql: [Warning] Using a password on the command line interface can be insecure.
+MYSQL QUERY DONE
+Benchmark finished. Results saved to: /home/youssef/dbt/DBTuneSuite2-main/scripts/hash_vs_btree_range/../results/mysql_big_hash_vs_btree_range.csv

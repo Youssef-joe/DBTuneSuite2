@@ -1,0 +1,56 @@
+POSTGRES QUERY STARTED
+PostgreSQL database: tpch_big
+Query File: Without Loop
+Execution Time      Response Time
+ran postgres 1
+0.089000            0.107000
+ran postgres 2
+0.077000            0.094000
+ran postgres 3
+0.075000            0.090000
+ran postgres 4
+0.073000            0.090000
+ran postgres 5
+0.073000            0.090000
+ran postgres 6
+0.084000            0.101000
+ran postgres 7
+0.071000            0.087000
+ran postgres 8
+0.070000            0.087000
+ran postgres 9
+0.071000            0.089000
+ran postgres 10
+0.074000            0.092000
+ran postgres 11
+0.085000            0.102000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_big_looping.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: tpch_big
+Query File: With Loop
+Execution Time      Response Time
+ran postgres 1
+0.027000            1.081000
+ran postgres 2
+0.027000            1.124000
+ran postgres 3
+0.027000            1.109000
+ran postgres 4
+0.029000            1.128000
+ran postgres 5
+0.030000            1.155000
+ran postgres 6
+0.029000            1.145000
+ran postgres 7
+0.029000            1.148000
+ran postgres 8
+0.027000            1.101000
+ran postgres 9
+0.028000            1.130000
+ran postgres 10
+0.037000            1.076000
+ran postgres 11
+0.032000            1.083000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_big_looping.csv

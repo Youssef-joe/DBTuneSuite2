@@ -1,0 +1,23 @@
+dbms,label,iteration,execution_time,response_time
+mysql,All Columns,1,0.113000,0.177000
+mysql,All Columns,2,0.115000,0.178000
+mysql,All Columns,3,0.105000,0.165000
+mysql,All Columns,4,0.110000,0.169000
+mysql,All Columns,5,0.109000,0.171000
+mysql,All Columns,6,0.119000,0.178000
+mysql,All Columns,7,0.120000,0.180000
+mysql,All Columns,8,0.108000,0.168000
+mysql,All Columns,9,0.118000,0.177000
+mysql,All Columns,10,0.119000,0.178000
+mysql,All Columns,11,0.106000,0.166000
+mysql,Needed Columns,1,0.042000,0.057000
+mysql,Needed Columns,2,0.039000,0.055000
+mysql,Needed Columns,3,0.042000,0.059000
+mysql,Needed Columns,4,0.039000,0.057000
+mysql,Needed Columns,5,0.039000,0.055000
+mysql,Needed Columns,6,0.039000,0.056000
+mysql,Needed Columns,7,0.039000,0.056000
+mysql,Needed Columns,8,0.038000,0.055000
+mysql,Needed Columns,9,0.042000,0.059000
+mysql,Needed Columns,10,0.039000,0.056000
+mysql,Needed Columns,11,0.039000,0.056000

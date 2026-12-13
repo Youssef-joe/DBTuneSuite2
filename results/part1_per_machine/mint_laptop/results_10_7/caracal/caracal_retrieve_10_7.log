@@ -1,0 +1,63 @@
+Found module logging(required): Logging
+Found module allocator: Memory Allocator
+Found module coroutine(required): Coroutine Thread Pool
+Found module node-server: Server for a database node
+Found module config(required): Configuration and monitoring interface for the controller WebUI
+Found module tpcc: TPC-C
+Found module ycsb: YCSB (range-partitioned multi-node extension)
+Found module dbtune: DBTuneSuite 2: first paper's tables and SELECT queries through SQLite over Caracal storage
+
+
+Loading logging module...
+Loading coroutine module...
+Loading config module...
+Console Client connecting to controller 127.0.0.1 on port 3148
+[23:53:51.894 thr-267615] Limit number of node to 1
+[23:53:51.897 thr-267615] Starting node server with id 1
+Loading dbtune module...
+Loading node-server module...
+Loading allocator module...
+Initialized 47 metaslabs on numa node 0, memsz = 3221225472 bytes
+chunk_size 32 nr_buffer 0
+chunk_size 64 nr_buffer 0
+chunk_size 128 nr_buffer 0
+chunk_size 256 nr_buffer 0
+chunk_size 512 nr_buffer 0
+[23:53:52.068 thr-267639] 0x4e1090 per_core pool capacity 32768, element size 40
+chunk_size 1024 nr_buffer 0
+chunk_size 2048 nr_buffer 0
+[23:53:52.083 thr-267642] Allocating EpochMemory
+chunk_size 4096 nr_buffer 0
+chunk_size 8192 nr_buffer 0
+chunk_size 16384 nr_buffer 0
+chunk_size 32768 nr_buffer 0
+chunk_size 65536 nr_buffer 0
+chunk_size 131072 nr_buffer 0
+chunk_size 262144 nr_buffer 0
+chunk_size 524288 nr_buffer 0
+chunk_size 1048576 nr_buffer 0
+chunk_size 2097152 nr_buffer 0
+chunk_size 4194304 nr_buffer 0
+chunk_size 8388608 nr_buffer 0
+chunk_size 16777216 nr_buffer 0
+General memory statistics:
+   generic: 3072 MB
+   epoch queue item: 69 MB
+   epoch queue promise: 4 MB
+   txn input and state: 24 MB
+   promise: 1088 MB
+   epoch: 128 MB
+Pool usage statistics:
+    ^pool:contention manager: 0/0 MB used (max 0 MB)
+    ^pool:row entity: 0/64 MB used (max 0 MB)
+    ^pool:vhandle: 0/384 MB used (max 0 MB)
+    ^pool:region: 0/0 MB used (max 0 MB)
+    coroutine: 0/504 MB used (max 2 MB)
+[23:53:52.169 thr-267615] Memory allocated: 5337MB in total
+mmap superpage: Cannot allocate memory
+[23:54:06.521 thr-267618] dbtune: loaded lineitem (6001215 rows) in 14.4 s
+[23:55:17.859 thr-267618] dbtune: All Columns: 6001215 rows in the last statement
+[23:56:39.926 thr-267618] dbtune: All Columns: native 6001215 rows (same), SQL 6001215 rows
+[23:56:56.006 thr-267618] dbtune: Needed Columns: 6001215 rows in the last statement
+[23:57:08.097 thr-267618] dbtune: Needed Columns: native 6001215 rows (same), SQL 6001215 rows
+[23:57:08.154 thr-267615] dbtune: done

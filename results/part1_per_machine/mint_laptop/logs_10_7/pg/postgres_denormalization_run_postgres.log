@@ -1,0 +1,60 @@
+POSTGRES QUERY STARTED
+PostgreSQL database: tpch_big
+Query File: Without Denormalization
+Execution Time      Response Time
+ran postgres 1
+9.616000            11.268000
+ran postgres 2
+9.307000            10.745000
+ran postgres 3
+10.331000            11.968000
+ran postgres 4
+10.642000            12.201000
+ran postgres 5
+10.143000            11.772000
+ran postgres 6
+9.304000            10.932000
+ran postgres 7
+10.271000            11.758000
+ran postgres 8
+10.570000            12.126000
+ran postgres 9
+10.505000            12.036000
+ran postgres 10
+10.620000            12.156000
+ran postgres 11
+10.469000            11.877000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_big_denormalization.csv
+PG QUERY STARTED
+SELECT 6001215
+49.008 0.019 0.006
+PG QUERY DONE
+POSTGRES QUERY STARTED
+PostgreSQL database: tpch_big
+Query File: With Denormalization
+Execution Time      Response Time
+ran postgres 1
+9.060000            10.010000
+ran postgres 2
+9.510000            10.152000
+ran postgres 3
+9.696000            10.265000
+ran postgres 4
+10.727000            11.292000
+ran postgres 5
+9.659000            10.239000
+ran postgres 6
+9.645000            11.458000
+ran postgres 7
+10.292000            12.095000
+ran postgres 8
+10.178000            11.956000
+ran postgres 9
+10.496000            12.079000
+ran postgres 10
+9.231000            10.915000
+ran postgres 11
+10.502000            12.202000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_big_denormalization.csv

@@ -1,0 +1,159 @@
+clustered: loadSsnum in 0.0 s
+    point_sorted: 1 rows
+    point_grouped: 1 rows
+    point_noindex: 1 rows
+    range_sorted: 1001 rows
+    range_noindex: 1001 rows
+    point_sorted                   0.0000 s
+    point_grouped                  0.0000 s
+    point_noindex                  0.0000 s
+    range_sorted                   0.0001 s
+    range_noindex                  0.0001 s
+scanrange: loadEmployee in 0.0 s
+    sorted_1pct: 900 rows
+    noindex_1pct: 900 rows
+    sorted_5pct: 4900 rows
+    noindex_5pct: 4900 rows
+    sorted_10pct: 9900 rows
+    noindex_10pct: 9900 rows
+    sorted_20pct: 19900 rows
+    noindex_20pct: 19900 rows
+    sorted_40pct: 39900 rows
+    noindex_40pct: 39900 rows
+    sorted_1pct                    0.0001 s
+    noindex_1pct                   0.0001 s
+    sorted_5pct                    0.0004 s
+    noindex_5pct                   0.0005 s
+    sorted_10pct                   0.0008 s
+    noindex_10pct                  0.0012 s
+    sorted_20pct                   0.0016 s
+    noindex_20pct                  0.0022 s
+    sorted_40pct                   0.0038 s
+    noindex_40pct                  0.0038 s
+multipoint: loadScanwin in 0.0 s
+    grouped_1pct_v1: 1000 rows
+    noindex_1pct_v1: 1000 rows
+    grouped_1pct_v2: 1000 rows
+    noindex_1pct_v2: 1000 rows
+    grouped_1pct_v3: 1000 rows
+    noindex_1pct_v3: 1000 rows
+    grouped_1pct_v4: 1000 rows
+    noindex_1pct_v4: 1000 rows
+    grouped_1pct_v5: 1000 rows
+    noindex_1pct_v5: 1000 rows
+    grouped_5pct_v1: 5000 rows
+    noindex_5pct_v1: 5000 rows
+    grouped_5pct_v2: 5000 rows
+    noindex_5pct_v2: 5000 rows
+    grouped_5pct_v3: 5000 rows
+    noindex_5pct_v3: 5000 rows
+    grouped_5pct_v4: 5000 rows
+    noindex_5pct_v4: 5000 rows
+    grouped_5pct_v5: 5000 rows
+    noindex_5pct_v5: 5000 rows
+    grouped_10pct_v1: 10000 rows
+    noindex_10pct_v1: 10000 rows
+    grouped_10pct_v2: 10000 rows
+    noindex_10pct_v2: 10000 rows
+    grouped_10pct_v3: 10000 rows
+    noindex_10pct_v3: 10000 rows
+    grouped_10pct_v4: 10000 rows
+    noindex_10pct_v4: 10000 rows
+    grouped_10pct_v5: 10000 rows
+    noindex_10pct_v5: 10000 rows
+    grouped_20pct_v1: 20000 rows
+    noindex_20pct_v1: 20000 rows
+    grouped_20pct_v2: 20000 rows
+    noindex_20pct_v2: 20000 rows
+    grouped_20pct_v3: 20000 rows
+    noindex_20pct_v3: 20000 rows
+    grouped_20pct_v4: 20000 rows
+    noindex_20pct_v4: 20000 rows
+    grouped_20pct_v5: 20000 rows
+    noindex_20pct_v5: 20000 rows
+    grouped_1pct_v1                0.0001 s
+    noindex_1pct_v1                0.0001 s
+    grouped_1pct_v2                0.0001 s
+    noindex_1pct_v2                0.0001 s
+    grouped_1pct_v3                0.0001 s
+    noindex_1pct_v3                0.0001 s
+    grouped_1pct_v4                0.0001 s
+    noindex_1pct_v4                0.0001 s
+    grouped_1pct_v5                0.0001 s
+    noindex_1pct_v5                0.0001 s
+    grouped_5pct_v1                0.0002 s
+    noindex_5pct_v1                0.0002 s
+    grouped_5pct_v2                0.0002 s
+    noindex_5pct_v2                0.0002 s
+    grouped_5pct_v3                0.0002 s
+    noindex_5pct_v3                0.0002 s
+    grouped_5pct_v4                0.0002 s
+    noindex_5pct_v4                0.0002 s
+    grouped_5pct_v5                0.0002 s
+    noindex_5pct_v5                0.0002 s
+    grouped_10pct_v1               0.0003 s
+    noindex_10pct_v1               0.0004 s
+    grouped_10pct_v2               0.0004 s
+    noindex_10pct_v2               0.0004 s
+    grouped_10pct_v3               0.0004 s
+    noindex_10pct_v3               0.0004 s
+    grouped_10pct_v4               0.0004 s
+    noindex_10pct_v4               0.0005 s
+    grouped_10pct_v5               0.0004 s
+    noindex_10pct_v5               0.0005 s
+    grouped_20pct_v1               0.0006 s
+    noindex_20pct_v1               0.0008 s
+    grouped_20pct_v2               0.0007 s
+    noindex_20pct_v2               0.0008 s
+    grouped_20pct_v3               0.0007 s
+    noindex_20pct_v3               0.0008 s
+    grouped_20pct_v4               0.0007 s
+    noindex_20pct_v4               0.0008 s
+    grouped_20pct_v5               0.0007 s
+    noindex_20pct_v5               0.0008 s
+retrieve: loadLineitem in 0.1 s
+    All Columns: 96343 rows
+    Needed Columns: 96343 rows
+    All Columns                    0.0204 s
+    Needed Columns                 0.0008 s
+denorm: loadTpchSmall in 0.0 s
+denorm: loadLineitem in 0.1 s
+denorm: makeDenormalized in 0.0 s
+    Normalized: 23587 rows
+    Denormalized: 23587 rows
+    Normalized                     0.0051 s
+    Denormalized                   0.0041 s
+distinct: loadStudentTechdept in 0.0 s
+    With DISTINCT: 10000 rows
+    Without DISTINCT: 10000 rows
+    With DISTINCT                  0.0002 s
+    Without DISTINCT               0.0002 s
+correlated: loadStudentTechdept in 0.0 s
+    per-group max (update by): 100 rows
+    Join with derived table: 100 rows
+    per-group max (update by)      0.0002 s
+    Join with derived table        0.0001 s
+loop: loadLineitem in 0.1 s
+    loop on the server (each): 199 rows
+    loop on the server (each)      0.0055 s
+    loop in the client             0.0100 s
+vpscan: loadAccount in 0.6 s
+    account all columns: 100000 rows
+    account id balance: 100000 rows
+    account1 id balance: 100000 rows
+    account all columns            0.2730 s
+    account id balance             0.0069 s
+    account1 id balance            0.0043 s
+vppoint: loadAccount in 0.5 s
+    without_vp_n0                  0.0020 s
+    with_vp_n0                     0.0026 s
+    without_vp_n20                 0.0020 s
+    with_vp_n20                    0.0026 s
+    without_vp_n40                 0.0020 s
+    with_vp_n40                    0.0028 s
+    without_vp_n60                 0.0020 s
+    with_vp_n60                    0.0026 s
+    without_vp_n80                 0.0020 s
+    with_vp_n80                    0.0028 s
+    without_vp_n100                0.0020 s
+    with_vp_n100                   0.0027 s

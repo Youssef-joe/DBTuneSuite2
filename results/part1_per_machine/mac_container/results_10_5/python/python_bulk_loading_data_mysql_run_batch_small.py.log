@@ -1,0 +1,105 @@
+=== Testing with BATCH_SIZE=100 ===
+Run #1 with batch size 100
+1.103215 4.226779 OK
+Run #2 with batch size 100
+1.012669 3.812411 OK
+Run #3 with batch size 100
+0.948555 3.567105 OK
+Run #4 with batch size 100
+0.870656 3.212731 OK
+Run #5 with batch size 100
+0.926483 3.432789 OK
+Run #6 with batch size 100
+0.866347 3.650081 OK
+Run #7 with batch size 100
+0.870287 3.285507 OK
+Run #8 with batch size 100
+0.862247 3.179811 OK
+Run #9 with batch size 100
+0.862523 3.244899 OK
+Run #10 with batch size 100
+0.868409 3.247015 OK
+=== Testing with BATCH_SIZE=1000 ===
+Run #1 with batch size 1000
+0.133719 1.404765 OK
+Run #2 with batch size 1000
+0.13323 1.265018 OK
+Run #3 with batch size 1000
+0.109357 1.693303 OK
+Run #4 with batch size 1000
+0.102012 1.004991 OK
+Run #5 with batch size 1000
+0.104578 1.069509 OK
+Run #6 with batch size 1000
+0.105427 1.028558 OK
+Run #7 with batch size 1000
+0.099941 1.007263 OK
+Run #8 with batch size 1000
+0.100258 0.962955 OK
+Run #9 with batch size 1000
+0.100906 0.949122 OK
+Run #10 with batch size 1000
+0.100222 1.013176 OK
+=== Testing with BATCH_SIZE=10000 ===
+Run #1 with batch size 10000
+0.026111 0.695547 OK
+Run #2 with batch size 10000
+0.026231 0.856344 OK
+Run #3 with batch size 10000
+0.025496 0.809578 OK
+Run #4 with batch size 10000
+0.024123 0.759058 OK
+Run #5 with batch size 10000
+0.02406 0.712971 OK
+Run #6 with batch size 10000
+0.026607 1.166603 OK
+Run #7 with batch size 10000
+0.024922 0.74125 OK
+Run #8 with batch size 10000
+0.024482 0.771133 OK
+Run #9 with batch size 10000
+0.024853 0.721341 OK
+Run #10 with batch size 10000
+0.024787 0.69109 OK
+=== Testing with BATCH_SIZE=50000 ===
+Run #1 with batch size 50000
+0.024148 0.749085 OK
+Run #2 with batch size 50000
+0.018794 0.837826 OK
+Run #3 with batch size 50000
+0.01634 0.944225 OK
+Run #4 with batch size 50000
+0.016251 0.838198 OK
+Run #5 with batch size 50000
+0.016985 0.713178 OK
+Run #6 with batch size 50000
+0.016934 0.814285 OK
+Run #7 with batch size 50000
+0.016653 0.700423 OK
+Run #8 with batch size 50000
+0.016615 0.681465 OK
+Run #9 with batch size 50000
+0.016541 0.738195 OK
+Run #10 with batch size 50000
+0.016845 0.885367 OK
+=== Testing with BATCH_SIZE=100000 ===
+Run #1 with batch size 100000
+0.014847 0.721033 OK
+Run #2 with batch size 100000
+0.015271 0.793922 OK
+Run #3 with batch size 100000
+0.015776 1.076288 OK
+Run #4 with batch size 100000
+0.014685 0.794239 OK
+Run #5 with batch size 100000
+0.013894 0.679918 OK
+Run #6 with batch size 100000
+0.014985 0.784092 OK
+Run #7 with batch size 100000
+0.016429 0.919441 OK
+Run #8 with batch size 100000
+0.014885 0.77623 OK
+Run #9 with batch size 100000
+0.014628 0.679781 OK
+Run #10 with batch size 100000
+0.017722 0.686572 OK

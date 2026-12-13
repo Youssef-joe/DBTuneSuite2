@@ -1,0 +1,56 @@
+DUCKDB QUERY STARTED
+DuckDB database: /root/dbt/data/duckdb/student_techdept_small.duckdb
+Query File: With Distinct
+Execution Time      Response Time
+ran duckdb 1
+0.099000            0.066000
+ran duckdb 2
+0.083000            0.056000
+ran duckdb 3
+0.087000            0.057000
+ran duckdb 4
+0.085000            0.055000
+ran duckdb 5
+0.080000            0.058000
+ran duckdb 6
+0.092000            0.058000
+ran duckdb 7
+0.081000            0.056000
+ran duckdb 8
+0.092000            0.057000
+ran duckdb 9
+0.094000            0.057000
+ran duckdb 10
+0.090000            0.057000
+ran duckdb 11
+0.083000            0.055000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_unneeded_distinct.csv
+DUCKDB QUERY STARTED
+DuckDB database: /root/dbt/data/duckdb/student_techdept_small.duckdb
+Query File: Without Distinct
+Execution Time      Response Time
+ran duckdb 1
+0.091000            0.059000
+ran duckdb 2
+0.075000            0.054000
+ran duckdb 3
+0.076000            0.054000
+ran duckdb 4
+0.083000            0.055000
+ran duckdb 5
+0.072000            0.053000
+ran duckdb 6
+0.078000            0.054000
+ran duckdb 7
+0.073000            0.053000
+ran duckdb 8
+0.084000            0.056000
+ran duckdb 9
+0.074000            0.063000
+ran duckdb 10
+0.087000            0.055000
+ran duckdb 11
+0.076000            0.053000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_unneeded_distinct.csv

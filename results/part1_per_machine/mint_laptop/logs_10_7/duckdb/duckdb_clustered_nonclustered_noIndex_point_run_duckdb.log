@@ -1,0 +1,85 @@
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/employees
+Query File: clustered
+Execution Time      Response Time
+ran duckdb 1
+0.049000            0.055000
+ran duckdb 2
+0.043000            0.040000
+ran duckdb 3
+0.043000            0.040000
+ran duckdb 4
+0.044000            0.040000
+ran duckdb 5
+0.042000            0.039000
+ran duckdb 6
+0.042000            0.040000
+ran duckdb 7
+0.043000            0.039000
+ran duckdb 8
+0.044000            0.040000
+ran duckdb 9
+0.044000            0.039000
+ran duckdb 10
+0.043000            0.040000
+ran duckdb 11
+0.043000            0.040000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_clustered_nonclustered_noindex_point.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/employees
+Query File: non-clustered
+Execution Time      Response Time
+ran duckdb 1
+0.045000            0.054000
+ran duckdb 2
+0.052000            0.052000
+ran duckdb 3
+0.043000            0.039000
+ran duckdb 4
+0.047000            0.046000
+ran duckdb 5
+0.045000            0.041000
+ran duckdb 6
+0.044000            0.041000
+ran duckdb 7
+0.045000            0.041000
+ran duckdb 8
+0.042000            0.040000
+ran duckdb 9
+0.047000            0.048000
+ran duckdb 10
+0.045000            0.041000
+ran duckdb 11
+0.044000            0.045000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_clustered_nonclustered_noindex_point.csv
+DUCKDB QUERY STARTED
+DuckDB database: /home/youssef/dbt/duckdb/employees
+Query File: noindex
+Execution Time      Response Time
+ran duckdb 1
+0.060000            0.047000
+ran duckdb 2
+0.052000            0.041000
+ran duckdb 3
+0.052000            0.041000
+ran duckdb 4
+0.062000            0.048000
+ran duckdb 5
+0.052000            0.042000
+ran duckdb 6
+0.053000            0.041000
+ran duckdb 7
+0.052000            0.041000
+ran duckdb 8
+0.052000            0.041000
+ran duckdb 9
+0.060000            0.047000
+ran duckdb 10
+0.054000            0.041000
+ran duckdb 11
+0.052000            0.042000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_clustered_nonclustered_noindex_point.csv
+DuckDB clustered/non-clustered/noindex (point) benchmark finished. Results saved to: /home/youssef/dbt/DBTuneSuite2-main/scripts/clustered_nonclustered_noIndex/point/../../results/duckdb_clustered_nonclustered_noindex_point.csv

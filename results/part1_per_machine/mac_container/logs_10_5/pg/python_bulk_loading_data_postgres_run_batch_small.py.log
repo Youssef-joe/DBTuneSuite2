@@ -1,0 +1,11 @@
+=== Testing with BATCH_SIZE=100 ===
+Run #1 with batch size 100
+[ERROR] COPY failed on: batches/batch_aaaaa
+Traceback (most recent call last):
+  File "/root/dbt/DBTuneSuite2/scripts/bulk_loading_data/postgres/run_batch_small.py", line 82, in <module>
+    copy_batch(cur, str(batch_file))
+  File "/root/dbt/DBTuneSuite2/scripts/bulk_loading_data/postgres/run_batch_small.py", line 56, in copy_batch
+    cur.execute(copy_sql)
+psycopg2.errors.InsufficientPrivilege: could not open file "/root/dbt/DBTuneSuite2/scripts/bulk_loading_data/postgres/batches/batch_aaaaa" for reading: Permission denied
+HINT:  COPY FROM instructs the PostgreSQL server process to read a file. You may want a client-side facility such as psql's \copy.
+

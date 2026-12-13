@@ -1,0 +1,56 @@
+MYSQL QUERY STARTED
+MySQL database: tpch_big
+Query File: All Columns
+Execution Time      Response Time
+ran mysql 1
+0.119000            0.213000
+ran mysql 2
+0.122000            0.225000
+ran mysql 3
+0.135000            0.235000
+ran mysql 4
+0.136000            0.240000
+ran mysql 5
+0.137000            0.240000
+ran mysql 6
+0.135000            0.238000
+ran mysql 7
+0.132000            0.239000
+ran mysql 8
+0.130000            0.233000
+ran mysql 9
+0.119000            0.223000
+ran mysql 10
+0.124000            0.228000
+ran mysql 11
+0.120000            0.218000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_big_retrieve_needed_columns.csv
+MYSQL QUERY STARTED
+MySQL database: tpch_big
+Query File: Needed Columns
+Execution Time      Response Time
+ran mysql 1
+0.043000            0.071000
+ran mysql 2
+0.044000            0.073000
+ran mysql 3
+0.046000            0.074000
+ran mysql 4
+0.045000            0.073000
+ran mysql 5
+0.044000            0.071000
+ran mysql 6
+0.045000            0.071000
+ran mysql 7
+0.059000            0.092000
+ran mysql 8
+0.046000            0.075000
+ran mysql 9
+0.045000            0.072000
+ran mysql 10
+0.043000            0.071000
+ran mysql 11
+0.049000            0.082000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_big_retrieve_needed_columns.csv

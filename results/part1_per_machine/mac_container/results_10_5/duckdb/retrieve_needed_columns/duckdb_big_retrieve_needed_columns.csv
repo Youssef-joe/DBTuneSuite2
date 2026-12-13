@@ -1,0 +1,23 @@
+dbms,label,iteration,execution_time,response_time
+duckdb,All Columns,1,0.312000,0.224000
+duckdb,All Columns,2,0.308000,0.216000
+duckdb,All Columns,3,0.263000,0.212000
+duckdb,All Columns,4,0.299000,0.217000
+duckdb,All Columns,5,0.303000,0.215000
+duckdb,All Columns,6,0.311000,0.226000
+duckdb,All Columns,7,0.280000,0.228000
+duckdb,All Columns,8,0.311000,0.232000
+duckdb,All Columns,9,0.244000,0.206000
+duckdb,All Columns,10,0.307000,0.228000
+duckdb,All Columns,11,0.322000,0.232000
+duckdb,Needed Columns,1,0.131000,0.100000
+duckdb,Needed Columns,2,0.126000,0.099000
+duckdb,Needed Columns,3,0.131000,0.101000
+duckdb,Needed Columns,4,0.124000,0.100000
+duckdb,Needed Columns,5,0.130000,0.099000
+duckdb,Needed Columns,6,0.125000,0.098000
+duckdb,Needed Columns,7,0.121000,0.097000
+duckdb,Needed Columns,8,0.127000,0.106000
+duckdb,Needed Columns,9,0.144000,0.110000
+duckdb,Needed Columns,10,0.137000,0.101000
+duckdb,Needed Columns,11,0.126000,0.097000

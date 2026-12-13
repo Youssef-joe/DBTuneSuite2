@@ -1,0 +1,56 @@
+MYSQL QUERY STARTED
+MySQL database: employee_big
+Query File: Without cursor
+Execution Time      Response Time
+ran mysql 1
+27.685000            34.822000
+ran mysql 2
+4.332000            11.646000
+ran mysql 3
+4.161000            10.244000
+ran mysql 4
+4.148000            10.255000
+ran mysql 5
+4.303000            10.314000
+ran mysql 6
+5.453000            12.078000
+ran mysql 7
+4.388000            10.707000
+ran mysql 8
+4.524000            11.036000
+ran mysql 9
+4.177000            10.648000
+ran mysql 10
+4.387000            10.816000
+ran mysql 11
+4.154000            10.329000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_big_cursor.csv
+MYSQL QUERY STARTED
+MySQL database: employee_big
+Query File: With cursor
+Execution Time      Response Time
+ran mysql 1
+43.181000            82.565000
+ran mysql 2
+43.396000            77.804000
+ran mysql 3
+42.961000            77.073000
+ran mysql 4
+43.022000            77.333000
+ran mysql 5
+42.973000            76.953000
+ran mysql 6
+43.021000            76.978000
+ran mysql 7
+43.314000            76.463000
+ran mysql 8
+42.809000            76.977000
+ran mysql 9
+42.903000            76.199000
+ran mysql 10
+43.185000            77.457000
+ran mysql 11
+42.959000            76.976000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_big_cursor.csv

@@ -1,0 +1,84 @@
+MYSQL QUERY STARTED
+MySQL database: student_techdept_small
+Query File: Correlated Subquery
+Execution Time      Response Time
+ran mysql 1
+0.005000            30.127000
+ran mysql 2
+0.006000            29.616000
+ran mysql 3
+0.006000            30.133000
+ran mysql 4
+0.005000            29.862000
+ran mysql 5
+0.006000            30.351000
+ran mysql 6
+0.005000            30.402000
+ran mysql 7
+0.005000            29.802000
+ran mysql 8
+0.007000            29.695000
+ran mysql 9
+0.006000            29.823000
+ran mysql 10
+0.006000            30.084000
+ran mysql 11
+0.005000            30.147000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_small_correlated_subquery.csv
+MYSQL QUERY STARTED
+MySQL database: student_techdept_small
+Query File: Using Temporary Table
+Execution Time      Response Time
+ran mysql 1
+0.006000            0.023000
+ran mysql 2
+0.005000            0.021000
+ran mysql 3
+0.005000            0.024000
+ran mysql 4
+0.005000            0.022000
+ran mysql 5
+0.006000            0.022000
+ran mysql 6
+0.006000            0.023000
+ran mysql 7
+0.006000            0.023000
+ran mysql 8
+0.005000            0.022000
+ran mysql 9
+0.006000            0.022000
+ran mysql 10
+0.006000            0.023000
+ran mysql 11
+0.007000            0.024000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_small_correlated_subquery.csv
+MYSQL QUERY STARTED
+MySQL database: student_techdept_small
+Query File: Using WITH Clause
+Execution Time      Response Time
+ran mysql 1
+0.005000            0.023000
+ran mysql 2
+0.006000            0.021000
+ran mysql 3
+0.006000            0.024000
+ran mysql 4
+0.006000            0.022000
+ran mysql 5
+0.006000            0.025000
+ran mysql 6
+0.007000            0.024000
+ran mysql 7
+0.007000            0.025000
+ran mysql 8
+0.006000            0.023000
+ran mysql 9
+0.005000            0.023000
+ran mysql 10
+0.006000            0.023000
+ran mysql 11
+0.006000            0.022000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_small_correlated_subquery.csv

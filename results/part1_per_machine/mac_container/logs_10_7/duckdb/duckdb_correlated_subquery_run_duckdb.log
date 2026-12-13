@@ -1,0 +1,84 @@
+DUCKDB QUERY STARTED
+DuckDB database: /root/dbt/data/duckdb/student_techdept_small
+Query File: Correlated Subquery
+Execution Time      Response Time
+ran duckdb 1
+0.203000            0.138000
+ran duckdb 2
+0.092000            0.057000
+ran duckdb 3
+0.096000            0.059000
+ran duckdb 4
+0.096000            0.063000
+ran duckdb 5
+0.093000            0.059000
+ran duckdb 6
+0.093000            0.058000
+ran duckdb 7
+0.095000            0.059000
+ran duckdb 8
+0.091000            0.057000
+ran duckdb 9
+0.097000            0.059000
+ran duckdb 10
+0.094000            0.059000
+ran duckdb 11
+0.093000            0.056000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_correlated_subquery.csv
+DUCKDB QUERY STARTED
+DuckDB database: /root/dbt/data/duckdb/student_techdept_small
+Query File: Using Temporary Table
+Execution Time      Response Time
+ran duckdb 1
+0.092000            0.067000
+ran duckdb 2
+0.096000            0.059000
+ran duckdb 3
+0.094000            0.058000
+ran duckdb 4
+0.101000            0.062000
+ran duckdb 5
+0.090000            0.059000
+ran duckdb 6
+0.093000            0.059000
+ran duckdb 7
+0.094000            0.056000
+ran duckdb 8
+0.096000            0.059000
+ran duckdb 9
+0.094000            0.058000
+ran duckdb 10
+0.095000            0.058000
+ran duckdb 11
+0.094000            0.059000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_correlated_subquery.csv
+DUCKDB QUERY STARTED
+DuckDB database: /root/dbt/data/duckdb/student_techdept_small
+Query File: Using WITH Clause
+Execution Time      Response Time
+ran duckdb 1
+0.096000            0.063000
+ran duckdb 2
+0.102000            0.073000
+ran duckdb 3
+0.103000            0.068000
+ran duckdb 4
+0.103000            0.067000
+ran duckdb 5
+0.100000            0.059000
+ran duckdb 6
+0.092000            0.063000
+ran duckdb 7
+0.102000            0.064000
+ran duckdb 8
+0.098000            0.059000
+ran duckdb 9
+0.097000            0.072000
+ran duckdb 10
+0.108000            0.072000
+ran duckdb 11
+0.091000            0.058000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_correlated_subquery.csv

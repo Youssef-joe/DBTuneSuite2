@@ -1,0 +1,15 @@
+
+=== Method 1: COPY FROM (client-side) ===
+
+[COPY] Run #1
+Traceback (most recent call last):
+  File "/root/dbt/DBTuneSuite2/scripts/bulk_loading_data/postgres/run_direct_path_small.py", line 122, in <module>
+    run_combined_experiment(tbl_file_path)
+  File "/root/dbt/DBTuneSuite2/scripts/bulk_loading_data/postgres/run_direct_path_small.py", line 93, in run_combined_experiment
+    response_time, execution_time = load_data_copy(tbl_file_path, conn)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/dbt/DBTuneSuite2/scripts/bulk_loading_data/postgres/run_direct_path_small.py", line 42, in load_data_copy
+    cursor.execute(
+psycopg2.errors.InsufficientPrivilege: could not open file "/root/dbt/data/mdata5/tpch_small/lineitem.tbl" for reading: Permission denied
+HINT:  COPY FROM instructs the PostgreSQL server process to read a file. You may want a client-side facility such as psql's \copy.
+

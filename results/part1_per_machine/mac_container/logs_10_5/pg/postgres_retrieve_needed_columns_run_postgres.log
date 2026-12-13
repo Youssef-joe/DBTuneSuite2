@@ -1,0 +1,56 @@
+POSTGRES QUERY STARTED
+PostgreSQL database: tpch_big
+Query File: All Columns
+Execution Time      Response Time
+ran postgres 1
+0.719000            0.785000
+ran postgres 2
+0.732000            0.798000
+ran postgres 3
+0.723000            0.796000
+ran postgres 4
+0.715000            0.781000
+ran postgres 5
+0.717000            0.776000
+ran postgres 6
+0.722000            0.797000
+ran postgres 7
+0.700000            0.759000
+ran postgres 8
+0.730000            0.798000
+ran postgres 9
+0.711000            0.770000
+ran postgres 10
+0.724000            0.788000
+ran postgres 11
+0.733000            0.790000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_big_retrieve_needed_columns.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: tpch_big
+Query File: Needed Columns
+Execution Time      Response Time
+ran postgres 1
+0.215000            0.254000
+ran postgres 2
+0.218000            0.257000
+ran postgres 3
+0.211000            0.251000
+ran postgres 4
+0.230000            0.271000
+ran postgres 5
+0.214000            0.253000
+ran postgres 6
+0.238000            0.279000
+ran postgres 7
+0.208000            0.244000
+ran postgres 8
+0.231000            0.269000
+ran postgres 9
+0.211000            0.250000
+ran postgres 10
+0.220000            0.263000
+ran postgres 11
+0.210000            0.251000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_big_retrieve_needed_columns.csv

@@ -1,0 +1,81 @@
+duckdb  covering_index                           run_duckdb.sh          exit 0
+          non-clustered non-covering         0.0572 s
+          ordered covering                   0.0558 s
+          unordered covering                 0.0548 s
+duckdb  clustered_nonclustered_noIndex/point     run_duckdb.sh          exit 0
+          clustered                          0.0548 s
+          noindex                            0.0605 s
+          non-clustered                      0.0551 s
+duckdb  clustered_nonclustered_noIndex/range     run_duckdb.sh          exit 0
+          clustered                          0.0564 s
+          noindex                            0.0573 s
+          non-clustered                      0.0568 s
+duckdb  fraction_scan_win/multipoint             run_duckdb.sh          exit 0
+          noindex_10pct                      0.0626 s
+          noindex_1pct                       0.0574 s
+          noindex_20pct                      0.0714 s
+          noindex_5pct                       0.0598 s
+          non-clustered_10pct                0.0636 s
+          non-clustered_1pct                 0.0567 s
+          non-clustered_20pct                0.0703 s
+          non-clustered_5pct                 0.0601 s
+duckdb  fraction_scan_win/range                  run_duckdb.sh          exit 0
+          noindex_10pct                      0.0616 s
+          noindex_1pct                       0.0566 s
+          noindex_20pct                      0.0674 s
+          noindex_40pct                      0.0771 s
+          noindex_5pct                       0.0580 s
+          non-clustered_10pct                0.0626 s
+          non-clustered_1pct                 0.0576 s
+          non-clustered_20pct                0.0665 s
+          non-clustered_40pct                0.0767 s
+          non-clustered_5pct                 0.0603 s
+duckdb  correlated_subquery                      run_duckdb.sh          exit 0
+          Correlated Subquery                0.0589 s
+          Using Temporary Table              0.0586 s
+          Using WITH Clause                  0.0582 s
+duckdb  unneeded_distinct_eliminate              run_duckdb.sh          exit 0
+          With Distinct                      0.0555 s
+          Without Distinct                   0.0578 s
+duckdb  retrieve_needed_columns                  run_duckdb.sh          exit 0
+          All Columns                        0.2212 s
+          Needed Columns                     0.1008 s
+duckdb  denormalization                          run_duckdb.sh          exit 0
+          With Denormalization               0.1180 s
+          Without Denormalization            0.1135 s
+duckdb  vertical_partition_scan                  run_duckdb_small.sh    exit 0
+          with_vp_all_fields                 1.6384 s
+          with_vp_partial_fields             0.0728 s
+          without_vp_all_fields              1.4544 s
+          without_vp_partial_fields          0.0741 s
+duckdb  vertical_partition_scan                  run_duckdb_big.sh      exit 0
+          with_vp_all_fields                 1.6454 s
+          with_vp_partial_fields             0.0721 s
+          without_vp_all_fields              1.5021 s
+          without_vp_partial_fields          0.0753 s
+duckdb  vertical_partition_point                 run_duckdb_small.sh    exit 0
+          queries/with_vp/n0.txt             0.1955 s
+          queries/with_vp/n100.txt           0.1130 s
+          queries/with_vp/n20.txt            0.1774 s
+          queries/with_vp/n40.txt            0.1620 s
+          queries/with_vp/n60.txt            0.1496 s
+          queries/with_vp/n80.txt            0.1322 s
+          queries/without_vp/n0.txt          0.1304 s
+          queries/without_vp/n100.txt        0.1180 s
+          queries/without_vp/n20.txt         0.1278 s
+          queries/without_vp/n40.txt         0.1273 s
+          queries/without_vp/n60.txt         0.1227 s
+          queries/without_vp/n80.txt         0.1215 s
+duckdb  vertical_partition_point                 run_duckdb_big.sh      exit 0
+          queries/with_vp/n0.txt             0.1853 s
+          queries/with_vp/n100.txt           0.1175 s
+          queries/with_vp/n20.txt            0.1729 s
+          queries/with_vp/n40.txt            0.1592 s
+          queries/with_vp/n60.txt            0.1579 s
+          queries/with_vp/n80.txt            0.1354 s
+          queries/without_vp/n0.txt          0.1315 s
+          queries/without_vp/n100.txt        0.1152 s
+          queries/without_vp/n20.txt         0.1297 s
+          queries/without_vp/n40.txt         0.1275 s
+          queries/without_vp/n60.txt         0.1239 s
+          queries/without_vp/n80.txt         0.1211 s

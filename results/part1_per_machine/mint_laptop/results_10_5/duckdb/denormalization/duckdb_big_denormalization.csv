@@ -1,0 +1,23 @@
+dbms,label,iteration,execution_time,response_time
+duckdb,Without Denormalization,1,0.094000,0.090000
+duckdb,Without Denormalization,2,0.090000,0.087000
+duckdb,Without Denormalization,3,0.091000,0.088000
+duckdb,Without Denormalization,4,0.091000,0.086000
+duckdb,Without Denormalization,5,0.092000,0.088000
+duckdb,Without Denormalization,6,0.091000,0.088000
+duckdb,Without Denormalization,7,0.094000,0.090000
+duckdb,Without Denormalization,8,0.097000,0.093000
+duckdb,Without Denormalization,9,0.091000,0.087000
+duckdb,Without Denormalization,10,0.099000,0.094000
+duckdb,Without Denormalization,11,0.101000,0.096000
+duckdb,With Denormalization,1,0.092000,0.078000
+duckdb,With Denormalization,2,0.093000,0.078000
+duckdb,With Denormalization,3,0.087000,0.084000
+duckdb,With Denormalization,4,0.089000,0.085000
+duckdb,With Denormalization,5,0.097000,0.083000
+duckdb,With Denormalization,6,0.089000,0.085000
+duckdb,With Denormalization,7,0.091000,0.088000
+duckdb,With Denormalization,8,0.095000,0.092000
+duckdb,With Denormalization,9,0.089000,0.086000
+duckdb,With Denormalization,10,0.098000,0.095000
+duckdb,With Denormalization,11,0.097000,0.080000

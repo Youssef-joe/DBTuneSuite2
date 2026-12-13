@@ -1,0 +1,58 @@
+MYSQL QUERY STARTED
+MySQL database: tpch_big
+Query File: Without Denormalization
+Execution Time      Response Time
+ran mysql 1
+1.707000            15.930000
+ran mysql 2
+1.705000            15.527000
+ran mysql 3
+1.672000            15.653000
+ran mysql 4
+1.700000            15.135000
+ran mysql 5
+1.706000            15.232000
+ran mysql 6
+1.625000            16.157000
+ran mysql 7
+1.692000            15.415000
+ran mysql 8
+1.578000            15.713000
+ran mysql 9
+1.583000            15.113000
+ran mysql 10
+1.600000            15.149000
+ran mysql 11
+1.561000            15.150000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_big_denormalization.csv
+MYSQL QUERY STARTED
+MYSQL QUERY DONE
+MYSQL QUERY STARTED
+MySQL database: tpch_big
+Query File: With Denormalization
+Execution Time      Response Time
+ran mysql 1
+1.527000            7.921000
+ran mysql 2
+1.589000            9.284000
+ran mysql 3
+1.577000            8.457000
+ran mysql 4
+1.553000            10.374000
+ran mysql 5
+1.574000            8.040000
+ran mysql 6
+1.589000            8.401000
+ran mysql 7
+1.551000            10.240000
+ran mysql 8
+1.594000            8.371000
+ran mysql 9
+1.571000            10.155000
+ran mysql 10
+1.568000            7.602000
+ran mysql 11
+1.573000            8.750000
+MYSQL QUERY DONE
+Results saved to: ./results/mysql_big_denormalization.csv

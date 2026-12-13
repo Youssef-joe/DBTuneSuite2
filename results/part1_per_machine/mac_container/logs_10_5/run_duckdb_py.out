@@ -1,0 +1,12 @@
+python  bulk_loading_data                        duckdb/path.py               exit 0
+          Results for COPY FROM (LOAD DATA):
+            Response Times: [0.22618865966796875, 0.2809488773345947, 0.20609688758850098, 0.27382659912109375, 0.20995640754699707, 0.26396608352661133, 0.19211316108703
+          Results for batch insert (batch_size=100):
+            Response Times: [219.07014560699463, 218.69254541397095, 219.27373337745667, 218.7799837589264, 218.00974369049072, 217.98908019065857, 218.53035259246826, 21
+python  bulk_loading_data                        duckdb/batch.py              exit 0
+          Real Time: 392.821818s
+          Real Time: 344.517735s
+          Real Time: 305.183505s
+          Real Time: 303.663517s
+          Real Time: 305.124847s
+          Real Time: 301.915789s

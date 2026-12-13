@@ -1,0 +1,140 @@
+
+[Run 1/10] Running experiment with NO INDEX (Postgres)...
+Process 1 completed 100 queries.
+Process 2 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.0180 seconds
+  Execution Time (CPU):   0.0033 seconds
+
+[Run 2/10] Running experiment with NO INDEX (Postgres)...
+Process 1 completed 100 queries.
+Process 2 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.0150 seconds
+  Execution Time (CPU):   0.0022 seconds
+
+[Run 3/10] Running experiment with NO INDEX (Postgres)...
+Process 1 completed 100 queries.
+Process 2 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.0156 seconds
+  Execution Time (CPU):   0.0023 seconds
+
+[Run 4/10] Running experiment with NO INDEX (Postgres)...
+Process 1 completed 100 queries.
+Process 2 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.0162 seconds
+  Execution Time (CPU):   0.0032 seconds
+
+[Run 5/10] Running experiment with NO INDEX (Postgres)...
+Process 1 completed 100 queries.
+Process 2 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.0159 seconds
+  Execution Time (CPU):   0.0023 seconds
+
+[Run 6/10] Running experiment with NO INDEX (Postgres)...
+Process 2 completed 100 queries.Process 1 completed 100 queries.
+
+Experiment completed.
+  Response Time (Real):   0.0172 seconds
+  Execution Time (CPU):   0.0035 seconds
+
+[Run 7/10] Running experiment with NO INDEX (Postgres)...
+Process 1 completed 100 queries.
+Process 2 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.0162 seconds
+  Execution Time (CPU):   0.0023 seconds
+
+[Run 8/10] Running experiment with NO INDEX (Postgres)...
+Process 1 completed 100 queries.
+Process 2 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.0167 seconds
+  Execution Time (CPU):   0.0025 seconds
+
+[Run 9/10] Running experiment with NO INDEX (Postgres)...
+Process 2 completed 100 queries.
+Process 1 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.0164 seconds
+  Execution Time (CPU):   0.0023 seconds
+
+[Run 10/10] Running experiment with NO INDEX (Postgres)...
+Process 2 completed 100 queries.Process 1 completed 100 queries.
+
+Experiment completed.
+  Response Time (Real):   0.0156 seconds
+  Execution Time (CPU):   0.0032 seconds
+
+[Run 1/10] Running experiment with INDEX (Postgres)...
+Process 1 completed 100 queries.
+Process 2 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.0121 seconds
+  Execution Time (CPU):   0.0036 seconds
+
+[Run 2/10] Running experiment with INDEX (Postgres)...
+Process 1 completed 100 queries.
+Process 2 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.0118 seconds
+  Execution Time (CPU):   0.0035 seconds
+
+[Run 3/10] Running experiment with INDEX (Postgres)...
+Process 1 completed 100 queries.
+Process 2 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.0104 seconds
+  Execution Time (CPU):   0.0023 seconds
+
+[Run 4/10] Running experiment with INDEX (Postgres)...
+Process 1 completed 100 queries.
+Process 2 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.0107 seconds
+  Execution Time (CPU):   0.0022 seconds
+
+[Run 5/10] Running experiment with INDEX (Postgres)...
+Process 1 completed 100 queries.
+Process 2 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.0112 seconds
+  Execution Time (CPU):   0.0030 seconds
+
+[Run 6/10] Running experiment with INDEX (Postgres)...
+Process 1 completed 100 queries.
+Process 2 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.0107 seconds
+  Execution Time (CPU):   0.0022 seconds
+
+[Run 7/10] Running experiment with INDEX (Postgres)...
+Process 1 completed 100 queries.
+Process 2 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.0107 seconds
+  Execution Time (CPU):   0.0022 seconds
+
+[Run 8/10] Running experiment with INDEX (Postgres)...
+Process 1 completed 100 queries.
+Process 2 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.0108 seconds
+  Execution Time (CPU):   0.0022 seconds
+
+[Run 9/10] Running experiment with INDEX (Postgres)...
+Process 1 completed 100 queries.
+Process 2 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.0108 seconds
+  Execution Time (CPU):   0.0023 seconds
+
+[Run 10/10] Running experiment with INDEX (Postgres)...
+Process 1 completed 100 queries.
+Process 2 completed 100 queries.
+Experiment completed.
+  Response Time (Real):   0.0109 seconds
+  Execution Time (CPU):   0.0021 seconds

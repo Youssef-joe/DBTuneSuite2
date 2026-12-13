@@ -1,0 +1,150 @@
+Found module logging(required): Logging
+Found module allocator: Memory Allocator
+Found module coroutine(required): Coroutine Thread Pool
+Found module node-server: Server for a database node
+Found module config(required): Configuration and monitoring interface for the controller WebUI
+Found module tpcc: TPC-C
+Found module ycsb: YCSB (range-partitioned multi-node extension)
+Found module dbtune: DBTuneSuite 2: first paper's tables and SELECT queries through SQLite over Caracal storage
+
+
+Loading logging module...
+Loading coroutine module...
+Loading config module...
+Fail to mbind on address 0x7f5664800000 length 528482304 numa_node 0
+Console Client connecting to controller 127.0.0.1 on port 3148
+[08:49:55.345 thr-10039] Limit number of node to 1
+Fail to mbind on address 0x7f5688143000 length 262144 numa_node 0
+Fail to mbind on address 0x7f5654400000 length 35651584 numa_node 0
+[08:49:55.349 thr-10039] Starting node server with id 1
+Loading dbtune module...
+Loading node-server module...
+Loading allocator module...
+Fail to mbind on address 0x7f53f7600000 length 9663676416 numa_node 0
+Fail to mbind on address 0x7f53e2000000 length 33554432 numa_node 0
+Initialized 143 metaslabs on numa node 0, memsz = 9663676416 bytes
+chunk_size 32 nr_buffer 0
+chunk_size 64 nr_buffer 0
+chunk_size 128 nr_buffer 0
+chunk_size 256 nr_buffer 0
+[08:49:55.943 thr-10063] 0x4e1050 per_core pool capacity 32768, element size 40
+Fail to mbind on address 0x7f53d6000000 length 134217728 numa_node 0
+Fail to mbind on address 0x7f53d4800000 length 25165824 numa_node 0
+Fail to mbind on address 0x7f568c4b7000 length 8192 numa_node 0
+chunk_size 512 nr_buffer 0
+[08:49:55.975 thr-10064] Allocating EpochMemory
+Fail to mbind on address 0x7f53cbe00000 length 16777216 numa_node 0
+Fail to mbind on address 0x7f53cce00000 length 16777216 numa_node 0
+Fail to mbind on address 0x7f53cde00000 length 16777216 numa_node 0
+Fail to mbind on address 0x7f53cee00000 length 16777216 numa_node 0
+Fail to mbind on address 0x7f53cfe00000 length 16777216 numa_node 0
+Fail to mbind on address 0x7f53d0e00000 length 16777216 numa_node 0
+Fail to mbind on address 0x7f53d1e00000 length 16777216 numa_node 0
+Fail to mbind on address 0x7f53d2e00000 length 16777216 numa_node 0
+Fail to mbind on address 0x7f53c3e00000 length 134217728 numa_node 0
+Fail to mbind on address 0x7f53c1e00000 length 33554432 numa_node 0
+mbind: Function not implemented
+Fail to mbind on address 0x7f56880df000 length 262144 numa_node 0
+Fail to mbind on address 0x7f53ba000000 length 33554432 numa_node 0
+Fail to mbind on address 0x7f53a4000000 length 134217728 numa_node 0
+Fail to mbind on address 0x7f568805b000 length 524288 numa_node 0
+Fail to mbind on address 0x7f5664079000 length 1601536 numa_node 0
+Fail to mbind on address 0x7f568801b000 length 262144 numa_node 0
+Fail to mbind on address 0x7f5654200000 length 2097152 numa_node 0
+Fail to mbind on address 0x7f5664039000 length 262144 numa_node 0
+Fail to mbind on address 0x7f565677d000 length 524288 numa_node 0
+Fail to mbind on address 0x7f5654079000 length 1601536 numa_node 0
+Fail to mbind on address 0x7f565673d000 length 262144 numa_node 0
+mbind: Function not implemented
+Fail to mbind on address 0x7f539c000000 length 134217728 numa_node 0
+Fail to mbind on address 0x7f53b2000000 length 33554432 numa_node 0
+Fail to mbind on address 0x7f53f4200000 length 2097152 numa_node 0
+Fail to mbind on address 0x7f5394000000 length 134217728 numa_node 0
+Fail to mbind on address 0x7f5392000000 length 33554432 numa_node 0
+Fail to mbind on address 0x7f538a000000 length 134217728 numa_node 0
+Fail to mbind on address 0x7f5382000000 length 134217728 numa_node 0
+Fail to mbind on address 0x7f56566fd000 length 262144 numa_node 0
+Fail to mbind on address 0x7f5380000000 length 33554432 numa_node 0
+Fail to mbind on address 0x7f5378000000 length 134217728 numa_node 0
+Fail to mbind on address 0x7f565667d000 length 524288 numa_node 0
+Fail to mbind on address 0x7f5637678000 length 1601536 numa_node 0
+Fail to mbind on address 0x7f565663d000 length 262144 numa_node 0
+Fail to mbind on address 0x7f53ec400000 length 2097152 numa_node 0
+Fail to mbind on address 0x7f5654039000 length 262144 numa_node 0
+Fail to mbind on address 0x7f53f457a000 length 524288 numa_node 0
+Fail to mbind on address 0x7f53f4079000 length 1601536 numa_node 0
+Fail to mbind on address 0x7f5637638000 length 262144 numa_node 0
+Fail to mbind on address 0x7f5376000000 length 33554432 numa_node 0
+Fail to mbind on address 0x7f53ec200000 length 2097152 numa_node 0
+Fail to mbind on address 0x7f53f453a000 length 262144 numa_node 0
+Fail to mbind on address 0x7f53f44ba000 length 524288 numa_node 0
+Fail to mbind on address 0x7f53ec672000 length 1601536 numa_node 0
+Fail to mbind on address 0x7f53f447a000 length 262144 numa_node 0
+Fail to mbind on address 0x7f5374000000 length 33554432 numa_node 0
+Fail to mbind on address 0x7f53c0200000 length 2097152 numa_node 0
+Fail to mbind on address 0x7f53f443a000 length 262144 numa_node 0
+Fail to mbind on address 0x7f53ec180000 length 524288 numa_node 0
+Fail to mbind on address 0x7f53d3e78000 length 1601536 numa_node 0
+Fail to mbind on address 0x7f53f4039000 length 262144 numa_node 0
+Fail to mbind on address 0x7f53b8400000 length 2097152 numa_node 0
+Fail to mbind on address 0x7f53ec632000 length 262144 numa_node 0
+Fail to mbind on address 0x7f53ec100000 length 524288 numa_node 0
+Fail to mbind on address 0x7f53c0476000 length 1601536 numa_node 0
+Fail to mbind on address 0x7f53ec0c0000 length 262144 numa_node 0
+Fail to mbind on address 0x7f53b8200000 length 2097152 numa_node 0
+Fail to mbind on address 0x7f53ec080000 length 262144 numa_node 0
+Fail to mbind on address 0x7f53ec000000 length 524288 numa_node 0
+Fail to mbind on address 0x7f53c0079000 length 1601536 numa_node 0
+Fail to mbind on address 0x7f53d3e38000 length 262144 numa_node 0
+Fail to mbind on address 0x7f53b0400000 length 2097152 numa_node 0
+chunk_size 1024 nr_buffer 0
+chunk_size 2048 nr_buffer 0
+chunk_size 4096 nr_buffer 0
+chunk_size 8192 nr_buffer 0
+chunk_size 16384 nr_buffer 0
+chunk_size 32768 nr_buffer 0
+chunk_size 65536 nr_buffer 0
+chunk_size 131072 nr_buffer 0
+chunk_size 262144 nr_buffer 0
+chunk_size 524288 nr_buffer 0
+chunk_size 1048576 nr_buffer 0
+chunk_size 2097152 nr_buffer 0
+chunk_size 4194304 nr_buffer 0
+chunk_size 8388608 nr_buffer 0
+chunk_size 16777216 nr_buffer 0
+General memory statistics:
+   generic: 9216 MB
+   epoch queue item: 69 MB
+   epoch queue promise: 4 MB
+   txn input and state: 24 MB
+   promise: 1088 MB
+   epoch: 128 MB
+Pool usage statistics:
+    ^pool:contention manager: 0/0 MB used (max 0 MB)
+    ^pool:row entity: 0/64 MB used (max 0 MB)
+    ^pool:vhandle: 0/384 MB used (max 0 MB)
+    ^pool:region: 0/0 MB used (max 0 MB)
+    coroutine: 0/504 MB used (max 1 MB)
+[08:49:56.150 thr-10039] Memory allocated: 11481MB in total
+[08:50:03.340 thr-10042] dbtune: loaded sw_tenpercent (10000000 rows) in 7.2 s
+[08:50:08.697 thr-10042] dbtune: key_10pct_v1: 1000000 rows in the last statement
+[08:50:15.158 thr-10042] dbtune: key_10pct_v1: native 1000000 rows (same), SQL 1000000 rows
+[08:50:22.527 thr-10042] dbtune: noindex_10pct_v1: 1000000 rows in the last statement
+[08:50:29.419 thr-10042] dbtune: noindex_10pct_v1: native 1000000 rows (same), SQL 1000000 rows
+[08:50:34.753 thr-10042] dbtune: key_10pct_v2: 1000000 rows in the last statement
+[08:50:41.192 thr-10042] dbtune: key_10pct_v2: native 1000000 rows (same), SQL 1000000 rows
+[08:50:49.016 thr-10042] dbtune: noindex_10pct_v2: 1000000 rows in the last statement
+[08:50:55.680 thr-10042] dbtune: noindex_10pct_v2: native 1000000 rows (same), SQL 1000000 rows
+[08:51:01.016 thr-10042] dbtune: key_10pct_v3: 1000000 rows in the last statement
+[08:51:07.444 thr-10042] dbtune: key_10pct_v3: native 1000000 rows (same), SQL 1000000 rows
+[08:51:15.025 thr-10042] dbtune: noindex_10pct_v3: 1000000 rows in the last statement
+[08:51:21.727 thr-10042] dbtune: noindex_10pct_v3: native 1000000 rows (same), SQL 1000000 rows
+[08:51:27.043 thr-10042] dbtune: key_10pct_v4: 1000000 rows in the last statement
+[08:51:33.463 thr-10042] dbtune: key_10pct_v4: native 1000000 rows (same), SQL 1000000 rows
+[08:51:41.386 thr-10042] dbtune: noindex_10pct_v4: 1000000 rows in the last statement
+[08:51:48.649 thr-10042] dbtune: noindex_10pct_v4: native 1000000 rows (same), SQL 1000000 rows
+[08:51:53.929 thr-10042] dbtune: key_10pct_v5: 1000000 rows in the last statement
+[08:52:00.409 thr-10042] dbtune: key_10pct_v5: native 1000000 rows (same), SQL 1000000 rows
+[08:52:08.209 thr-10042] dbtune: noindex_10pct_v5: 1000000 rows in the last statement
+[08:52:15.306 thr-10042] dbtune: noindex_10pct_v5: native 1000000 rows (same), SQL 1000000 rows
+[08:52:15.311 thr-10039] dbtune: done

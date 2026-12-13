@@ -1,0 +1,282 @@
+Using thresholds (big, DuckDB) as percentages: 1,5,10,20,40
+DUCKDB QUERY STARTED
+DuckDB database: /root/dbt/data/duckdb/employees_index
+Query File: non-clustered_1pct
+Execution Time      Response Time
+ran duckdb 1
+0.086000            0.056000
+ran duckdb 2
+0.081000            0.056000
+ran duckdb 3
+0.086000            0.060000
+ran duckdb 4
+0.082000            0.057000
+ran duckdb 5
+0.082000            0.057000
+ran duckdb 6
+0.082000            0.057000
+ran duckdb 7
+0.087000            0.059000
+ran duckdb 8
+0.082000            0.059000
+ran duckdb 9
+0.074000            0.055000
+ran duckdb 10
+0.085000            0.056000
+ran duckdb 11
+0.086000            0.060000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_big_fraction_scan_win_range.csv
+DUCKDB QUERY STARTED
+DuckDB database: /root/dbt/data/duckdb/employees_index
+Query File: noindex_1pct
+Execution Time      Response Time
+ran duckdb 1
+0.084000            0.056000
+ran duckdb 2
+0.089000            0.057000
+ran duckdb 3
+0.075000            0.054000
+ran duckdb 4
+0.085000            0.054000
+ran duckdb 5
+0.078000            0.056000
+ran duckdb 6
+0.075000            0.061000
+ran duckdb 7
+0.089000            0.062000
+ran duckdb 8
+0.092000            0.058000
+ran duckdb 9
+0.077000            0.056000
+ran duckdb 10
+0.073000            0.054000
+ran duckdb 11
+0.082000            0.054000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_big_fraction_scan_win_range.csv
+DUCKDB QUERY STARTED
+DuckDB database: /root/dbt/data/duckdb/employees_index
+Query File: non-clustered_5pct
+Execution Time      Response Time
+ran duckdb 1
+0.097000            0.069000
+ran duckdb 2
+0.088000            0.066000
+ran duckdb 3
+0.077000            0.059000
+ran duckdb 4
+0.088000            0.059000
+ran duckdb 5
+0.085000            0.068000
+ran duckdb 6
+0.090000            0.058000
+ran duckdb 7
+0.090000            0.057000
+ran duckdb 8
+0.091000            0.061000
+ran duckdb 9
+0.086000            0.060000
+ran duckdb 10
+0.086000            0.059000
+ran duckdb 11
+0.086000            0.056000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_big_fraction_scan_win_range.csv
+DUCKDB QUERY STARTED
+DuckDB database: /root/dbt/data/duckdb/employees_index
+Query File: noindex_5pct
+Execution Time      Response Time
+ran duckdb 1
+0.083000            0.056000
+ran duckdb 2
+0.086000            0.057000
+ran duckdb 3
+0.083000            0.056000
+ran duckdb 4
+0.080000            0.054000
+ran duckdb 5
+0.082000            0.056000
+ran duckdb 6
+0.082000            0.055000
+ran duckdb 7
+0.091000            0.060000
+ran duckdb 8
+0.079000            0.057000
+ran duckdb 9
+0.081000            0.058000
+ran duckdb 10
+0.095000            0.067000
+ran duckdb 11
+0.084000            0.060000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_big_fraction_scan_win_range.csv
+DUCKDB QUERY STARTED
+DuckDB database: /root/dbt/data/duckdb/employees_index
+Query File: non-clustered_10pct
+Execution Time      Response Time
+ran duckdb 1
+0.092000            0.063000
+ran duckdb 2
+0.094000            0.063000
+ran duckdb 3
+0.083000            0.063000
+ran duckdb 4
+0.090000            0.063000
+ran duckdb 5
+0.088000            0.060000
+ran duckdb 6
+0.084000            0.061000
+ran duckdb 7
+0.084000            0.063000
+ran duckdb 8
+0.088000            0.062000
+ran duckdb 9
+0.088000            0.060000
+ran duckdb 10
+0.091000            0.064000
+ran duckdb 11
+0.081000            0.067000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_big_fraction_scan_win_range.csv
+DUCKDB QUERY STARTED
+DuckDB database: /root/dbt/data/duckdb/employees_index
+Query File: noindex_10pct
+Execution Time      Response Time
+ran duckdb 1
+0.088000            0.062000
+ran duckdb 2
+0.097000            0.063000
+ran duckdb 3
+0.091000            0.060000
+ran duckdb 4
+0.085000            0.059000
+ran duckdb 5
+0.090000            0.060000
+ran duckdb 6
+0.084000            0.058000
+ran duckdb 7
+0.099000            0.069000
+ran duckdb 8
+0.093000            0.071000
+ran duckdb 9
+0.087000            0.060000
+ran duckdb 10
+0.084000            0.058000
+ran duckdb 11
+0.084000            0.058000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_big_fraction_scan_win_range.csv
+DUCKDB QUERY STARTED
+DuckDB database: /root/dbt/data/duckdb/employees_index
+Query File: non-clustered_20pct
+Execution Time      Response Time
+ran duckdb 1
+0.097000            0.064000
+ran duckdb 2
+0.092000            0.065000
+ran duckdb 3
+0.096000            0.066000
+ran duckdb 4
+0.088000            0.064000
+ran duckdb 5
+0.088000            0.066000
+ran duckdb 6
+0.095000            0.066000
+ran duckdb 7
+0.092000            0.066000
+ran duckdb 8
+0.083000            0.069000
+ran duckdb 9
+0.101000            0.072000
+ran duckdb 10
+0.096000            0.066000
+ran duckdb 11
+0.093000            0.065000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_big_fraction_scan_win_range.csv
+DUCKDB QUERY STARTED
+DuckDB database: /root/dbt/data/duckdb/employees_index
+Query File: noindex_20pct
+Execution Time      Response Time
+ran duckdb 1
+0.091000            0.068000
+ran duckdb 2
+0.091000            0.068000
+ran duckdb 3
+0.095000            0.068000
+ran duckdb 4
+0.084000            0.065000
+ran duckdb 5
+0.093000            0.081000
+ran duckdb 6
+0.096000            0.065000
+ran duckdb 7
+0.091000            0.065000
+ran duckdb 8
+0.103000            0.069000
+ran duckdb 9
+0.094000            0.066000
+ran duckdb 10
+0.092000            0.063000
+ran duckdb 11
+0.087000            0.064000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_big_fraction_scan_win_range.csv
+DUCKDB QUERY STARTED
+DuckDB database: /root/dbt/data/duckdb/employees_index
+Query File: non-clustered_40pct
+Execution Time      Response Time
+ran duckdb 1
+0.107000            0.076000
+ran duckdb 2
+0.096000            0.074000
+ran duckdb 3
+0.105000            0.076000
+ran duckdb 4
+0.107000            0.077000
+ran duckdb 5
+0.111000            0.078000
+ran duckdb 6
+0.099000            0.072000
+ran duckdb 7
+0.110000            0.080000
+ran duckdb 8
+0.108000            0.079000
+ran duckdb 9
+0.100000            0.077000
+ran duckdb 10
+0.099000            0.075000
+ran duckdb 11
+0.098000            0.079000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_big_fraction_scan_win_range.csv
+DUCKDB QUERY STARTED
+DuckDB database: /root/dbt/data/duckdb/employees_index
+Query File: noindex_40pct
+Execution Time      Response Time
+ran duckdb 1
+0.112000            0.082000
+ran duckdb 2
+0.104000            0.075000
+ran duckdb 3
+0.108000            0.081000
+ran duckdb 4
+0.100000            0.077000
+ran duckdb 5
+0.105000            0.076000
+ran duckdb 6
+0.098000            0.071000
+ran duckdb 7
+0.101000            0.086000
+ran duckdb 8
+0.098000            0.079000
+ran duckdb 9
+0.110000            0.078000
+ran duckdb 10
+0.106000            0.074000
+ran duckdb 11
+0.107000            0.074000
+DUCKDB QUERY DONE
+Results saved to: ./results/duckdb_big_fraction_scan_win_range.csv
+DuckDB fraction-scan window (big, range) benchmark finished. Results saved to: /root/dbt/DBTuneSuite2/scripts/fraction_scan_win/range/../../results/duckdb_big_fraction_scan_win_range.csv

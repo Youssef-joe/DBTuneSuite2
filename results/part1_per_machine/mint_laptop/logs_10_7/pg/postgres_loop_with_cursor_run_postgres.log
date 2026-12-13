@@ -1,0 +1,56 @@
+POSTGRES QUERY STARTED
+PostgreSQL database: employee_big
+Query File: Without cursor
+Execution Time      Response Time
+ran postgres 1
+23.917000            25.627000
+ran postgres 2
+22.279000            23.793000
+ran postgres 3
+20.297000            21.759000
+ran postgres 4
+20.459000            21.913000
+ran postgres 5
+22.890000            24.227000
+ran postgres 6
+20.448000            21.926000
+ran postgres 7
+20.213000            21.511000
+ran postgres 8
+20.405000            21.892000
+ran postgres 9
+22.794000            24.123000
+ran postgres 10
+20.400000            21.864000
+ran postgres 11
+22.952000            24.406000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_big_cursor.csv
+POSTGRES QUERY STARTED
+PostgreSQL database: employee_big
+Query File: With cursor
+Execution Time      Response Time
+ran postgres 1
+0.025000            4.843000
+ran postgres 2
+0.025000            4.796000
+ran postgres 3
+0.024000            4.140000
+ran postgres 4
+0.024000            4.816000
+ran postgres 5
+0.024000            4.249000
+ran postgres 6
+0.024000            4.178000
+ran postgres 7
+0.024000            4.217000
+ran postgres 8
+0.024000            4.285000
+ran postgres 9
+0.025000            4.232000
+ran postgres 10
+0.024000            4.237000
+ran postgres 11
+0.024000            4.312000
+POSTGRES QUERY DONE
+Results saved to: ./results/postgres_big_cursor.csv

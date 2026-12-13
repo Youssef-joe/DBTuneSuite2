@@ -1,0 +1,11 @@
+8393ebd container: remove MySQL's stale socket lock left by a killed (zombie) mysqld
+HugePages_Total:      72
+=== 10^5: Caracal (SQL front end + native) (2026-12-13 00:12:36)
+HugePages_Total:    2816
+=== 10^5 done (2026-12-13 00:14:32)
+HugePages_Total:    2816
+=== ALL DONE (2026-12-13 00:14:32)
+HugePages_Total:      72
+=== 10^7: load PostgreSQL, MySQL, DuckDB (2026-12-13 00:14:33)
+LOAD FAILED, see /home/youssef/dbt/mint_results/logs_10_7/load.out
+FOLLOWUP DONE Sun Dec 13 12:14:33 AM EET 2026

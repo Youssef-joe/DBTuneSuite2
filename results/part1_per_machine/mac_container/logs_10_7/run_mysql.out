@@ -1,0 +1,70 @@
+mysql   covering_index                           run_mysql.sh           exit 0
+          non-clustered non-covering         0.0070 s
+          ordered covering                   0.0071 s
+          unordered covering                 4.3365 s
+mysql   clustered_nonclustered_noIndex/point     run_mysql.sh           exit 0
+          clustered                          0.0065 s
+          noindex                            6.2530 s
+          non-clustered                      0.0149 s
+mysql   clustered_nonclustered_noIndex/range     run_mysql.sh           exit 0
+          clustered                          0.0073 s
+          noindex                            3.5016 s
+          non-clustered                      0.0099 s
+mysql   fraction_scan_win/multipoint             run_mysql.sh           exit 0
+          noindex_10pct                      4.9861 s
+          noindex_1pct                       4.6321 s
+          noindex_20pct                      5.5232 s
+          noindex_5pct                       4.6886 s
+          non-clustered_10pct                3.4014 s
+          non-clustered_1pct                 2.0360 s
+          non-clustered_20pct                5.0533 s
+          non-clustered_5pct                 2.3372 s
+mysql   fraction_scan_win/range                  run_mysql.sh           exit 0
+          noindex_10pct                      4.7700 s
+          noindex_1pct                       4.1126 s
+          noindex_20pct                      5.2251 s
+          noindex_40pct                      6.5380 s
+          noindex_5pct                       4.3355 s
+          non-clustered_10pct                4.7969 s
+          non-clustered_1pct                 0.3771 s
+          non-clustered_20pct                5.2468 s
+          non-clustered_40pct                6.3698 s
+          non-clustered_5pct                 1.0929 s
+mysql   correlated_subquery                      run_mysql.sh           exit 0
+          Correlated Subquery                29.7257 s
+          Using Temporary Table              0.0242 s
+          Using WITH Clause                  0.0235 s
+mysql   unneeded_distinct_eliminate              run_mysql.sh           exit 0
+          With Distinct                      0.0141 s
+          Without Distinct                   0.0126 s
+mysql   retrieve_needed_columns                  run_mysql.sh           exit 0
+          All Columns                        15.0434 s
+          Needed Columns                     6.7797 s
+mysql   looping_in_stored_procedures             run_mysql.sh           exit 0
+          With Loop                          1082.5015 s
+          Without Loop                       4.8845 s
+mysql   loop_with_cursor                         run_mysql.sh           exit 0
+          With cursor                        77.0213 s
+          Without cursor                     10.8073 s
+mysql   denormalization                          run_mysql.sh           exit 0
+          With Denormalization               8.9674 s
+          Without Denormalization            15.4244 s
+mysql   Aggregate_Maintenance_triggers /mysql    run_mysql.sh           exit 0
+          with_trigger_store                 0.0106 s
+          with_trigger_vendor                0.0137 s
+          without_trigger_store              0.0417 s
+          without_trigger_vendor             0.0413 s
+mysql   vertical_partition_scan                  run_mysql_small.sh     exit 0
+          SELECT * FROM account;             2.0330 s
+mysql   vertical_partition_scan                  run_mysql_big.sh       exit 0
+          SELECT * FROM account;             20.3158 s
+mysql   vertical_partition_point                 run_mysql_small.sh     exit 0
+           balance FROM account where id = 77237; 0.0249 s
+           balance FROM account where id = 91989; 0.0262 s
+           balance FROM account1 where id = 77237; 0.0247 s
+           balance FROM account1 where id = 91989; 0.0264 s
+mysql   vertical_partition_point                 run_mysql_big.sh       exit 0
+           balance FROM account where id = 77237; 0.0247 s
+           balance FROM account where id = 91989; 0.0256 s
+           balance FROM account1 where id = 77237; 0.0250 s
+           balance FROM account1 where id = 91989; 0.0267 s
