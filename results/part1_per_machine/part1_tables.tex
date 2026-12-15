@@ -79,7 +79,7 @@ Non-covering, non-clustered & 0.028 (0.0030) & 0.013 (0.0031) & 0.043 (0.0007) \
 
 \begin{table}[H]
 \centering
-\caption{Hash versus B+tree indexes: response time in seconds, mean (standard deviation) of 10 runs after the first, per machine and size. MySQL uses a \texttt{MEMORY} table for this experiment; with $10^7$ rows it does not fit in memory on either machine. ``--'': does not apply; ``mem'': did not fit in memory.}
+\caption{Hash versus B+tree indexes: response time in seconds, mean (standard deviation) of 10 runs after the first, per machine and size. This table: Mac. MySQL uses a \texttt{MEMORY} table for this experiment; with $10^7$ rows it does not fit in memory on either machine. ``--'': does not apply; ``mem'': did not fit in memory.}
 \label{tab:p1-hash}
 \footnotesize
 \resizebox{\textwidth}{!}{%
@@ -108,6 +108,19 @@ Multipoint, B+tree & 0.035 (0.0028) & mem \\
 Range, no index & 0.303 (0.0064) & mem \\
 Range, hash & 0.845 (0.041) & mem \\
 Range, B+tree & 0.329 (0.020) & mem \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Hash versus B+tree indexes (continued): This table: Mint laptop.}
+\label{tab:p1-hash-1}
+\footnotesize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrr}
+\toprule
+Setting & PostgreSQL & MySQL \\
 \midrule
 \multicolumn{3}{l}{\textit{Mint laptop (4 cores / 8 threads, 7.5 GB), $10^5$ rows}} \\
 Point, no index & 0.031 (0.0008) & 0.014 (0.0012) \\
@@ -136,7 +149,7 @@ Range, B+tree & 0.259 (0.0049) & mem \\
 
 \begin{table}[H]
 \centering
-\caption{Scan versus index by fraction of the table accessed (range query): response time in seconds, mean (standard deviation) of 10 runs after the first, per machine and size. The index is non-clustered in PostgreSQL, MySQL, and DuckDB, the primary key in Caracal, and a sorted copy of the table in L. ``--'': does not apply; ``mem'': did not fit in memory.}
+\caption{Scan versus index by fraction of the table accessed (range query): response time in seconds, mean (standard deviation) of 10 runs after the first, per machine and size. This table: Mac. The index is non-clustered in PostgreSQL, MySQL, and DuckDB, the primary key in Caracal, and a sorted copy of the table in L. ``--'': does not apply; ``mem'': did not fit in memory.}
 \label{tab:p1-scanrange}
 \footnotesize
 \resizebox{\textwidth}{!}{%
@@ -167,6 +180,19 @@ Setting & PostgreSQL & MySQL & DuckDB & Caracal SQL & Caracal native & L \\
 20\%, scan & 5.33 (0.180) & 5.23 (0.254) & 1.09 (0.042) & 0.784 (0.016) & 0.672 (0.010) & 0.194 (0.044) \\
 40\%, index & 12.3 (0.649) & 6.37 (0.285) & 2.13 (0.087) & 1.98 (0.0077) & 1.97 (0.013) & 1.00 (0.068) \\
 40\%, scan & 10.5 (0.815) & 6.54 (0.466) & 2.12 (0.109) & 1.21 (0.028) & 1.17 (0.048) & 0.377 (0.283) \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Scan versus index by fraction of the table accessed (range query) (continued): This table: Mint laptop.}
+\label{tab:p1-scanrange-1}
+\footnotesize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Setting & PostgreSQL & MySQL & DuckDB & Caracal SQL & Caracal native & L \\
 \midrule
 \multicolumn{7}{l}{\textit{Mint laptop (4 cores / 8 threads, 7.5 GB), $10^5$ rows}} \\
 1\%, index & 0.029 (0.0005) & 0.014 (0.0007) & 0.042 (0.0005) & 0.0003 ($<$0.0001) & 0.0002 ($<$0.0001) & $<$0.0001 ($<$0.0001) \\
@@ -250,7 +276,7 @@ Setting & PostgreSQL & MySQL & DuckDB & Caracal SQL & Caracal native & L \\
 
 \begin{table}[H]
 \centering
-\caption{Index on a small table under concurrent updates and searches: response time in seconds, mean (standard deviation) of 10 runs after the first, per machine and size. Total time of the Python client with 2 or 10 processes; 9 runs after the first. ``--'': does not apply; ``mem'': did not fit in memory.}
+\caption{Index on a small table under concurrent updates and searches: response time in seconds, mean (standard deviation) of 10 runs after the first, per machine and size. This table: Mac. Total time of the Python client with 2 or 10 processes; 9 runs after the first. ``--'': does not apply; ``mem'': did not fit in memory.}
 \label{tab:p1-smalltable}
 \footnotesize
 \resizebox{\textwidth}{!}{%
@@ -283,6 +309,19 @@ Search, 2 processes, non-clustered & 0.030 (0.0016) & 0.081 (0.0007) \\
 Search, 10 processes, scan & 0.162 (0.017) & 0.318 (0.014) \\
 Search, 10 processes, non-clustered & 0.047 (0.0028) & 0.119 (0.011) \\
 Search, 10 processes, clustered & 0.044 (0.0029) & 0.122 (0.013) \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Index on a small table under concurrent updates and searches (continued): This table: Mint laptop.}
+\label{tab:p1-smalltable-1}
+\footnotesize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrr}
+\toprule
+Setting & PostgreSQL & MySQL \\
 \midrule
 \multicolumn{3}{l}{\textit{Mint laptop (4 cores / 8 threads, 7.5 GB), $10^5$ rows}} \\
 Update, 2 processes, scan & 0.107 (0.0067) & 0.731 (0.016) \\
@@ -550,7 +589,7 @@ Partitioned, \texttt{id, balance} & 0.834 (0.035) & 0.432 (0.017) & 0.217 (0.006
 
 \begin{table}[H]
 \centering
-\caption{Vertical partitioning: point queries: response time in seconds, mean (standard deviation) of 10 runs after the first, per machine and size. Time for 100 point queries, of which the given percentage needs only \texttt{id} and \texttt{balance} and the others need all columns (on the partitioned schema, a join of \texttt{account1} and \texttt{account2}); table sizes as in Table~\ref{tab:p1-vpscan}. ``--'': does not apply; ``mem'': did not fit in memory.}
+\caption{Vertical partitioning: point queries: response time in seconds, mean (standard deviation) of 10 runs after the first, per machine and size. This table: Mac. Time for 100 point queries, of which the given percentage needs only \texttt{id} and \texttt{balance} and the others need all columns (on the partitioned schema, a join of \texttt{account1} and \texttt{account2}); table sizes as in Table~\ref{tab:p1-vpscan}. ``--'': does not apply; ``mem'': did not fit in memory.}
 \label{tab:p1-vppoint}
 \footnotesize
 \resizebox{\textwidth}{!}{%
@@ -585,6 +624,19 @@ Partitioned, 40\% & 0.042 (0.0039) & 0.027 (0.0009) & 0.163 (0.0058) & 0.0005 (0
 Partitioned, 60\% & 0.037 (0.0011) & 0.027 (0.0014) & 0.153 (0.0085) & 0.0004 ($<$0.0001) & $<$0.0001 ($<$0.0001) & 0.013 (0.0010) \\
 Partitioned, 80\% & 0.037 (0.0036) & 0.026 (0.0017) & 0.136 (0.0098) & 0.0009 (0.0009) & $<$0.0001 ($<$0.0001) & 0.014 (0.0018) \\
 Partitioned, 100\% & 0.036 (0.0031) & 0.025 (0.0011) & 0.117 (0.0064) & 0.0003 ($<$0.0001) & $<$0.0001 ($<$0.0001) & 0.016 (0.0034) \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Vertical partitioning: point queries (continued): This table: Mint laptop.}
+\label{tab:p1-vppoint-1}
+\footnotesize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Setting & PostgreSQL & MySQL & DuckDB & Caracal SQL & Caracal native & L \\
 \midrule
 \multicolumn{7}{l}{\textit{Mint laptop (4 cores / 8 threads, 7.5 GB), $10^5$ rows}} \\
 Unpartitioned, 0\% & 0.038 (0.0005) & 0.0091 (0.0003) & 0.105 (0.0043) & 0.0003 ($<$0.0001) & $<$0.0001 ($<$0.0001) & 0.0020 ($<$0.0001) \\
