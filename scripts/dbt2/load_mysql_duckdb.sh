@@ -246,6 +246,22 @@ BEGIN
   END LOOP;
   CLOSE emp_cursor;
 END $$;'
+    # Comparable version (asked for on 2026-12-14): the same cursor loop in a set-returning function,
+    # so, like the plain SELECT, every row is sent to the client.
+    pg employee_big 'CREATE FUNCTION fetch_employee_rows()
+RETURNS TABLE (ssnum INT, name VARCHAR(255), lat INT, longitude INT, hundreds1 INT, hundreds2 INT)
+LANGUAGE plpgsql AS $$
+DECLARE
+  emp_cursor CURSOR FOR SELECT e.ssnum, e.name, e.lat, e.longitude, e.hundreds1, e.hundreds2 FROM employee e;
+BEGIN
+  OPEN emp_cursor;
+  LOOP
+    FETCH emp_cursor INTO ssnum, name, lat, longitude, hundreds1, hundreds2;
+    EXIT WHEN NOT FOUND;
+    RETURN NEXT;
+  END LOOP;
+  CLOSE emp_cursor;
+END $$;'
     SYSTEMS=postgres count employee_big employee
   fi
   has mysql || return 0

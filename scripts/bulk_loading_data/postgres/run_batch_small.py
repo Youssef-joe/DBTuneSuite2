@@ -14,7 +14,19 @@ PG_PORT = int(_os.environ.get("PGPORT", 10000))
 # Path to your data and batching
 DATA_FILE = _os.environ.get("BULK_LINEITEM_SMALL", "/data/aa10733/database1/lineitem.tbl")
 EXPECTED_TOTAL_ROWS = sum(1 for _ in open(DATA_FILE)) if _os.path.exists(DATA_FILE) else 120515  # rows in the data file
-TEMP_DIR = "./batches"
+
+# DBTuneSuite2: COPY ... FROM '<file>' is read by the PostgreSQL server process, which often cannot read
+# the user's folders (e.g. /root in the container). Stage the data in a folder it can read.
+import shutil as _shutil
+STAGE_DIR = _os.environ.get("BULK_STAGE_DIR", "/tmp/dbtune_bulk")
+_os.makedirs(STAGE_DIR, exist_ok=True); _os.chmod(STAGE_DIR, 0o755)
+def _stage(path):
+    dst = _os.path.join(STAGE_DIR, _os.path.basename(_os.path.dirname(_os.path.abspath(path))) + "_" + _os.path.basename(path))
+    if not (_os.path.exists(dst) and _os.path.getsize(dst) == _os.path.getsize(path)):
+        _shutil.copyfile(path, dst)
+    _os.chmod(dst, 0o644)
+    return dst
+TEMP_DIR = _os.path.join(STAGE_DIR, "batches_" + PG_DATABASE)
 BATCH_SIZES = [100, 1000, 10000, 50000, 100000]
 RUNS_PER_BATCH = 10
 
@@ -27,6 +39,7 @@ LINEITEM_COLUMNS = """(
 )"""
 
 Path(TEMP_DIR).mkdir(parents=True, exist_ok=True)
+_os.chmod(TEMP_DIR, 0o755)
 
 def pg_conn():
     # Use .pgpass or env vars for password if needed
@@ -63,6 +76,7 @@ for batch_size in BATCH_SIZES:
 
     subprocess.run(["rm", "-f"] + list(map(str, Path(TEMP_DIR).glob("batch_*"))))
     subprocess.run(["split", "-a", "5", "-l", str(batch_size), DATA_FILE, f"{TEMP_DIR}/batch_"], check=True)
+    subprocess.run(["chmod", "-R", "a+r", TEMP_DIR], check=True)
 
     for run in range(1, RUNS_PER_BATCH + 1):
         print(f"Run #{run} with batch size {batch_size}")
