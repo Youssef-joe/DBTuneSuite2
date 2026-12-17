@@ -128,6 +128,13 @@ def experiments(E, D):
         [f"loadLineitem[{q_str(tpch + '/lineitem.tbl')}]"],
         [("loop on the server (each)", "{select from lineitem where l_partkey=x} each 1+til 199"),
          ("loop in the client", [f"select from lineitem where l_partkey={i}" for i in range(1, 200)])])
+    # NYC Taxi Q1-Q4 (scripts/nyc_taxi); Q4 sorts by year, then count descending (xdesc first, xasc is stable)
+    exps["taxi"] = (
+        [f"loadTaxi[{q_str(f'{D}/taxi_10_{E}.csv')}]"],
+        [("Q1", "select count i by vendor_name from trips"),
+         ("Q2", "select avg total_amount by passenger_count from trips"),
+         ("Q3", "select count i by passenger_count, y:pickup_datetime.year from trips"),
+         ("Q4", "`y xasc `c xdesc select c:count i by passenger_count, y:pickup_datetime.year, d:floor 0.5+trip_distance from trips")])
     return exps
 
 

@@ -53,3 +53,8 @@ loadAccount:{[f;f1;f2]
   `account1 set update `s#id from `id xasc `id`balance xcol loadCsv["I*";f1];
   `account2 set update `s#id from `id xasc `id`homeaddress xcol loadCsv["I*";f2];
   count account}
+
+/ NYC Taxi (scripts/nyc_taxi): one month of 2009 yellow-cab trips; no attributes (the queries scan everything)
+loadTaxi:{[f]
+  `trips set `trip_id`vendor_name`pickup_datetime`dropoff_datetime`passenger_count`trip_distance`payment_type`fare_amount`tip_amount`total_amount xcol loadCsv["JSPPIFSFFF";f];
+  count trips}
