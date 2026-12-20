@@ -77,6 +77,12 @@ for P in ${@:-small big}; do
 
   if step bulk; then
     say "$P: bulk loading (PostgreSQL, MySQL, DuckDB)"
+    if [[ $P == big ]]; then
+      # As the first paper at 10^7: direct path and batches of 20,000+ rows, no row-by-row INSERT; DuckDB reads the
+      # big file (path.py: COPY only, batches from batch.py); the *_small scripts already ran in the small pass.
+      export ROW_BY_ROW=0 BULK_LINEITEM=$BULK_LINEITEM_BIG DUCKDB_PATH_BATCH=0 BULK_BATCH_SIZES="20000 40000 60000 80000 100000"
+      export SKIP_SCRIPTS="${SKIP_SCRIPTS:-} bulk_loading_data/postgres/run_direct_path_small.py bulk_loading_data/postgres/run_batch_small.py bulk_loading_data/mysql/run_path_direct_small.py bulk_loading_data/mysql/run_batch_small.py"
+    fi
     TIMEOUT=$T LOG_DIR=$L/bulk ARCHIVE_DIR=$A bash run_mysql_duckdb.sh postgres bulk_loading_data >> $L/run_bulk.out 2>&1
     $MYSQL_START > /dev/null 2>&1
     TIMEOUT=$T LOG_DIR=$L/bulk ARCHIVE_DIR=$A bash run_mysql_duckdb.sh python bulk_loading_data >> $L/run_bulk.out 2>&1

@@ -97,7 +97,7 @@ def single_row_insert_experiment(file_path, conn):
 # === Experiment: Compare the two import methods ===
 def run_combined_experiment(tbl_file_path):
     print("\n=== Method 1: COPY FROM (client-side) ===")
-    for run in range(1, 0):
+    for run in range(1, 11):  # DBTuneSuite2: was range(1, 0), so COPY never ran
         print(f"\n[COPY] Run #{run}")
         conn = setup_postgres()
         response_time, execution_time = load_data_copy(tbl_file_path, conn)
@@ -110,6 +110,11 @@ def run_combined_experiment(tbl_file_path):
         print(f"{execution_time:.4f} {response_time:.4f}")
         print(f"Rows Inserted: {row_count} {'OK' if row_count == EXPECTED_ROWS else 'MISMATCH'}")
 
+    # DBTuneSuite2: ROW_BY_ROW=0 skips row-by-row INSERT (about 2 hours per run at 12M rows; the first
+    # paper also left it out at 10^7)
+    if _os.environ.get("ROW_BY_ROW", "1") == "0":
+        print("\n=== Method 2: Row-by-row INSERT skipped (ROW_BY_ROW=0) ===")
+        return
     print("\n=== Method 2: Row-by-row INSERT ===")
     for run in range(1, 11):
         print(f"\n[INSERT] Run #{run}")

@@ -8,7 +8,7 @@ import os as _os
 DUCKDB_DB = _os.environ.get("DUCKDB_BULK_DB", "path to database")
 DATA_FILE = _os.environ.get("BULK_LINEITEM", "path to your lineitem.tbl")
 TEMP_DIR = "./batches"
-BATCH_SIZES = [1, 100, 1000, 10000, 50000, 100000]
+BATCH_SIZES = [int(x) for x in _os.environ.get("BULK_BATCH_SIZES", "1 100 1000 10000 50000 100000").split()]  # DBTuneSuite2: 20000..100000 at 10^7
 RUNS_PER_BATCH = 10
 
 # Ensure temp dir exists

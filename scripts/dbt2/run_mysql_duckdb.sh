@@ -140,6 +140,7 @@ run_python() { # run_python <entries...>
     [[ -n "$FILTER" && "$dir/$script" != *"$FILTER"* ]] && continue
     [[ -n "${SKIP_DIRS:-}" && " $SKIP_DIRS " == *" $dir "* ]] && continue
     [[ ${SKIP_BULK:-0} == 1 && "$dir" == bulk_loading_data ]] && continue   # row-by-row loading: hours at 10^7
+    [[ -n "${SKIP_SCRIPTS:-}" && " $SKIP_SCRIPTS " == *" $dir/$script "* ]] && continue
     log="$LOG_DIR/python_$(echo "$dir/$script" | tr ' /' '__').log"
     [[ -n "$csv" ]] && rm -f "$root/results/$csv"
     # the DuckDB bulk scripts read BULK_LINEITEM; use the small file unless set

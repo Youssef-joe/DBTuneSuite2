@@ -75,7 +75,9 @@ def run_experiment(tbl_file):
         "l_returnflag", "l_linestatus", "l_shipdate", "l_commitdate",
         "l_receiptdate", "l_shipinstruct", "l_shipmode", "l_comment"
     ]
-    data = read_tbl_file(tbl_file, columns)
+    batch_size = int(_os.environ.get("DUCKDB_PATH_BATCH", "100"))  # DBTuneSuite2: 0 = COPY only (at 10^7 the batch
+    # numbers come from batch.py, as for PostgreSQL and MySQL, and 12M rows in pandas do not fit in 8 GB)
+    data = read_tbl_file(tbl_file, columns) if batch_size else None
 
     # initialize DuckDB
     duckdb_conn = setup_duckdb()
@@ -96,18 +98,20 @@ def run_experiment(tbl_file):
     print(f"  Execution Times: {load_execution_times}")
 
     # Test batch insert with batch_size = 100
-    batch_size = 100
+    if not batch_size:
+        duckdb_conn.close()
+        return
     batch_response_times = []
     batch_execution_times = []
 
-    print("\nRunning batch insert (batch_size=100) 10 times")
+    print(f"\nRunning batch insert (batch_size={batch_size}) 10 times")
     for i in range(10):
         response_time, execution_time = batch_insert_duckdb(duckdb_conn, data, batch_size)
         batch_response_times.append(response_time)
         batch_execution_times.append(execution_time)
         print(f"  Run {i+1}: Response Time = {response_time:.4f}s, Execution Time = {execution_time:.4f}s")
 
-    print("\nResults for batch insert (batch_size=100):")
+    print(f"\nResults for batch insert (batch_size={batch_size}):")
     print(f"  Response Times: {batch_response_times}")
     print(f"  Execution Times: {batch_execution_times}")
 
