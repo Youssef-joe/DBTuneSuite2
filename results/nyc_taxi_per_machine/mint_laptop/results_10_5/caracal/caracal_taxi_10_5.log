@@ -12,8 +12,8 @@ Loading logging module...
 Loading coroutine module...
 Loading config module...
 Console Client connecting to controller 127.0.0.1 on port 3148
-[18:10:06.951 thr-16430] Limit number of node to 1
-[18:10:06.955 thr-16430] Starting node server with id 1
+[13:28:49.294 thr-12855] Limit number of node to 1
+[13:28:49.298 thr-12855] Starting node server with id 1
 Loading dbtune module...
 Loading node-server module...
 Loading allocator module...
@@ -22,12 +22,12 @@ chunk_size 64 nr_buffer 0
 chunk_size 32 nr_buffer 0
 chunk_size 128 nr_buffer 0
 chunk_size 256 nr_buffer 0
-[18:10:07.134 thr-16459] 0x4e1090 per_core pool capacity 32768, element size 40
+[13:28:49.473 thr-12878] 0x4ee670 per_core pool capacity 32768, element size 40
 chunk_size 512 nr_buffer 0
-[18:10:07.152 thr-16462] Allocating EpochMemory
+[13:28:49.477 thr-12880] Allocating EpochMemory
 chunk_size 1024 nr_buffer 0
-chunk_size 2048 nr_buffer 0
 chunk_size 4096 nr_buffer 0
+chunk_size 2048 nr_buffer 0
 chunk_size 8192 nr_buffer 0
 chunk_size 16384 nr_buffer 0
 chunk_size 32768 nr_buffer 0
@@ -52,11 +52,15 @@ Pool usage statistics:
     ^pool:row entity: 0/64 MB used (max 0 MB)
     ^pool:vhandle: 0/384 MB used (max 0 MB)
     ^pool:region: 0/0 MB used (max 0 MB)
-    coroutine: 0/504 MB used (max 2 MB)
-[18:10:07.229 thr-16430] Memory allocated: 5337MB in total
-[18:10:07.364 thr-16439] dbtune: loaded trips (100000 rows) in 0.1 s
-[18:10:07.602 thr-16439] dbtune: Q1: 3 rows in the last statement
-[18:10:07.870 thr-16439] dbtune: Q2: 7 rows in the last statement
-[18:10:08.553 thr-16439] dbtune: Q3: 7 rows in the last statement
-[18:10:09.769 thr-16439] dbtune: Q4: 162 rows in the last statement
-[18:10:09.832 thr-16430] dbtune: done
+    coroutine: 0/504 MB used (max 1 MB)
+[13:28:49.567 thr-12855] Memory allocated: 5337MB in total
+[13:28:49.704 thr-12858] dbtune: loaded trips (100000 rows) in 0.1 s
+[13:28:49.945 thr-12858] dbtune: Q1: 3 rows in the last statement
+[13:28:49.976 thr-12858] dbtune: Q1: native 3 rows (same), SQL 3 rows
+[13:28:50.250 thr-12858] dbtune: Q2: 7 rows in the last statement
+[13:28:50.268 thr-12858] dbtune: Q2: native 7 rows (same), SQL 7 rows
+[13:28:50.945 thr-12858] dbtune: Q3: 7 rows in the last statement
+[13:28:50.969 thr-12858] dbtune: Q3: native 7 rows (same), SQL 7 rows
+[13:28:52.189 thr-12858] dbtune: Q4: 162 rows in the last statement
+[13:28:52.228 thr-12858] dbtune: Q4: native 162 rows (same), SQL 162 rows
+[13:28:52.270 thr-12855] dbtune: done

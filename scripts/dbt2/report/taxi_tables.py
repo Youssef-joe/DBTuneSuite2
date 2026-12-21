@@ -5,6 +5,8 @@ Usage: taxi_tables.py [results/nyc_taxi_per_machine]"""
 import csv, glob, os, statistics, sys
 ROOT = sys.argv[1] if len(sys.argv) > 1 else 'results/nyc_taxi_per_machine'
 SYS = [('postgres', 'PostgreSQL'), ('mysql', 'MySQL'), ('duckdb', 'DuckDB'), ('caracal', 'Caracal SQL'), ('l', 'L')]
+if os.environ.get('CARACAL_NATIVE_ONLY') == '1':  # Caracal as built: native C++ plans, no SQL front end
+    SYS[3] = ('caracal_native', 'Caracal')
 MN = [('mac_container', 'Mac (Linux container, 8 CPUs, 21.5 GB)'), ('mint_laptop', 'Mint laptop (4 cores / 8 threads, 7.5 GB)')]
 v = {}
 for p in glob.glob(f'{ROOT}/*/results_10_*/**/*_taxi_10_*.csv', recursive=True):

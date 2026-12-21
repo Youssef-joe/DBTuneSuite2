@@ -38,6 +38,10 @@ for m, _ in MACHINES:
     for h in ('hashpoint', 'hashmulti', 'hashrange'):
         NOMEM.add((m, '10_7', 'mysql', h))
 NOMEM |= NOMEM_EXTRA
+# CARACAL_NATIVE_ONLY=1: Caracal as it is built (queries as C++ plans over its storage), without the SQL front end
+if os.environ.get('CARACAL_NATIVE_ONLY') == '1':
+    SYS.remove('caracal')
+    SYSNAME['caracal_native'] = 'Caracal'
 
 ROW = re.compile(r'^(?P<dbms>[^,\n]+),(?P<label>.*),(?P<it>\d+),(?P<ex>[-\d.eE]+|nan),(?P<rt>[-\d.eE]+|nan)$', re.S)
 
