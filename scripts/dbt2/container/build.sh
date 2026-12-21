@@ -4,7 +4,7 @@
 set -e
 HERE=$(cd "$(dirname "$0")" && pwd); CTX=${CTX:-$HOME/dbtune-all}
 MYSQL_DIR=${MYSQL_DIR:-$CTX/mysql-9.7.4}; FELIS_SRC=${FELIS_SRC:-$HOME/Desktop/projects/caracal/felis}
-mkdir -p $CTX; cp $HERE/Dockerfile $HERE/my.cnf $CTX/; cp $FELIS_SRC/benchmark/dbtune/dbtune.cc $HERE/../../caracal/container/felis-ignore-mbind.patch $CTX/
+mkdir -p $CTX; cp $HERE/Dockerfile $HERE/my.cnf $CTX/; cp $FELIS_SRC/benchmark/dbtune/dbtune.cc $FELIS_SRC/SConstruct $HERE/../../caracal/container/felis-ignore-mbind.patch $CTX/
 [[ -d $CTX/mysql-9.7.4 ]] || cp -a $MYSQL_DIR $CTX/mysql-9.7.4
 docker build -t dbtune-all $CTX
 REPO=$(cd $HERE/../../.. && pwd)

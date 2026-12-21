@@ -20,6 +20,10 @@ E=$1; D=$(cd "$2" && pwd); O=$3; shift 3
 mkdir -p "$O/work"; O=$(cd "$O" && pwd); W=$O/work
 FELIS=${FELIS:-$HOME/caracal/felis}
 CPU=${CPU:-8}; MEM=${MEM:-4G}; RUNS=${RUNS:-11}
+# DBTUNE_ENGINES: which front ends run each query: sqlite (dbms caracal), duckdb (caracal_duckdb),
+# auto (caracal_auto: key lookups through SQLite, the rest through DuckDB). duckdb and auto need a
+# felis built with DUCKDB_DIR.
+export DBTUNE_ENGINES=${DBTUNE_ENGINES:-sqlite}
 # NATIVE=1: also time each query's "-- native:" plan (hand-written C++ over Caracal, no SQL layer)
 NATIVE_OPT=; [[ ${NATIVE:-0} == 1 ]] && NATIVE_OPT=-XDbtuneNative
 S=$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)   # scripts/
@@ -162,7 +166,8 @@ Q
     done
   fi
   run $x;;
-taxi)  # NYC Taxi Q1-Q4 (scripts/nyc_taxi) on data_dir/taxi_10_E.csv; SQL only (no native plans for GROUP BY yet)
+taxi)  # NYC Taxi Q1-Q4 (scripts/nyc_taxi) on data_dir/taxi_10_E.csv; SQL only (no native plans for GROUP BY yet).
+        # Caracal keeps the timestamps as text: SQLite's strftime parses them, DuckDB casts them.
   echo "TABLE|trips|$D/taxi_10_$E.csv|,|1|trip_id|trip_id:INT,vendor_name:TEXT,pickup_datetime:TEXT,dropoff_datetime:TEXT,passenger_count:INT,trip_distance:REAL,payment_type:TEXT,fare_amount:REAL,tip_amount:REAL,total_amount:REAL" > $W/taxi.spec
   cat > $W/taxi.sql <<'Q'
 -- label: Q1
@@ -170,8 +175,10 @@ SELECT vendor_name, count(*) FROM trips GROUP BY vendor_name;
 -- label: Q2
 SELECT passenger_count, avg(total_amount) FROM trips GROUP BY passenger_count;
 -- label: Q3
+-- duckdb: SELECT passenger_count, extract(year FROM pickup_datetime::TIMESTAMP) AS y, count(*) FROM trips GROUP BY 1, 2;
 SELECT passenger_count, strftime('%Y', pickup_datetime) AS y, count(*) FROM trips GROUP BY 1, 2;
 -- label: Q4
+-- duckdb: SELECT passenger_count, extract(year FROM pickup_datetime::TIMESTAMP) AS y, round(trip_distance) AS d, count(*) AS c FROM trips GROUP BY 1, 2, 3 ORDER BY y, c DESC;
 SELECT passenger_count, strftime('%Y', pickup_datetime) AS y, round(trip_distance) AS d, count(*) AS c FROM trips GROUP BY 1, 2, 3 ORDER BY y, c DESC;
 Q
   run taxi;;
