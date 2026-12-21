@@ -166,18 +166,22 @@ Q
     done
   fi
   run $x;;
-taxi)  # NYC Taxi Q1-Q4 (scripts/nyc_taxi) on data_dir/taxi_10_E.csv; SQL only (no native plans for GROUP BY yet).
+taxi)  # NYC Taxi Q1-Q4 (scripts/nyc_taxi) on data_dir/taxi_10_E.csv; native plans "taxi 1".."taxi 4" (hash grouping in C++).
         # Caracal keeps the timestamps as text: SQLite's strftime parses them, DuckDB casts them.
   echo "TABLE|trips|$D/taxi_10_$E.csv|,|1|trip_id|trip_id:INT,vendor_name:TEXT,pickup_datetime:TEXT,dropoff_datetime:TEXT,passenger_count:INT,trip_distance:REAL,payment_type:TEXT,fare_amount:REAL,tip_amount:REAL,total_amount:REAL" > $W/taxi.spec
   cat > $W/taxi.sql <<'Q'
 -- label: Q1
+-- native: taxi 1
 SELECT vendor_name, count(*) FROM trips GROUP BY vendor_name;
 -- label: Q2
+-- native: taxi 2
 SELECT passenger_count, avg(total_amount) FROM trips GROUP BY passenger_count;
 -- label: Q3
+-- native: taxi 3
 -- duckdb: SELECT passenger_count, extract(year FROM pickup_datetime::TIMESTAMP) AS y, count(*) FROM trips GROUP BY 1, 2;
 SELECT passenger_count, strftime('%Y', pickup_datetime) AS y, count(*) FROM trips GROUP BY 1, 2;
 -- label: Q4
+-- native: taxi 4
 -- duckdb: SELECT passenger_count, extract(year FROM pickup_datetime::TIMESTAMP) AS y, round(trip_distance) AS d, count(*) AS c FROM trips GROUP BY 1, 2, 3 ORDER BY y, c DESC;
 SELECT passenger_count, strftime('%Y', pickup_datetime) AS y, round(trip_distance) AS d, count(*) AS c FROM trips GROUP BY 1, 2, 3 ORDER BY y, c DESC;
 Q
