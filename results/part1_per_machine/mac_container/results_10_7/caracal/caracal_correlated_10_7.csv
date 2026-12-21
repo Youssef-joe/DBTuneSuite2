@@ -43,3 +43,14 @@ caracal,WITH clause,8,0.005977,0.006240
 caracal,WITH clause,9,0.006871,0.006285
 caracal,WITH clause,10,0.005990,0.006226
 caracal,WITH clause,11,0.006068,0.006218
+caracal_native,Correlated,1,1.789856,1.790549
+caracal_native,Correlated,2,1.605661,1.606132
+caracal_native,Correlated,3,1.961839,1.961811
+caracal_native,Correlated,4,2.136728,2.137028
+caracal_native,Correlated,5,1.765639,1.766549
+caracal_native,Correlated,6,1.685847,1.685783
+caracal_native,Correlated,7,1.681913,1.682268
+caracal_native,Correlated,8,1.641723,1.641816
+caracal_native,Correlated,9,1.599853,1.599521
+caracal_native,Correlated,10,1.584750,1.584994
+caracal_native,Correlated,11,1.577583,1.578474

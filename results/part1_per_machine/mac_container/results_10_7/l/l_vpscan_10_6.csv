@@ -32,3 +32,14 @@ l,account1 id balance,8,0.000000,0.193715
 l,account1 id balance,9,0.000000,0.200358
 l,account1 id balance,10,0.000000,0.199084
 l,account1 id balance,11,0.000000,0.194103
+l,account1 join account2 all columns (server time; result over the 2 GB IPC limit),1,0.036000,0.036000
+l,account1 join account2 all columns (server time; result over the 2 GB IPC limit),2,0.040000,0.040000
+l,account1 join account2 all columns (server time; result over the 2 GB IPC limit),3,0.036000,0.036000
+l,account1 join account2 all columns (server time; result over the 2 GB IPC limit),4,0.047000,0.047000
+l,account1 join account2 all columns (server time; result over the 2 GB IPC limit),5,0.039000,0.039000
+l,account1 join account2 all columns (server time; result over the 2 GB IPC limit),6,0.037000,0.037000
+l,account1 join account2 all columns (server time; result over the 2 GB IPC limit),7,0.036000,0.036000
+l,account1 join account2 all columns (server time; result over the 2 GB IPC limit),8,0.040000,0.040000
+l,account1 join account2 all columns (server time; result over the 2 GB IPC limit),9,0.038000,0.038000
+l,account1 join account2 all columns (server time; result over the 2 GB IPC limit),10,0.038000,0.038000
+l,account1 join account2 all columns (server time; result over the 2 GB IPC limit),11,0.042000,0.042000

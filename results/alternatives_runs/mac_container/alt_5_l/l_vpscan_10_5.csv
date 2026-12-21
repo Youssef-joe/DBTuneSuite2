@@ -1,0 +1,45 @@
+dbms,label,iteration,execution_time,response_time
+l,account all columns,1,0.000000,3.031394
+l,account all columns,2,0.000000,0.232035
+l,account all columns,3,0.000000,0.219755
+l,account all columns,4,0.000000,0.238355
+l,account all columns,5,0.000000,0.241559
+l,account all columns,6,0.000000,0.227601
+l,account all columns,7,0.000000,0.255819
+l,account all columns,8,0.000000,0.223504
+l,account all columns,9,0.000000,0.366502
+l,account all columns,10,0.000000,0.303780
+l,account all columns,11,0.000000,0.222779
+l,account id balance,1,0.000000,0.007130
+l,account id balance,2,0.000000,0.006468
+l,account id balance,3,0.000000,0.007183
+l,account id balance,4,0.000000,0.006981
+l,account id balance,5,0.000000,0.006309
+l,account id balance,6,0.000000,0.007048
+l,account id balance,7,0.000000,0.007023
+l,account id balance,8,0.000000,0.007522
+l,account id balance,9,0.000000,0.007060
+l,account id balance,10,0.000000,0.007124
+l,account id balance,11,0.000000,0.007085
+l,account1 id balance,1,0.000000,0.007138
+l,account1 id balance,2,0.000000,0.006666
+l,account1 id balance,3,0.000000,0.006186
+l,account1 id balance,4,0.000000,0.006835
+l,account1 id balance,5,0.000000,0.007023
+l,account1 id balance,6,0.000000,0.007635
+l,account1 id balance,7,0.000000,0.006279
+l,account1 id balance,8,0.000000,0.006526
+l,account1 id balance,9,0.000000,0.006816
+l,account1 id balance,10,0.000000,0.006334
+l,account1 id balance,11,0.000000,0.006913
+l,account1 join account2 all columns,1,0.004000,0.574148
+l,account1 join account2 all columns,2,0.003000,0.304107
+l,account1 join account2 all columns,3,0.003000,0.232343
+l,account1 join account2 all columns,4,0.003000,0.238502
+l,account1 join account2 all columns,5,0.003000,0.240865
+l,account1 join account2 all columns,6,0.005000,0.233221
+l,account1 join account2 all columns,7,0.003000,0.231674
+l,account1 join account2 all columns,8,0.003000,0.231393
+l,account1 join account2 all columns,9,0.003000,0.220659
+l,account1 join account2 all columns,10,0.003000,0.231320
+l,account1 join account2 all columns,11,0.002000,0.231304

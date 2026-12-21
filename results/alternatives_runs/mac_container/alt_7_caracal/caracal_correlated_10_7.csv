@@ -1,0 +1,56 @@
+dbms,label,iteration,execution_time,response_time
+caracal,Correlated,1,0.134803,0.134947
+caracal,Correlated,2,0.144811,0.145143
+caracal,Correlated,3,0.142948,0.143062
+caracal,Correlated,4,0.130151,0.130295
+caracal,Correlated,5,0.141767,0.141267
+caracal,Correlated,6,0.145094,0.145262
+caracal,Correlated,7,0.179041,0.178781
+caracal,Correlated,8,0.137965,0.138179
+caracal,Correlated,9,0.134812,0.135115
+caracal,Correlated,10,0.147017,0.146741
+caracal,Correlated,11,0.173137,0.172806
+caracal_native,Correlated,1,1.789856,1.790549
+caracal_native,Correlated,2,1.605661,1.606132
+caracal_native,Correlated,3,1.961839,1.961811
+caracal_native,Correlated,4,2.136728,2.137028
+caracal_native,Correlated,5,1.765639,1.766549
+caracal_native,Correlated,6,1.685847,1.685783
+caracal_native,Correlated,7,1.681913,1.682268
+caracal_native,Correlated,8,1.641723,1.641816
+caracal_native,Correlated,9,1.599853,1.599521
+caracal_native,Correlated,10,1.584750,1.584994
+caracal_native,Correlated,11,1.577583,1.578474
+caracal,Join with derived table,1,0.007199,0.006818
+caracal,Join with derived table,2,0.006872,0.006970
+caracal,Join with derived table,3,0.006109,0.005803
+caracal,Join with derived table,4,0.005963,0.005918
+caracal,Join with derived table,5,0.006055,0.006257
+caracal,Join with derived table,6,0.006925,0.006348
+caracal,Join with derived table,7,0.006113,0.006143
+caracal,Join with derived table,8,0.005923,0.006073
+caracal,Join with derived table,9,0.006067,0.006042
+caracal,Join with derived table,10,0.005904,0.006385
+caracal,Join with derived table,11,0.007060,0.006527
+caracal_native,Join with derived table,1,0.000989,0.000985
+caracal_native,Join with derived table,2,0.000998,0.000932
+caracal_native,Join with derived table,3,0.000837,0.001012
+caracal_native,Join with derived table,4,0.001021,0.000902
+caracal_native,Join with derived table,5,0.001098,0.000902
+caracal_native,Join with derived table,6,0.000981,0.000932
+caracal_native,Join with derived table,7,0.000967,0.000889
+caracal_native,Join with derived table,8,0.000000,0.000915
+caracal_native,Join with derived table,9,0.000964,0.000932
+caracal_native,Join with derived table,10,0.001017,0.000921
+caracal_native,Join with derived table,11,0.001118,0.000955
+caracal,WITH clause,1,0.005877,0.005655
+caracal,WITH clause,2,0.006106,0.006006
+caracal,WITH clause,3,0.007067,0.006962
+caracal,WITH clause,4,0.006886,0.007024
+caracal,WITH clause,5,0.007984,0.007649
+caracal,WITH clause,6,0.005895,0.006119
+caracal,WITH clause,7,0.006298,0.006586
+caracal,WITH clause,8,0.006766,0.006409
+caracal,WITH clause,9,0.007054,0.006934
+caracal,WITH clause,10,0.007007,0.007452
+caracal,WITH clause,11,0.005940,0.005793

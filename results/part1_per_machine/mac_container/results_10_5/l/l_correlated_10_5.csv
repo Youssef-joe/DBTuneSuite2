@@ -21,3 +21,14 @@ l,Join with derived table,8,0.000000,0.000167
 l,Join with derived table,9,0.000000,0.000161
 l,Join with derived table,10,0.000000,0.000158
 l,Join with derived table,11,0.000000,0.000157
+l,Correlated (per-row subquery with each),1,0.040000,0.036834
+l,Correlated (per-row subquery with each),2,0.037000,0.038606
+l,Correlated (per-row subquery with each),3,0.038000,0.036587
+l,Correlated (per-row subquery with each),4,0.038000,0.037800
+l,Correlated (per-row subquery with each),5,0.037000,0.036111
+l,Correlated (per-row subquery with each),6,0.042000,0.037695
+l,Correlated (per-row subquery with each),7,0.038000,0.036900
+l,Correlated (per-row subquery with each),8,0.041000,0.037413
+l,Correlated (per-row subquery with each),9,0.037000,0.039351
+l,Correlated (per-row subquery with each),10,0.038000,0.038656
+l,Correlated (per-row subquery with each),11,0.041000,0.041680

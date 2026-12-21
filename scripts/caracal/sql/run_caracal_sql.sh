@@ -131,6 +131,7 @@ SELECT ssnum FROM employee, techdept WHERE employee.dept = techdept.dept;
 Q
   else cat > $W/$x.sql <<'Q'
 -- label: Correlated
+-- native: deptmax correlated
 SELECT ssnum FROM employee e1 WHERE salary = (SELECT max(salary) FROM employee e2 WHERE e2.dept = e1.dept);
 -- label: Join with derived table
 -- native: deptmax
@@ -156,6 +157,9 @@ SELECT id, balance FROM account;
 -- label: account1 id balance
 -- native: scan account1 id,balance
 SELECT id, balance FROM account1;
+-- label: account1 join account2 all columns
+-- native: vpjoin
+SELECT account1.id, balance, homeaddress FROM account1, account2 WHERE account1.id = account2.id;
 Q
   else
     : > $W/$x.sql

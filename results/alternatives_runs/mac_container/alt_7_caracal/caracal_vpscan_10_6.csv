@@ -1,0 +1,89 @@
+dbms,label,iteration,execution_time,response_time
+caracal,account all columns,1,22.665165,22.669636
+caracal,account all columns,2,3.185708,3.186660
+caracal,account all columns,3,1.319641,1.319769
+caracal,account all columns,4,0.792819,0.793186
+caracal,account all columns,5,0.783793,0.783630
+caracal,account all columns,6,2.129850,2.130233
+caracal,account all columns,7,1.215740,1.215798
+caracal,account all columns,8,0.773968,0.773372
+caracal,account all columns,9,0.783902,0.784075
+caracal,account all columns,10,0.853823,0.853826
+caracal,account all columns,11,0.849996,0.850140
+caracal_native,account all columns,1,0.191026,0.191471
+caracal_native,account all columns,2,0.199001,0.198326
+caracal_native,account all columns,3,0.194930,0.195305
+caracal_native,account all columns,4,0.215033,0.214902
+caracal_native,account all columns,5,0.204841,0.205256
+caracal_native,account all columns,6,0.198893,0.198348
+caracal_native,account all columns,7,0.191133,0.191467
+caracal_native,account all columns,8,0.199033,0.199161
+caracal_native,account all columns,9,0.206967,0.206718
+caracal_native,account all columns,10,0.202904,0.202734
+caracal_native,account all columns,11,0.195974,0.196473
+caracal,account id balance,1,0.273869,0.274793
+caracal,account id balance,2,1.153749,1.153974
+caracal,account id balance,3,0.417983,0.417756
+caracal,account id balance,4,0.280908,0.280905
+caracal,account id balance,5,0.312928,0.312867
+caracal,account id balance,6,0.308935,0.308896
+caracal,account id balance,7,0.286826,0.286760
+caracal,account id balance,8,0.271071,0.271252
+caracal,account id balance,9,0.315916,0.315695
+caracal,account id balance,10,0.281877,0.281766
+caracal,account id balance,11,0.288135,0.288196
+caracal_native,account id balance,1,0.188853,0.188788
+caracal_native,account id balance,2,0.188082,0.188737
+caracal_native,account id balance,3,0.182001,0.181307
+caracal_native,account id balance,4,0.185957,0.186392
+caracal_native,account id balance,5,0.203028,0.202927
+caracal_native,account id balance,6,0.185916,0.185616
+caracal_native,account id balance,7,0.182110,0.181863
+caracal_native,account id balance,8,0.210878,0.211220
+caracal_native,account id balance,9,0.250006,0.250205
+caracal_native,account id balance,10,0.238783,0.238720
+caracal_native,account id balance,11,0.229038,0.228565
+caracal,account1 id balance,1,0.268965,0.269691
+caracal,account1 id balance,2,0.137909,0.137553
+caracal,account1 id balance,3,0.152972,0.152831
+caracal,account1 id balance,4,0.160091,0.160184
+caracal,account1 id balance,5,0.443903,0.443288
+caracal,account1 id balance,6,0.229010,0.229494
+caracal,account1 id balance,7,0.176012,0.175668
+caracal,account1 id balance,8,0.151082,0.151379
+caracal,account1 id balance,9,0.147780,0.147564
+caracal,account1 id balance,10,0.151990,0.152310
+caracal,account1 id balance,11,0.148175,0.148201
+caracal_native,account1 id balance,1,0.080983,0.080642
+caracal_native,account1 id balance,2,0.085940,0.086048
+caracal_native,account1 id balance,3,0.082034,0.081905
+caracal_native,account1 id balance,4,0.083813,0.083448
+caracal_native,account1 id balance,5,0.075068,0.075797
+caracal_native,account1 id balance,6,0.071161,0.070777
+caracal_native,account1 id balance,7,0.070877,0.070737
+caracal_native,account1 id balance,8,0.065959,0.065835
+caracal_native,account1 id balance,9,0.067086,0.066807
+caracal_native,account1 id balance,10,0.067891,0.067887
+caracal_native,account1 id balance,11,0.069947,0.070052
+caracal,account1 join account2 all columns,1,20.565270,20.572120
+caracal,account1 join account2 all columns,2,7.826979,7.829315
+caracal,account1 join account2 all columns,3,1.556320,1.557622
+caracal,account1 join account2 all columns,4,1.003712,1.003398
+caracal,account1 join account2 all columns,5,3.121230,3.121825
+caracal,account1 join account2 all columns,6,1.762951,1.763717
+caracal,account1 join account2 all columns,7,0.941013,0.940573
+caracal,account1 join account2 all columns,8,0.949991,0.950247
+caracal,account1 join account2 all columns,9,0.951896,0.951646
+caracal,account1 join account2 all columns,10,0.947865,0.948478
+caracal,account1 join account2 all columns,11,0.883869,0.883801
+caracal_native,account1 join account2 all columns,1,0.313974,0.314892
+caracal_native,account1 join account2 all columns,2,0.277857,0.277570
+caracal_native,account1 join account2 all columns,3,0.315053,0.314982
+caracal_native,account1 join account2 all columns,4,0.316807,0.316396
+caracal_native,account1 join account2 all columns,5,0.525917,0.526376
+caracal_native,account1 join account2 all columns,6,4.140452,4.140551
+caracal_native,account1 join account2 all columns,7,1.004250,1.005457
+caracal_native,account1 join account2 all columns,8,0.315898,0.316092
+caracal_native,account1 join account2 all columns,9,0.307965,0.307365
+caracal_native,account1 join account2 all columns,10,0.349072,0.349308
+caracal_native,account1 join account2 all columns,11,0.305064,0.304685

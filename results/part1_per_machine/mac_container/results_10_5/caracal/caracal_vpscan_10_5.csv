@@ -65,3 +65,25 @@ caracal_native,account1 id balance,8,0.005070,0.005225
 caracal_native,account1 id balance,9,0.005948,0.005855
 caracal_native,account1 id balance,10,0.005778,0.006096
 caracal_native,account1 id balance,11,0.005094,0.005335
+caracal,account1 join account2 all columns,1,0.091840,0.092593
+caracal,account1 join account2 all columns,2,0.092052,0.091478
+caracal,account1 join account2 all columns,3,0.095123,0.094788
+caracal,account1 join account2 all columns,4,0.094960,0.095504
+caracal,account1 join account2 all columns,5,0.092964,0.093266
+caracal,account1 join account2 all columns,6,0.094859,0.095056
+caracal,account1 join account2 all columns,7,0.092039,0.092237
+caracal,account1 join account2 all columns,8,0.091125,0.091426
+caracal,account1 join account2 all columns,9,0.091835,0.091304
+caracal,account1 join account2 all columns,10,0.090167,0.090148
+caracal,account1 join account2 all columns,11,0.086871,0.086734
+caracal_native,account1 join account2 all columns,1,0.029094,0.029350
+caracal_native,account1 join account2 all columns,2,0.026989,0.026618
+caracal_native,account1 join account2 all columns,3,0.026857,0.026963
+caracal_native,account1 join account2 all columns,4,0.028152,0.028030
+caracal_native,account1 join account2 all columns,5,0.026927,0.027637
+caracal_native,account1 join account2 all columns,6,0.026143,0.026720
+caracal_native,account1 join account2 all columns,7,0.029839,0.029276
+caracal_native,account1 join account2 all columns,8,0.028926,0.029688
+caracal_native,account1 join account2 all columns,9,0.027205,0.027106
+caracal_native,account1 join account2 all columns,10,0.030939,0.030160
+caracal_native,account1 join account2 all columns,11,0.033959,0.034282

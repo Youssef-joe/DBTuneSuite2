@@ -104,7 +104,8 @@ def experiments(E, D):
          ("Without DISTINCT", "select ssnum from ej[`dept;employee;techdept]")])
     exps["correlated"] = (
         [sd],
-        [("per-group max (update by)", "select ssnum from (update m:max salary by dept from employee) where salary=m"),
+        [("Correlated (per-row subquery with each)", "select ssnum from employee where salary={[d] exec max salary from employee where dept=d} each dept"),
+         ("per-group max (update by)", "select ssnum from (update m:max salary by dept from employee) where salary=m"),
          ("Join with derived table", "select ssnum from (employee lj select bigsalary:max salary by dept from employee) where salary=bigsalary")])
     acc = (f"loadAccount[{q_str(f'{D}/account_10_{E}.csv')};{q_str(f'{D}/account1_10_{E}.csv')};"
            f"{q_str(f'{D}/account2_10_{E}.csv')}]")
@@ -112,7 +113,8 @@ def experiments(E, D):
         [acc],
         [("account all columns", "select from account"),
          ("account id balance", "select id,balance from account"),
-         ("account1 id balance", "select id,balance from account1")])
+         ("account1 id balance", "select id,balance from account1"),
+         ("account1 join account2 all columns", "select from account1 ij 1!account2")])
     qs = []
     import re
     for frac in ("n0", "n20", "n40", "n60", "n80", "n100"):
