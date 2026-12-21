@@ -1,0 +1,44 @@
+
+=== Method 1: COPY FROM (client-side) ===
+
+[COPY] Run #1
+0.0004 143.7714
+Rows Inserted: 11997996 OK
+
+[COPY] Run #2
+0.0003 111.7559
+Rows Inserted: 11997996 OK
+
+[COPY] Run #3
+0.0002 120.6571
+Rows Inserted: 11997996 OK
+
+[COPY] Run #4
+0.0003 95.6124
+Rows Inserted: 11997996 OK
+
+[COPY] Run #5
+0.0003 121.9250
+Rows Inserted: 11997996 OK
+
+[COPY] Run #6
+0.0002 132.9983
+Rows Inserted: 11997996 OK
+
+[COPY] Run #7
+0.0004 137.8492
+Rows Inserted: 11997996 OK
+
+[COPY] Run #8
+0.0002 130.3130
+Rows Inserted: 11997996 OK
+
+[COPY] Run #9
+0.0002 129.4740
+Rows Inserted: 11997996 OK
+
+[COPY] Run #10
+0.0003 127.0661
+Rows Inserted: 11997996 OK
+
+=== Method 2: Row-by-row INSERT skipped (ROW_BY_ROW=0) ===

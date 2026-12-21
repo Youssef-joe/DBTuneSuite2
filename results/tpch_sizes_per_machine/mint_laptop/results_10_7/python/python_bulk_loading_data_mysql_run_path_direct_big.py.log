@@ -1,0 +1,44 @@
+
+=== Method 1: LOAD DATA LOCAL INFILE (client-side) ===
+
+[LOAD DATA] Run #1
+0.6633 179.7188
+  Rows Inserted: 11997996 OK
+
+[LOAD DATA] Run #2
+0.8534 233.3938
+  Rows Inserted: 11997996 OK
+
+[LOAD DATA] Run #3
+0.8271 322.6566
+  Rows Inserted: 11997996 OK
+
+[LOAD DATA] Run #4
+0.8278 284.9224
+  Rows Inserted: 11997996 OK
+
+[LOAD DATA] Run #5
+0.8361 299.1295
+  Rows Inserted: 11997996 OK
+
+[LOAD DATA] Run #6
+0.8273 282.0966
+  Rows Inserted: 11997996 OK
+
+[LOAD DATA] Run #7
+0.8385 297.0235
+  Rows Inserted: 11997996 OK
+
+[LOAD DATA] Run #8
+0.8876 346.8572
+  Rows Inserted: 11997996 OK
+
+[LOAD DATA] Run #9
+1.2223 345.2807
+  Rows Inserted: 11997996 OK
+
+[LOAD DATA] Run #10
+1.1789 321.9094
+  Rows Inserted: 11997996 OK
+
+=== Method 2: Row-by-row INSERT skipped (ROW_BY_ROW=0) ===

@@ -1,0 +1,34 @@
+dbms,label,iteration,execution_time,response_time
+postgres,Without cursor,1,20.428000,21.616000
+postgres,Without cursor,2,20.325000,21.776000
+postgres,Without cursor,3,22.073000,23.520000
+postgres,Without cursor,4,22.093000,23.366000
+postgres,Without cursor,5,19.998000,21.448000
+postgres,Without cursor,6,21.465000,22.737000
+postgres,Without cursor,7,22.029000,23.437000
+postgres,Without cursor,8,19.677000,20.863000
+postgres,Without cursor,9,20.055000,21.478000
+postgres,Without cursor,10,20.292000,21.759000
+postgres,Without cursor,11,22.278000,23.611000
+postgres,With cursor,1,20.319000,29.688000
+postgres,With cursor,2,22.231000,30.774000
+postgres,With cursor,3,21.715000,30.796000
+postgres,With cursor,4,23.349000,32.122000
+postgres,With cursor,5,23.970000,33.543000
+postgres,With cursor,6,22.317000,32.537000
+postgres,With cursor,7,20.348000,29.694000
+postgres,With cursor,8,22.160000,30.746000
+postgres,With cursor,9,20.466000,28.992000
+postgres,With cursor,10,22.834000,31.408000
+postgres,With cursor,11,20.534000,29.043000
+postgres,With cursor (rows kept in server),1,0.025000,4.340000
+postgres,With cursor (rows kept in server),2,0.029000,4.902000
+postgres,With cursor (rows kept in server),3,0.025000,4.315000
+postgres,With cursor (rows kept in server),4,0.024000,4.333000
+postgres,With cursor (rows kept in server),5,0.025000,4.908000
+postgres,With cursor (rows kept in server),6,0.024000,4.321000
+postgres,With cursor (rows kept in server),7,0.024000,4.911000
+postgres,With cursor (rows kept in server),8,0.025000,4.890000
+postgres,With cursor (rows kept in server),9,0.025000,4.725000
+postgres,With cursor (rows kept in server),10,0.024000,4.273000
+postgres,With cursor (rows kept in server),11,0.024000,4.851000

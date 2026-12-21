@@ -1,0 +1,61 @@
+\begin{table}[H]
+\centering
+\caption{Bulk loading of \texttt{lineitem}: response time in seconds, mean (standard deviation) of runs 2--10. Direct path: PostgreSQL \texttt{COPY}, MySQL \texttt{LOAD DATA LOCAL INFILE}, DuckDB \texttt{COPY}. Batch: one \texttt{COPY} / \texttt{LOAD DATA} per file of 100 rows (120{,}515 rows) or 20{,}000 rows (11{,}997{,}996 rows). Row-by-row: one \texttt{INSERT} and commit per row; for DuckDB, batches of one row. As in the first paper, row-by-row insertion was not run with 11{,}997{,}996 rows (about 2 hours per run in PostgreSQL). The Mac's runs with 11{,}997{,}996 rows are not reported: they ran while the Mac's disk was filling, and their times rose up to fivefold within a series.}
+\label{tab:p1-bulk}
+\footnotesize
+\begin{tabular}{lrrr}
+\toprule
+System & Direct path & Batch & Row-by-row \\
+\midrule
+\multicolumn{4}{l}{\textit{Mac (Linux container), 120{,}515 rows}} \\
+PostgreSQL & 0.664 (0.164) & 1.68 (0.090) & 118 (10.7) \\
+MySQL & 1.10 (0.116) & 9.89 (4.65) & 423 (547) \\
+DuckDB & 0.387 (0.075) & 11.0 (0.610) & 424 (19.5) \\
+\midrule
+\multicolumn{4}{l}{\textit{Mint laptop, 120{,}515 rows}} \\
+PostgreSQL & 0.460 (0.020) & 1.22 (0.075) & 86.5 (15.0) \\
+MySQL & 0.996 (0.074) & 8.40 (3.31) & 399 (36.2) \\
+DuckDB & 0.262 (0.009) & 9.30 (0.187) & 426 (3.45) \\
+\midrule
+\multicolumn{4}{l}{\textit{Mint laptop, 11{,}997{,}996 rows}} \\
+PostgreSQL & 123 (12.8) & 135 (45.0) & not run \\
+MySQL & 304 (35.5) & 182 (18.9) & not run \\
+DuckDB & 16.6 (10.7) & 89.3 (15.7) & not run \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Bulk loading of \texttt{lineitem} by batch size: response time in seconds, mean (standard deviation) of runs 2--10; one \texttt{COPY} (PostgreSQL, DuckDB) or \texttt{LOAD DATA LOCAL INFILE} (MySQL) per batch file. Batch sizes are those of the first paper's scripts.}
+\label{tab:p1-batch}
+\footnotesize
+\begin{tabular}{rrrr}
+\toprule
+Batch size (rows) & PostgreSQL & MySQL & DuckDB \\
+\midrule
+\multicolumn{4}{l}{\textit{Mac (Linux container), 120{,}515 rows}} \\
+1 & -- & -- & 424 (19.5) \\
+100 & 1.68 (0.090) & 9.89 (4.65) & 11.0 (0.610) \\
+1{,}000 & 0.721 (0.028) & 4.67 (2.78) & 6.26 (0.426) \\
+10{,}000 & 0.537 (0.029) & 2.85 (0.938) & 0.787 (0.123) \\
+50{,}000 & 0.551 (0.142) & 2.99 (0.676) & 0.419 (0.013) \\
+100{,}000 & 0.500 (0.189) & 3.02 (0.264) & 0.318 (0.007) \\
+\midrule
+\multicolumn{4}{l}{\textit{Mint laptop, 120{,}515 rows}} \\
+1 & -- & -- & 426 (3.45) \\
+100 & 1.22 (0.075) & 8.40 (3.31) & 9.30 (0.187) \\
+1{,}000 & 0.513 (0.030) & 1.13 (0.069) & 6.84 (0.280) \\
+10{,}000 & 0.416 (0.041) & 0.862 (0.082) & 0.732 (0.024) \\
+50{,}000 & 3.08 (2.17) & 2.07 (0.753) & 0.403 (0.021) \\
+100{,}000 & 0.374 (0.011) & 0.810 (0.040) & 0.303 (0.015) \\
+\midrule
+\multicolumn{4}{l}{\textit{Mint laptop, 11{,}997{,}996 rows}} \\
+20{,}000 & 135 (45.0) & 182 (18.9) & 89.3 (15.7) \\
+40{,}000 & 112 (31.4) & 176 (20.1) & 57.5 (6.80) \\
+60{,}000 & 118 (62.0) & 173 (19.9) & 44.9 (6.46) \\
+80{,}000 & 95.1 (23.5) & 161 (27.1) & 44.6 (3.66) \\
+100{,}000 & 112 (43.3) & 162 (18.2) & 29.5 (0.579) \\
+\bottomrule
+\end{tabular}
+\end{table}

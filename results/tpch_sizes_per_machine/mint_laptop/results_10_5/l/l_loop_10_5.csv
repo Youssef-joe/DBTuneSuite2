@@ -1,0 +1,23 @@
+dbms,label,iteration,execution_time,response_time
+l,loop on the server (each),1,0.005000,0.006159
+l,loop on the server (each),2,0.005000,0.005681
+l,loop on the server (each),3,0.005000,0.005824
+l,loop on the server (each),4,0.005000,0.005735
+l,loop on the server (each),5,0.005000,0.005960
+l,loop on the server (each),6,0.005000,0.005956
+l,loop on the server (each),7,0.005000,0.005904
+l,loop on the server (each),8,0.005000,0.005933
+l,loop on the server (each),9,0.005000,0.005916
+l,loop on the server (each),10,0.005000,0.005826
+l,loop on the server (each),11,0.005000,0.005853
+l,loop in the client,1,0.000000,0.011750
+l,loop in the client,2,0.000000,0.011099
+l,loop in the client,3,0.000000,0.010641
+l,loop in the client,4,0.000000,0.010547
+l,loop in the client,5,0.000000,0.010356
+l,loop in the client,6,0.000000,0.010492
+l,loop in the client,7,0.000000,0.010517
+l,loop in the client,8,0.000000,0.010836
+l,loop in the client,9,0.000000,0.013204
+l,loop in the client,10,0.000000,0.013461
+l,loop in the client,11,0.000000,0.013386

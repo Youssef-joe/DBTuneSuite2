@@ -1,0 +1,16 @@
+
+Running COPY FROM (LOAD DATA) 10 times
+  Run 1: Response Time = 14.7285s, Execution Time = 32.4994s
+  Run 2: Response Time = 11.4429s, Execution Time = 26.4416s
+  Run 3: Response Time = 9.5221s, Execution Time = 27.7648s
+  Run 4: Response Time = 10.4129s, Execution Time = 26.1917s
+  Run 5: Response Time = 8.6987s, Execution Time = 28.4423s
+  Run 6: Response Time = 11.8633s, Execution Time = 26.9537s
+  Run 7: Response Time = 9.5939s, Execution Time = 28.0456s
+  Run 8: Response Time = 8.7746s, Execution Time = 28.3740s
+  Run 9: Response Time = 11.2295s, Execution Time = 25.8734s
+  Run 10: Response Time = 7.5009s, Execution Time = 27.9630s
+
+Results for COPY FROM (LOAD DATA):
+  Response Times: [14.728452205657959, 11.442924737930298, 9.522104501724243, 10.41294527053833, 8.698709726333618, 11.863293409347534, 9.59391164779663, 8.774582147598267, 11.22950792312622, 7.500942707061768]
+  Execution Times: [32.499434168, 26.441638190000006, 27.764844774000004, 26.191709408999998, 28.442311197999985, 26.953723517000014, 28.04564960000002, 28.373960753999995, 25.873363072000018, 27.96298359300002]

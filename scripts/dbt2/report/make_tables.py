@@ -15,6 +15,17 @@ QDIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'ver
 MACHINES = [('mac_container', 'Mac (Linux container, 8 CPUs, 21.5 GB)'),
             ('mint_laptop', 'Mint laptop (4 cores / 8 threads, 7.5 GB)')]
 SIZES = ['10_5', '10_7']
+# TABLE_LABELS=lineitem: the rerun at the first paper's lineitem sizes (rerun_tpch_sizes.sh)
+SIZE_LABEL = {}
+NOMEM_EXTRA = set()
+if os.environ.get('TABLE_LABELS') == 'lineitem':
+    for e in ('loop', 'retrieve', 'denorm'):
+        SIZE_LABEL[(e, '10_5')] = '120{,}515 \\texttt{lineitem} rows'
+        SIZE_LABEL[(e, '10_7')] = '11{,}997{,}996 \\texttt{lineitem} rows'
+    # 11,997,996 lineitem rows do not fit in Caracal's 3 GB of huge pages on the laptop
+    for e in ('retrieve', 'denorm'):
+        for c in ('caracal', 'caracal_native'):
+            NOMEM_EXTRA.add(('mint_laptop', '10_7', c, e))
 SYS = ['postgres', 'mysql', 'duckdb', 'caracal', 'caracal_native', 'l']
 SYSNAME = {'postgres': 'PostgreSQL', 'mysql': 'MySQL', 'duckdb': 'DuckDB', 'caracal': 'Caracal SQL',
            'caracal_native': 'Caracal native', 'l': 'L'}
@@ -26,6 +37,7 @@ NOMEM = {('mint_laptop', '10_7', 'caracal', 'denorm'), ('mint_laptop', '10_7', '
 for m, _ in MACHINES:
     for h in ('hashpoint', 'hashmulti', 'hashrange'):
         NOMEM.add((m, '10_7', 'mysql', h))
+NOMEM |= NOMEM_EXTRA
 
 ROW = re.compile(r'^(?P<dbms>[^,\n]+),(?P<label>.*),(?P<it>\d+),(?P<ex>[-\d.eE]+|nan),(?P<rt>[-\d.eE]+|nan)$', re.S)
 
@@ -154,7 +166,8 @@ E.append(('loop', 'Looping in stored procedures',
    ('Loop in the client', l('l_loop_*.csv', esc('loop in the client')))]))
 E.append(('cursor', 'Looping with cursors', '',
   [('Without cursor', sql3('loop_with_cursor', 'Without cursor', systems=PM)),
-   ('With cursor', sql3('loop_with_cursor', 'With cursor', systems=PM))]))
+   ('With cursor, rows sent to the client', sql3('loop_with_cursor', 'With cursor', systems=PM)),
+   ('With cursor, rows kept in the server', sql3('loop_with_cursor', 'With cursor (rows kept in server)', systems=('postgres',)))]))
 E.append(('retrieve', 'Retrieving only the needed columns', 'Query on \\texttt{lineitem}.',
   [(r, merge(sql3('retrieve_needed_columns', lab), car('caracal_retrieve_*.csv', esc(lab)), l('l_retrieve_*.csv', esc(lab))))
    for r, lab in [('All columns', 'All Columns'), ('Needed columns', 'Needed Columns')]]))
@@ -236,7 +249,7 @@ def main():
             tex.append('Setting & ' + ' & '.join(SYSNAME[s] for s in used) + ' \\\\')
             for m, mname in group:
                 for size in SIZES:
-                    sz = {'10_5': '$10^5$ rows', '10_7': '$10^7$ rows'}[size]
+                    sz = SIZE_LABEL.get((eid, size)) or {'10_5': '$10^5$ rows', '10_7': '$10^7$ rows'}[size]
                     tex.append(f'\\midrule\n\\multicolumn{{{len(used) + 1}}}{{l}}{{\\textit{{{mname}, {sz}}}}} \\\\')
                     for rl, sel in rows:
                         out = []
