@@ -32,3 +32,14 @@ l,account1 id balance,8,0.000000,0.004271
 l,account1 id balance,9,0.000000,0.004310
 l,account1 id balance,10,0.000000,0.004307
 l,account1 id balance,11,0.000000,0.004235
+l,account1 join account2 all columns,1,0.002000,0.265784
+l,account1 join account2 all columns,2,0.002000,0.265179
+l,account1 join account2 all columns,3,0.002000,0.264688
+l,account1 join account2 all columns,4,0.002000,0.266882
+l,account1 join account2 all columns,5,0.002000,0.266483
+l,account1 join account2 all columns,6,0.002000,0.268817
+l,account1 join account2 all columns,7,0.002000,0.265254
+l,account1 join account2 all columns,8,0.002000,0.269429
+l,account1 join account2 all columns,9,0.002000,0.265244
+l,account1 join account2 all columns,10,0.002000,0.265506
+l,account1 join account2 all columns,11,0.002000,0.266142
