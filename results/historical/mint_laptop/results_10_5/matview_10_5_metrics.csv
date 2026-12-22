@@ -1,0 +1,3 @@
+dbms,label,iteration,metric,value
+postgres,incremental maintenance,11,max relative error,0.0
+mysql,incremental maintenance,11,max relative error,0.10123215651355884

@@ -1,0 +1,155 @@
+dbms,label,iteration,execution_time,response_time
+postgres,Query on the join,1,0,0.325016
+postgres,Query on the join,2,0,0.328803
+postgres,Query on the join,3,0,0.330467
+postgres,Query on the join,4,0,0.332938
+postgres,Query on the join,5,0,0.332930
+postgres,Query on the join,6,0,0.332261
+postgres,Query on the join,7,0,0.334385
+postgres,Query on the join,8,0,0.335078
+postgres,Query on the join,9,0,0.336034
+postgres,Query on the join,10,0,0.334451
+postgres,Query on the join,11,0,0.338320
+postgres,Query on the materialized view,1,0,0.000295
+postgres,Query on the materialized view,2,0,0.000079
+postgres,Query on the materialized view,3,0,0.000063
+postgres,Query on the materialized view,4,0,0.000058
+postgres,Query on the materialized view,5,0,0.000057
+postgres,Query on the materialized view,6,0,0.000056
+postgres,Query on the materialized view,7,0,0.000056
+postgres,Query on the materialized view,8,0,0.000059
+postgres,Query on the materialized view,9,0,0.000054
+postgres,Query on the materialized view,10,0,0.000053
+postgres,Query on the materialized view,11,0,0.000053
+postgres,Rebuild the materialized view,1,0,0.352392
+postgres,Rebuild the materialized view,2,0,0.345123
+postgres,Rebuild the materialized view,3,0,0.299361
+postgres,Rebuild the materialized view,4,0,0.325780
+postgres,Rebuild the materialized view,5,0,0.320566
+postgres,Rebuild the materialized view,6,0,0.330984
+postgres,Rebuild the materialized view,7,0,0.327167
+postgres,Rebuild the materialized view,8,0,0.329410
+postgres,Rebuild the materialized view,9,0,0.330832
+postgres,Rebuild the materialized view,10,0,0.331629
+postgres,Rebuild the materialized view,11,0,0.322256
+postgres,"1000 inserts, no maintenance",1,0,0.770275
+postgres,"1000 inserts, no maintenance",2,0,0.784823
+postgres,"1000 inserts, no maintenance",3,0,0.796845
+postgres,"1000 inserts, no maintenance",4,0,0.634415
+postgres,"1000 inserts, no maintenance",5,0,0.780109
+postgres,"1000 inserts, no maintenance",6,0,0.670585
+postgres,"1000 inserts, no maintenance",7,0,0.704659
+postgres,"1000 inserts, no maintenance",8,0,0.796824
+postgres,"1000 inserts, no maintenance",9,0,0.828921
+postgres,"1000 inserts, no maintenance",10,0,0.587000
+postgres,"1000 inserts, no maintenance",11,0,0.665215
+postgres,"1000 inserts, incremental maintenance (trigger)",1,0,0.898218
+postgres,"1000 inserts, incremental maintenance (trigger)",2,0,0.955143
+postgres,"1000 inserts, incremental maintenance (trigger)",3,0,0.927116
+postgres,"1000 inserts, incremental maintenance (trigger)",4,0,0.735656
+postgres,"1000 inserts, incremental maintenance (trigger)",5,0,0.652523
+postgres,"1000 inserts, incremental maintenance (trigger)",6,0,0.937570
+postgres,"1000 inserts, incremental maintenance (trigger)",7,0,0.914397
+postgres,"1000 inserts, incremental maintenance (trigger)",8,0,0.900627
+postgres,"1000 inserts, incremental maintenance (trigger)",9,0,0.920342
+postgres,"1000 inserts, incremental maintenance (trigger)",10,0,0.917473
+postgres,"1000 inserts, incremental maintenance (trigger)",11,0,0.913858
+mysql,Query on the join,1,0,3.378213
+mysql,Query on the join,2,0,3.405614
+mysql,Query on the join,3,0,3.409191
+mysql,Query on the join,4,0,3.418659
+mysql,Query on the join,5,0,3.440475
+mysql,Query on the join,6,0,3.437776
+mysql,Query on the join,7,0,3.441504
+mysql,Query on the join,8,0,3.436140
+mysql,Query on the join,9,0,3.430946
+mysql,Query on the join,10,0,3.429883
+mysql,Query on the join,11,0,3.426385
+mysql,Query on the materialized view,1,0,0.000349
+mysql,Query on the materialized view,2,0,0.000147
+mysql,Query on the materialized view,3,0,0.000145
+mysql,Query on the materialized view,4,0,0.000124
+mysql,Query on the materialized view,5,0,0.000118
+mysql,Query on the materialized view,6,0,0.000114
+mysql,Query on the materialized view,7,0,0.000134
+mysql,Query on the materialized view,8,0,0.000129
+mysql,Query on the materialized view,9,0,0.000117
+mysql,Query on the materialized view,10,0,0.000118
+mysql,Query on the materialized view,11,0,0.000112
+mysql,Rebuild the materialized view,1,0,3.992276
+mysql,Rebuild the materialized view,2,0,3.991942
+mysql,Rebuild the materialized view,3,0,3.983626
+mysql,Rebuild the materialized view,4,0,3.991688
+mysql,Rebuild the materialized view,5,0,3.987422
+mysql,Rebuild the materialized view,6,0,3.991022
+mysql,Rebuild the materialized view,7,0,3.995550
+mysql,Rebuild the materialized view,8,0,3.992127
+mysql,Rebuild the materialized view,9,0,3.988642
+mysql,Rebuild the materialized view,10,0,3.991754
+mysql,Rebuild the materialized view,11,0,3.990575
+mysql,"1000 inserts, no maintenance",1,0,2.651367
+mysql,"1000 inserts, no maintenance",2,0,2.353730
+mysql,"1000 inserts, no maintenance",3,0,2.362887
+mysql,"1000 inserts, no maintenance",4,0,2.296588
+mysql,"1000 inserts, no maintenance",5,0,2.277964
+mysql,"1000 inserts, no maintenance",6,0,2.317707
+mysql,"1000 inserts, no maintenance",7,0,2.328500
+mysql,"1000 inserts, no maintenance",8,0,2.313654
+mysql,"1000 inserts, no maintenance",9,0,2.363199
+mysql,"1000 inserts, no maintenance",10,0,2.299825
+mysql,"1000 inserts, no maintenance",11,0,2.092979
+mysql,"1000 inserts, incremental maintenance (trigger)",1,0,2.479365
+mysql,"1000 inserts, incremental maintenance (trigger)",2,0,2.545969
+mysql,"1000 inserts, incremental maintenance (trigger)",3,0,2.323023
+mysql,"1000 inserts, incremental maintenance (trigger)",4,0,2.751424
+mysql,"1000 inserts, incremental maintenance (trigger)",5,0,2.640193
+mysql,"1000 inserts, incremental maintenance (trigger)",6,0,2.806121
+mysql,"1000 inserts, incremental maintenance (trigger)",7,0,2.627772
+mysql,"1000 inserts, incremental maintenance (trigger)",8,0,2.689543
+mysql,"1000 inserts, incremental maintenance (trigger)",9,0,2.685079
+mysql,"1000 inserts, incremental maintenance (trigger)",10,0,2.622086
+mysql,"1000 inserts, incremental maintenance (trigger)",11,0,2.712765
+duckdb,Query on the join,1,0,0.017934
+duckdb,Query on the join,2,0,0.013749
+duckdb,Query on the join,3,0,0.012871
+duckdb,Query on the join,4,0,0.014458
+duckdb,Query on the join,5,0,0.014932
+duckdb,Query on the join,6,0,0.013048
+duckdb,Query on the join,7,0,0.014715
+duckdb,Query on the join,8,0,0.013146
+duckdb,Query on the join,9,0,0.014878
+duckdb,Query on the join,10,0,0.013700
+duckdb,Query on the join,11,0,0.013181
+duckdb,Query on the materialized view,1,0,0.000724
+duckdb,Query on the materialized view,2,0,0.000421
+duckdb,Query on the materialized view,3,0,0.000519
+duckdb,Query on the materialized view,4,0,0.000351
+duckdb,Query on the materialized view,5,0,0.000414
+duckdb,Query on the materialized view,6,0,0.000370
+duckdb,Query on the materialized view,7,0,0.000453
+duckdb,Query on the materialized view,8,0,0.000332
+duckdb,Query on the materialized view,9,0,0.000338
+duckdb,Query on the materialized view,10,0,0.000398
+duckdb,Query on the materialized view,11,0,0.000453
+duckdb,Rebuild the materialized view,1,0,0.047950
+duckdb,Rebuild the materialized view,2,0,0.037494
+duckdb,Rebuild the materialized view,3,0,0.035715
+duckdb,Rebuild the materialized view,4,0,0.039737
+duckdb,Rebuild the materialized view,5,0,0.037598
+duckdb,Rebuild the materialized view,6,0,0.035078
+duckdb,Rebuild the materialized view,7,0,0.038154
+duckdb,Rebuild the materialized view,8,0,0.035605
+duckdb,Rebuild the materialized view,9,0,0.039133
+duckdb,Rebuild the materialized view,10,0,0.045317
+duckdb,Rebuild the materialized view,11,0,0.042121
+duckdb,"1000 inserts, no maintenance",1,0,10.816233
+duckdb,"1000 inserts, no maintenance",2,0,14.423013
+duckdb,"1000 inserts, no maintenance",3,0,2.007633
+duckdb,"1000 inserts, no maintenance",4,0,2.078944
+duckdb,"1000 inserts, no maintenance",5,0,2.021970
+duckdb,"1000 inserts, no maintenance",6,0,2.031029
+duckdb,"1000 inserts, no maintenance",7,0,2.001728
+duckdb,"1000 inserts, no maintenance",8,0,2.023722
+duckdb,"1000 inserts, no maintenance",9,0,2.019278
+duckdb,"1000 inserts, no maintenance",10,0,1.912379
+duckdb,"1000 inserts, no maintenance",11,0,2.003701

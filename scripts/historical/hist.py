@@ -408,7 +408,8 @@ def exp_matview(kind):
                       UPDATE vendoroutstanding SET amount = amount + NEW.quantity * (SELECT price FROM item WHERE itemnum = NEW.itemnum)
                       WHERE vendor = NEW.vendor; RETURN NEW; END $$ LANGUAGE plpgsql""")
             db.sql('CREATE TRIGGER orders_mv AFTER INSERT ON orders FOR EACH ROW EXECUTE FUNCTION orders_mv()')
-        else:
+        else:  # bring the totals up to date with the inserts above, then keep them current
+            rebuild(0)
             db.sql("""CREATE TRIGGER orders_mv AFTER INSERT ON orders FOR EACH ROW
                       UPDATE vendoroutstanding SET amount = amount + NEW.quantity * (SELECT price FROM item WHERE itemnum = NEW.itemnum)
                       WHERE vendor = NEW.vendor""")

@@ -1,0 +1,34 @@
+dbms,label,iteration,execution_time,response_time
+l,View (join),1,0.000000,0.061912
+l,View (join),2,0.000000,0.007022
+l,View (join),3,0.000000,0.007374
+l,View (join),4,0.000000,0.007415
+l,View (join),5,0.000000,0.007349
+l,View (join),6,0.000000,0.007413
+l,View (join),7,0.000000,0.007469
+l,View (join),8,0.000000,0.007416
+l,View (join),9,0.000000,0.007542
+l,View (join),10,0.000000,0.007433
+l,View (join),11,0.000000,0.007344
+l,Join written in the query,1,0.000000,0.003067
+l,Join written in the query,2,0.000000,0.002780
+l,Join written in the query,3,0.000000,0.002592
+l,Join written in the query,4,0.000000,0.002546
+l,Join written in the query,5,0.000000,0.002560
+l,Join written in the query,6,0.000000,0.002556
+l,Join written in the query,7,0.000000,0.002541
+l,Join written in the query,8,0.000000,0.002568
+l,Join written in the query,9,0.000000,0.002577
+l,Join written in the query,10,0.000000,0.002584
+l,Join written in the query,11,0.000000,0.002609
+l,Base table,1,0.000000,0.002046
+l,Base table,2,0.000000,0.002017
+l,Base table,3,0.000000,0.001970
+l,Base table,4,0.000000,0.001894
+l,Base table,5,0.000000,0.001889
+l,Base table,6,0.000000,0.001886
+l,Base table,7,0.000000,0.002602
+l,Base table,8,0.000000,0.002030
+l,Base table,9,0.000000,0.002015
+l,Base table,10,0.000000,0.002019
+l,Base table,11,0.000000,0.002011

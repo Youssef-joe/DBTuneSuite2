@@ -1,0 +1,85 @@
+dbms,label,iteration,metric,value
+postgres,"Read Committed, 1 swap threads",1,correct sums,1426
+postgres,"Read Committed, 1 swap threads",1,wrong sums,0
+postgres,"Read Committed, 1 swap threads",1,swaps/s,1242.6
+postgres,"Read Committed, 1 swap threads",1,aborted swaps,0
+postgres,"Read Committed, 1 swap threads",2,correct sums,1345
+postgres,"Read Committed, 1 swap threads",2,wrong sums,0
+postgres,"Read Committed, 1 swap threads",2,swaps/s,1121.0
+postgres,"Read Committed, 1 swap threads",2,aborted swaps,0
+postgres,"Read Committed, 1 swap threads",3,correct sums,1398
+postgres,"Read Committed, 1 swap threads",3,wrong sums,0
+postgres,"Read Committed, 1 swap threads",3,swaps/s,530.9
+postgres,"Read Committed, 1 swap threads",3,aborted swaps,0
+postgres,"Read Committed, 2 swap threads",1,correct sums,1354
+postgres,"Read Committed, 2 swap threads",1,wrong sums,0
+postgres,"Read Committed, 2 swap threads",1,swaps/s,963.8
+postgres,"Read Committed, 2 swap threads",1,aborted swaps,0
+postgres,"Read Committed, 2 swap threads",2,correct sums,133
+postgres,"Read Committed, 2 swap threads",2,wrong sums,1148
+postgres,"Read Committed, 2 swap threads",2,swaps/s,2123.7
+postgres,"Read Committed, 2 swap threads",2,aborted swaps,0
+mysql,"Read Committed, 1 swap threads",1,correct sums,898
+mysql,"Read Committed, 1 swap threads",1,wrong sums,0
+mysql,"Read Committed, 1 swap threads",1,swaps/s,494.8
+mysql,"Read Committed, 1 swap threads",1,aborted swaps,0
+mysql,"Read Committed, 1 swap threads",2,correct sums,809
+mysql,"Read Committed, 1 swap threads",2,wrong sums,0
+mysql,"Read Committed, 1 swap threads",2,swaps/s,485.3
+mysql,"Read Committed, 1 swap threads",2,aborted swaps,0
+mysql,"Read Committed, 1 swap threads",3,correct sums,876
+mysql,"Read Committed, 1 swap threads",3,wrong sums,0
+mysql,"Read Committed, 1 swap threads",3,swaps/s,475.2
+mysql,"Read Committed, 1 swap threads",3,aborted swaps,0
+mysql,"Read Committed, 2 swap threads",1,correct sums,413
+mysql,"Read Committed, 2 swap threads",1,wrong sums,334
+mysql,"Read Committed, 2 swap threads",1,swaps/s,761.1
+mysql,"Read Committed, 2 swap threads",1,aborted swaps,0
+duckdb,"Snapshot, 1 swap threads",1,correct sums,8838
+duckdb,"Snapshot, 1 swap threads",1,wrong sums,0
+duckdb,"Snapshot, 1 swap threads",1,swaps/s,294.8
+duckdb,"Snapshot, 1 swap threads",1,aborted swaps,0
+duckdb,"Snapshot, 1 swap threads",2,correct sums,8745
+duckdb,"Snapshot, 1 swap threads",2,wrong sums,0
+duckdb,"Snapshot, 1 swap threads",2,swaps/s,291.9
+duckdb,"Snapshot, 1 swap threads",2,aborted swaps,0
+duckdb,"Snapshot, 1 swap threads",3,correct sums,8693
+duckdb,"Snapshot, 1 swap threads",3,wrong sums,0
+duckdb,"Snapshot, 1 swap threads",3,swaps/s,289.8
+duckdb,"Snapshot, 1 swap threads",3,aborted swaps,0
+duckdb,"Snapshot, 2 swap threads",1,correct sums,6810
+duckdb,"Snapshot, 2 swap threads",1,wrong sums,0
+duckdb,"Snapshot, 2 swap threads",1,swaps/s,446.5
+duckdb,"Snapshot, 2 swap threads",1,aborted swaps,1
+duckdb,"Snapshot, 2 swap threads",2,correct sums,6688
+duckdb,"Snapshot, 2 swap threads",2,wrong sums,0
+duckdb,"Snapshot, 2 swap threads",2,swaps/s,437.9
+duckdb,"Snapshot, 2 swap threads",2,aborted swaps,0
+duckdb,"Snapshot, 2 swap threads",3,correct sums,3337
+duckdb,"Snapshot, 2 swap threads",3,wrong sums,0
+duckdb,"Snapshot, 2 swap threads",3,swaps/s,215.7
+duckdb,"Snapshot, 2 swap threads",3,aborted swaps,0
+duckdb,"Snapshot, 4 swap threads",1,correct sums,1584
+duckdb,"Snapshot, 4 swap threads",1,wrong sums,0
+duckdb,"Snapshot, 4 swap threads",1,swaps/s,245.6
+duckdb,"Snapshot, 4 swap threads",1,aborted swaps,0
+duckdb,"Snapshot, 4 swap threads",2,correct sums,2737
+duckdb,"Snapshot, 4 swap threads",2,wrong sums,0
+duckdb,"Snapshot, 4 swap threads",2,swaps/s,503.4
+duckdb,"Snapshot, 4 swap threads",2,aborted swaps,0
+duckdb,"Snapshot, 4 swap threads",3,correct sums,4086
+duckdb,"Snapshot, 4 swap threads",3,wrong sums,0
+duckdb,"Snapshot, 4 swap threads",3,swaps/s,791.9
+duckdb,"Snapshot, 4 swap threads",3,aborted swaps,0
+duckdb,"Snapshot, 8 swap threads",1,correct sums,3049
+duckdb,"Snapshot, 8 swap threads",1,wrong sums,0
+duckdb,"Snapshot, 8 swap threads",1,swaps/s,656.1
+duckdb,"Snapshot, 8 swap threads",1,aborted swaps,0
+duckdb,"Snapshot, 8 swap threads",2,correct sums,888
+duckdb,"Snapshot, 8 swap threads",2,wrong sums,0
+duckdb,"Snapshot, 8 swap threads",2,swaps/s,278.8
+duckdb,"Snapshot, 8 swap threads",2,aborted swaps,2
+duckdb,"Snapshot, 8 swap threads",3,correct sums,1761
+duckdb,"Snapshot, 8 swap threads",3,wrong sums,0
+duckdb,"Snapshot, 8 swap threads",3,swaps/s,442.3
+duckdb,"Snapshot, 8 swap threads",3,aborted swaps,4

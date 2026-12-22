@@ -1,0 +1,56 @@
+dbms,label,iteration,execution_time,response_time
+mysql,Query on the join,1,0,3.286939
+mysql,Query on the join,2,0,3.278416
+mysql,Query on the join,3,0,3.267699
+mysql,Query on the join,4,0,3.325228
+mysql,Query on the join,5,0,3.295781
+mysql,Query on the join,6,0,3.351945
+mysql,Query on the join,7,0,3.348882
+mysql,Query on the join,8,0,3.366292
+mysql,Query on the join,9,0,3.336543
+mysql,Query on the join,10,0,3.372035
+mysql,Query on the join,11,0,3.339769
+mysql,Query on the materialized view,1,0,0.000426
+mysql,Query on the materialized view,2,0,0.000220
+mysql,Query on the materialized view,3,0,0.000201
+mysql,Query on the materialized view,4,0,0.000206
+mysql,Query on the materialized view,5,0,0.000232
+mysql,Query on the materialized view,6,0,0.000246
+mysql,Query on the materialized view,7,0,0.000199
+mysql,Query on the materialized view,8,0,0.000136
+mysql,Query on the materialized view,9,0,0.000120
+mysql,Query on the materialized view,10,0,0.000122
+mysql,Query on the materialized view,11,0,0.000120
+mysql,Rebuild the materialized view,1,0,4.037902
+mysql,Rebuild the materialized view,2,0,4.033469
+mysql,Rebuild the materialized view,3,0,4.020902
+mysql,Rebuild the materialized view,4,0,3.997138
+mysql,Rebuild the materialized view,5,0,3.999485
+mysql,Rebuild the materialized view,6,0,4.009065
+mysql,Rebuild the materialized view,7,0,4.026831
+mysql,Rebuild the materialized view,8,0,4.013145
+mysql,Rebuild the materialized view,9,0,4.034293
+mysql,Rebuild the materialized view,10,0,4.032898
+mysql,Rebuild the materialized view,11,0,4.029609
+mysql,"1000 inserts, no maintenance",1,0,2.465951
+mysql,"1000 inserts, no maintenance",2,0,2.303651
+mysql,"1000 inserts, no maintenance",3,0,2.341865
+mysql,"1000 inserts, no maintenance",4,0,2.262577
+mysql,"1000 inserts, no maintenance",5,0,2.331023
+mysql,"1000 inserts, no maintenance",6,0,2.311886
+mysql,"1000 inserts, no maintenance",7,0,2.306618
+mysql,"1000 inserts, no maintenance",8,0,2.302768
+mysql,"1000 inserts, no maintenance",9,0,2.296247
+mysql,"1000 inserts, no maintenance",10,0,2.280233
+mysql,"1000 inserts, no maintenance",11,0,2.269487
+mysql,"1000 inserts, incremental maintenance (trigger)",1,0,2.546497
+mysql,"1000 inserts, incremental maintenance (trigger)",2,0,2.531906
+mysql,"1000 inserts, incremental maintenance (trigger)",3,0,2.578932
+mysql,"1000 inserts, incremental maintenance (trigger)",4,0,2.576073
+mysql,"1000 inserts, incremental maintenance (trigger)",5,0,2.645461
+mysql,"1000 inserts, incremental maintenance (trigger)",6,0,2.646303
+mysql,"1000 inserts, incremental maintenance (trigger)",7,0,2.676685
+mysql,"1000 inserts, incremental maintenance (trigger)",8,0,2.739668
+mysql,"1000 inserts, incremental maintenance (trigger)",9,0,2.606638
+mysql,"1000 inserts, incremental maintenance (trigger)",10,0,2.796802
+mysql,"1000 inserts, incremental maintenance (trigger)",11,0,2.649410

@@ -1,0 +1,100 @@
+dbms,label,iteration,execution_time,response_time
+postgres,"Insert, then delete",1,0,0.416620
+postgres,"Insert, then delete",2,0,0.439413
+postgres,"Insert, then delete",3,0,0.464802
+postgres,"Insert, then delete",4,0,0.450711
+postgres,"Insert, then delete",5,0,0.483044
+postgres,"Insert, then delete",6,0,0.468872
+postgres,"Insert, then delete",7,0,0.814080
+postgres,"Insert, then delete",8,0,0.821907
+postgres,"Insert, then delete",9,0,0.832535
+postgres,"Insert, then delete",10,0,0.870095
+postgres,"Insert, then delete",11,0,0.879911
+postgres,Small batches,1,0,1.262323
+postgres,Small batches,2,0,1.301348
+postgres,Small batches,3,0,1.087391
+postgres,Small batches,4,0,0.702416
+postgres,Small batches,5,0,0.695426
+postgres,Small batches,6,0,0.711842
+postgres,Small batches,7,0,0.705972
+postgres,Small batches,8,0,0.721382
+postgres,Small batches,9,0,0.760131
+postgres,Small batches,10,0,0.793961
+postgres,Small batches,11,0,0.779732
+postgres,Outer join,1,0,0.343528
+postgres,Outer join,2,0,0.352540
+postgres,Outer join,3,0,0.354747
+postgres,Outer join,4,0,0.350252
+postgres,Outer join,5,0,0.360253
+postgres,Outer join,6,0,0.658584
+postgres,Outer join,7,0,0.674519
+postgres,Outer join,8,0,0.620566
+postgres,Outer join,9,0,0.622648
+postgres,Outer join,10,0,0.589915
+postgres,Outer join,11,0,0.604193
+mysql,"Insert, then delete",1,0,3.394841
+mysql,"Insert, then delete",2,0,2.562050
+mysql,"Insert, then delete",3,0,1.774548
+mysql,"Insert, then delete",4,0,2.240687
+mysql,"Insert, then delete",5,0,2.945304
+mysql,"Insert, then delete",6,0,2.652023
+mysql,"Insert, then delete",7,0,2.760359
+mysql,"Insert, then delete",8,0,1.844008
+mysql,"Insert, then delete",9,0,1.798316
+mysql,"Insert, then delete",10,0,1.820040
+mysql,"Insert, then delete",11,0,2.755128
+mysql,Small batches,1,0,3.737588
+mysql,Small batches,2,0,5.356073
+mysql,Small batches,3,0,7.985298
+mysql,Small batches,4,0,9.234132
+mysql,Small batches,5,0,2.015054
+mysql,Small batches,6,0,2.169142
+mysql,Small batches,7,0,2.018596
+mysql,Small batches,8,0,2.038763
+mysql,Small batches,9,0,2.002679
+mysql,Small batches,10,0,2.012303
+mysql,Small batches,11,0,2.095744
+mysql,Outer join,1,0,1.390921
+mysql,Outer join,2,0,1.272188
+mysql,Outer join,3,0,1.237435
+mysql,Outer join,4,0,1.281722
+mysql,Outer join,5,0,1.743268
+mysql,Outer join,6,0,1.435126
+mysql,Outer join,7,0,1.421935
+mysql,Outer join,8,0,1.426648
+mysql,Outer join,9,0,1.361492
+mysql,Outer join,10,0,1.349874
+mysql,Outer join,11,0,1.330379
+duckdb,"Insert, then delete",1,0,0.055136
+duckdb,"Insert, then delete",2,0,0.052112
+duckdb,"Insert, then delete",3,0,0.084104
+duckdb,"Insert, then delete",4,0,0.049620
+duckdb,"Insert, then delete",5,0,0.055848
+duckdb,"Insert, then delete",6,0,0.083923
+duckdb,"Insert, then delete",7,0,0.049362
+duckdb,"Insert, then delete",8,0,0.054221
+duckdb,"Insert, then delete",9,0,0.104400
+duckdb,"Insert, then delete",10,0,0.047407
+duckdb,"Insert, then delete",11,0,0.050321
+duckdb,Small batches,1,0,0.126869
+duckdb,Small batches,2,0,0.096759
+duckdb,Small batches,3,0,0.104091
+duckdb,Small batches,4,0,0.114163
+duckdb,Small batches,5,0,0.103093
+duckdb,Small batches,6,0,0.105949
+duckdb,Small batches,7,0,0.102669
+duckdb,Small batches,8,0,0.100645
+duckdb,Small batches,9,0,0.119426
+duckdb,Small batches,10,0,0.110375
+duckdb,Small batches,11,0,0.094886
+duckdb,Outer join,1,0,0.059434
+duckdb,Outer join,2,0,0.046059
+duckdb,Outer join,3,0,0.051323
+duckdb,Outer join,4,0,0.044492
+duckdb,Outer join,5,0,0.044938
+duckdb,Outer join,6,0,0.061138
+duckdb,Outer join,7,0,0.046421
+duckdb,Outer join,8,0,0.047484
+duckdb,Outer join,9,0,0.044887
+duckdb,Outer join,10,0,0.048642
+duckdb,Outer join,11,0,0.058976

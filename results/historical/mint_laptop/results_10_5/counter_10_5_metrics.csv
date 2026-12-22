@@ -1,0 +1,217 @@
+dbms,label,iteration,metric,value
+postgres,"System counter, 1 threads",1,throughput (tx/s),1634.9
+postgres,"System counter, 1 threads",1,retries,0
+postgres,"System counter, 1 threads",1,distinct keys,10000
+postgres,"System counter, 1 threads",2,throughput (tx/s),1582.9
+postgres,"System counter, 1 threads",2,retries,0
+postgres,"System counter, 1 threads",2,distinct keys,10000
+postgres,"System counter, 1 threads",3,throughput (tx/s),775.1
+postgres,"System counter, 1 threads",3,retries,0
+postgres,"System counter, 1 threads",3,distinct keys,10000
+postgres,"System counter, 2 threads",1,throughput (tx/s),1023.2
+postgres,"System counter, 2 threads",1,retries,0
+postgres,"System counter, 2 threads",1,distinct keys,10000
+postgres,"System counter, 2 threads",2,throughput (tx/s),1932.1
+postgres,"System counter, 2 threads",2,retries,0
+postgres,"System counter, 2 threads",2,distinct keys,10000
+postgres,"System counter, 2 threads",3,throughput (tx/s),1923.5
+postgres,"System counter, 2 threads",3,retries,0
+postgres,"System counter, 2 threads",3,distinct keys,10000
+postgres,"System counter, 4 threads",1,throughput (tx/s),3777.4
+postgres,"System counter, 4 threads",1,retries,0
+postgres,"System counter, 4 threads",1,distinct keys,10000
+postgres,"System counter, 4 threads",2,throughput (tx/s),3828.2
+postgres,"System counter, 4 threads",2,retries,0
+postgres,"System counter, 4 threads",2,distinct keys,10000
+postgres,"System counter, 4 threads",3,throughput (tx/s),3788.8
+postgres,"System counter, 4 threads",3,retries,0
+postgres,"System counter, 4 threads",3,distinct keys,10000
+postgres,"System counter, 8 threads",1,throughput (tx/s),8010.5
+postgres,"System counter, 8 threads",1,retries,0
+postgres,"System counter, 8 threads",1,distinct keys,10000
+postgres,"System counter, 8 threads",2,throughput (tx/s),7987.4
+postgres,"System counter, 8 threads",2,retries,0
+postgres,"System counter, 8 threads",2,distinct keys,10000
+postgres,"System counter, 8 threads",3,throughput (tx/s),8236.7
+postgres,"System counter, 8 threads",3,retries,0
+postgres,"System counter, 8 threads",3,distinct keys,10000
+postgres,"Ad hoc counter table, 1 threads",1,throughput (tx/s),1567.2
+postgres,"Ad hoc counter table, 1 threads",1,retries,0
+postgres,"Ad hoc counter table, 1 threads",1,distinct keys,10000
+postgres,"Ad hoc counter table, 1 threads",2,throughput (tx/s),1515.8
+postgres,"Ad hoc counter table, 1 threads",2,retries,0
+postgres,"Ad hoc counter table, 1 threads",2,distinct keys,10000
+postgres,"Ad hoc counter table, 1 threads",3,throughput (tx/s),1560.2
+postgres,"Ad hoc counter table, 1 threads",3,retries,0
+postgres,"Ad hoc counter table, 1 threads",3,distinct keys,10000
+postgres,"Ad hoc counter table, 2 threads",1,throughput (tx/s),1560.9
+postgres,"Ad hoc counter table, 2 threads",1,retries,0
+postgres,"Ad hoc counter table, 2 threads",1,distinct keys,10000
+postgres,"Ad hoc counter table, 2 threads",2,throughput (tx/s),1554.0
+postgres,"Ad hoc counter table, 2 threads",2,retries,0
+postgres,"Ad hoc counter table, 2 threads",2,distinct keys,10000
+postgres,"Ad hoc counter table, 2 threads",3,throughput (tx/s),1507.7
+postgres,"Ad hoc counter table, 2 threads",3,retries,0
+postgres,"Ad hoc counter table, 2 threads",3,distinct keys,10000
+postgres,"Ad hoc counter table, 4 threads",1,throughput (tx/s),1480.8
+postgres,"Ad hoc counter table, 4 threads",1,retries,0
+postgres,"Ad hoc counter table, 4 threads",1,distinct keys,10000
+postgres,"Ad hoc counter table, 4 threads",2,throughput (tx/s),1494.7
+postgres,"Ad hoc counter table, 4 threads",2,retries,0
+postgres,"Ad hoc counter table, 4 threads",2,distinct keys,10000
+postgres,"Ad hoc counter table, 4 threads",3,throughput (tx/s),1473.9
+postgres,"Ad hoc counter table, 4 threads",3,retries,0
+postgres,"Ad hoc counter table, 4 threads",3,distinct keys,10000
+postgres,"Ad hoc counter table, 8 threads",1,throughput (tx/s),1470.2
+postgres,"Ad hoc counter table, 8 threads",1,retries,0
+postgres,"Ad hoc counter table, 8 threads",1,distinct keys,10000
+postgres,"Ad hoc counter table, 8 threads",2,throughput (tx/s),1462.5
+postgres,"Ad hoc counter table, 8 threads",2,retries,0
+postgres,"Ad hoc counter table, 8 threads",2,distinct keys,10000
+postgres,"Ad hoc counter table, 8 threads",3,throughput (tx/s),1472.4
+postgres,"Ad hoc counter table, 8 threads",3,retries,0
+postgres,"Ad hoc counter table, 8 threads",3,distinct keys,10000
+mysql,"System counter, 1 threads",1,throughput (tx/s),541.8
+mysql,"System counter, 1 threads",1,retries,0
+mysql,"System counter, 1 threads",1,distinct keys,10000
+mysql,"System counter, 1 threads",2,throughput (tx/s),528.3
+mysql,"System counter, 1 threads",2,retries,0
+mysql,"System counter, 1 threads",2,distinct keys,10000
+mysql,"System counter, 1 threads",3,throughput (tx/s),460.7
+mysql,"System counter, 1 threads",3,retries,0
+mysql,"System counter, 1 threads",3,distinct keys,10000
+mysql,"System counter, 2 threads",1,throughput (tx/s),268.4
+mysql,"System counter, 2 threads",1,retries,0
+mysql,"System counter, 2 threads",1,distinct keys,10000
+mysql,"System counter, 2 threads",2,throughput (tx/s),783.3
+mysql,"System counter, 2 threads",2,retries,0
+mysql,"System counter, 2 threads",2,distinct keys,10000
+mysql,"System counter, 2 threads",3,throughput (tx/s),395.1
+mysql,"System counter, 2 threads",3,retries,0
+mysql,"System counter, 2 threads",3,distinct keys,10000
+mysql,"System counter, 4 threads",1,throughput (tx/s),1251.7
+mysql,"System counter, 4 threads",1,retries,0
+mysql,"System counter, 4 threads",1,distinct keys,10000
+mysql,"System counter, 4 threads",2,throughput (tx/s),1234.1
+mysql,"System counter, 4 threads",2,retries,0
+mysql,"System counter, 4 threads",2,distinct keys,10000
+mysql,"System counter, 4 threads",3,throughput (tx/s),475.9
+mysql,"System counter, 4 threads",3,retries,0
+mysql,"System counter, 4 threads",3,distinct keys,10000
+mysql,"System counter, 8 threads",1,throughput (tx/s),2250.2
+mysql,"System counter, 8 threads",1,retries,0
+mysql,"System counter, 8 threads",1,distinct keys,10000
+mysql,"System counter, 8 threads",2,throughput (tx/s),2257.3
+mysql,"System counter, 8 threads",2,retries,0
+mysql,"System counter, 8 threads",2,distinct keys,10000
+mysql,"System counter, 8 threads",3,throughput (tx/s),2213.6
+mysql,"System counter, 8 threads",3,retries,0
+mysql,"System counter, 8 threads",3,distinct keys,10000
+mysql,"Ad hoc counter table, 1 threads",1,throughput (tx/s),213.9
+mysql,"Ad hoc counter table, 1 threads",1,retries,0
+mysql,"Ad hoc counter table, 1 threads",1,distinct keys,10000
+mysql,"Ad hoc counter table, 1 threads",2,throughput (tx/s),495.8
+mysql,"Ad hoc counter table, 1 threads",2,retries,0
+mysql,"Ad hoc counter table, 1 threads",2,distinct keys,10000
+mysql,"Ad hoc counter table, 1 threads",3,throughput (tx/s),273.1
+mysql,"Ad hoc counter table, 1 threads",3,retries,0
+mysql,"Ad hoc counter table, 1 threads",3,distinct keys,10000
+mysql,"Ad hoc counter table, 2 threads",1,throughput (tx/s),485.1
+mysql,"Ad hoc counter table, 2 threads",1,retries,0
+mysql,"Ad hoc counter table, 2 threads",1,distinct keys,10000
+mysql,"Ad hoc counter table, 2 threads",2,throughput (tx/s),282.2
+mysql,"Ad hoc counter table, 2 threads",2,retries,0
+mysql,"Ad hoc counter table, 2 threads",2,distinct keys,10000
+mysql,"Ad hoc counter table, 2 threads",3,throughput (tx/s),322.4
+mysql,"Ad hoc counter table, 2 threads",3,retries,0
+mysql,"Ad hoc counter table, 2 threads",3,distinct keys,10000
+mysql,"Ad hoc counter table, 4 threads",1,throughput (tx/s),384.2
+mysql,"Ad hoc counter table, 4 threads",1,retries,0
+mysql,"Ad hoc counter table, 4 threads",1,distinct keys,10000
+mysql,"Ad hoc counter table, 4 threads",2,throughput (tx/s),274.3
+mysql,"Ad hoc counter table, 4 threads",2,retries,0
+mysql,"Ad hoc counter table, 4 threads",2,distinct keys,10000
+mysql,"Ad hoc counter table, 4 threads",3,throughput (tx/s),476.2
+mysql,"Ad hoc counter table, 4 threads",3,retries,0
+mysql,"Ad hoc counter table, 4 threads",3,distinct keys,10000
+mysql,"Ad hoc counter table, 8 threads",1,throughput (tx/s),278.1
+mysql,"Ad hoc counter table, 8 threads",1,retries,0
+mysql,"Ad hoc counter table, 8 threads",1,distinct keys,10000
+mysql,"Ad hoc counter table, 8 threads",2,throughput (tx/s),305.1
+mysql,"Ad hoc counter table, 8 threads",2,retries,0
+mysql,"Ad hoc counter table, 8 threads",2,distinct keys,10000
+mysql,"Ad hoc counter table, 8 threads",3,throughput (tx/s),411.2
+mysql,"Ad hoc counter table, 8 threads",3,retries,0
+mysql,"Ad hoc counter table, 8 threads",3,distinct keys,10000
+duckdb,"System counter, 1 threads",1,throughput (tx/s),284.7
+duckdb,"System counter, 1 threads",1,retries,0
+duckdb,"System counter, 1 threads",1,distinct keys,10000
+duckdb,"System counter, 1 threads",2,throughput (tx/s),441.5
+duckdb,"System counter, 1 threads",2,retries,0
+duckdb,"System counter, 1 threads",2,distinct keys,10000
+duckdb,"System counter, 1 threads",3,throughput (tx/s),502.0
+duckdb,"System counter, 1 threads",3,retries,0
+duckdb,"System counter, 1 threads",3,distinct keys,10000
+duckdb,"System counter, 2 threads",1,throughput (tx/s),328.1
+duckdb,"System counter, 2 threads",1,retries,0
+duckdb,"System counter, 2 threads",1,distinct keys,10000
+duckdb,"System counter, 2 threads",2,throughput (tx/s),693.2
+duckdb,"System counter, 2 threads",2,retries,0
+duckdb,"System counter, 2 threads",2,distinct keys,10000
+duckdb,"System counter, 2 threads",3,throughput (tx/s),385.3
+duckdb,"System counter, 2 threads",3,retries,0
+duckdb,"System counter, 2 threads",3,distinct keys,10000
+duckdb,"System counter, 4 threads",1,throughput (tx/s),652.0
+duckdb,"System counter, 4 threads",1,retries,0
+duckdb,"System counter, 4 threads",1,distinct keys,10000
+duckdb,"System counter, 4 threads",2,throughput (tx/s),850.8
+duckdb,"System counter, 4 threads",2,retries,0
+duckdb,"System counter, 4 threads",2,distinct keys,10000
+duckdb,"System counter, 4 threads",3,throughput (tx/s),266.1
+duckdb,"System counter, 4 threads",3,retries,0
+duckdb,"System counter, 4 threads",3,distinct keys,10000
+duckdb,"System counter, 8 threads",1,throughput (tx/s),913.8
+duckdb,"System counter, 8 threads",1,retries,0
+duckdb,"System counter, 8 threads",1,distinct keys,10000
+duckdb,"System counter, 8 threads",2,throughput (tx/s),843.2
+duckdb,"System counter, 8 threads",2,retries,0
+duckdb,"System counter, 8 threads",2,distinct keys,10000
+duckdb,"System counter, 8 threads",3,throughput (tx/s),404.8
+duckdb,"System counter, 8 threads",3,retries,0
+duckdb,"System counter, 8 threads",3,distinct keys,10000
+duckdb,"Ad hoc counter table, 1 threads",1,throughput (tx/s),397.1
+duckdb,"Ad hoc counter table, 1 threads",1,retries,0
+duckdb,"Ad hoc counter table, 1 threads",1,distinct keys,10000
+duckdb,"Ad hoc counter table, 1 threads",2,throughput (tx/s),380.9
+duckdb,"Ad hoc counter table, 1 threads",2,retries,0
+duckdb,"Ad hoc counter table, 1 threads",2,distinct keys,10000
+duckdb,"Ad hoc counter table, 1 threads",3,throughput (tx/s),252.2
+duckdb,"Ad hoc counter table, 1 threads",3,retries,0
+duckdb,"Ad hoc counter table, 1 threads",3,distinct keys,10000
+duckdb,"Ad hoc counter table, 2 threads",1,throughput (tx/s),320.2
+duckdb,"Ad hoc counter table, 2 threads",1,retries,18672
+duckdb,"Ad hoc counter table, 2 threads",1,distinct keys,10000
+duckdb,"Ad hoc counter table, 2 threads",2,throughput (tx/s),365.0
+duckdb,"Ad hoc counter table, 2 threads",2,retries,19596
+duckdb,"Ad hoc counter table, 2 threads",2,distinct keys,10000
+duckdb,"Ad hoc counter table, 2 threads",3,throughput (tx/s),285.6
+duckdb,"Ad hoc counter table, 2 threads",3,retries,19706
+duckdb,"Ad hoc counter table, 2 threads",3,distinct keys,10000
+duckdb,"Ad hoc counter table, 4 threads",1,throughput (tx/s),264.3
+duckdb,"Ad hoc counter table, 4 threads",1,retries,52166
+duckdb,"Ad hoc counter table, 4 threads",1,distinct keys,10000
+duckdb,"Ad hoc counter table, 4 threads",2,throughput (tx/s),298.4
+duckdb,"Ad hoc counter table, 4 threads",2,retries,51049
+duckdb,"Ad hoc counter table, 4 threads",2,distinct keys,10000
+duckdb,"Ad hoc counter table, 4 threads",3,throughput (tx/s),248.8
+duckdb,"Ad hoc counter table, 4 threads",3,retries,51736
+duckdb,"Ad hoc counter table, 4 threads",3,distinct keys,10000
+duckdb,"Ad hoc counter table, 8 threads",1,throughput (tx/s),202.5
+duckdb,"Ad hoc counter table, 8 threads",1,retries,88686
+duckdb,"Ad hoc counter table, 8 threads",1,distinct keys,10000
+duckdb,"Ad hoc counter table, 8 threads",2,throughput (tx/s),209.4
+duckdb,"Ad hoc counter table, 8 threads",2,retries,88041
+duckdb,"Ad hoc counter table, 8 threads",2,distinct keys,10000
+duckdb,"Ad hoc counter table, 8 threads",3,throughput (tx/s),176.8
+duckdb,"Ad hoc counter table, 8 threads",3,retries,89150
+duckdb,"Ad hoc counter table, 8 threads",3,distinct keys,10000

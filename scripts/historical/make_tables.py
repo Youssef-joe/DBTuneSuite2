@@ -16,7 +16,7 @@ SIZES = {'10_5': '$10^5$', '10_7': '$10^7$'}
 SYS5 = [('postgres', 'PostgreSQL'), ('mysql', 'MySQL'), ('duckdb', 'DuckDB'), ('caracal_native', 'Caracal'), ('l', 'L')]
 SYS3 = SYS5[:3]
 # cells that could not run: (machine, size, system, experiment) -> mark
-MISSING = {}
+MISSING = {('mint_laptop', '10_7', 'caracal_native', 'approx'): 'mem'}  # TPC-H with the samples did not fit in Caracal's 3 GB
 
 
 def fmt(x):
@@ -78,12 +78,13 @@ def read_metrics(path):
 
 
 def merged(reader, m, e, fname, **kw):
-    """a file of results_<e>, with the systems rerun in results_<e>_fix (fixed hist.py) replacing theirs"""
+    """a file of results_<e>, with the systems rerun in results_<e>_fix* (fixed hist.py) replacing theirs"""
     main = reader(os.path.join(ROOT, m, f'results_{e}', fname), **kw)
-    fix = reader(os.path.join(ROOT, m, f'results_{e}_fix', fname), **kw)
-    redo = {k[0] for k in fix}
-    main = {k: v for k, v in main.items() if k[0] not in redo}
-    main.update(fix)
+    for d in sorted(glob.glob(os.path.join(ROOT, m, f'results_{e}_fix*'))):  # _fix, then _fixmy
+        fix = reader(os.path.join(d, fname), **kw)
+        redo = {k[0] for k in fix}
+        main = {k: v for k, v in main.items() if k[0] not in redo}
+        main.update(fix)
     return main
 
 
@@ -100,7 +101,7 @@ def times_for(m, e, exp):
 
 def table(label, title, note, header, body, ncols):
     out = ['\\begin{table}[H]', '\\centering',
-           f'\\caption{{{title}. {note} ``--\'\': does not apply or did not run.}}', f'\\label{{tab:hist-{label}}}',
+           f'\\caption{{{title}. {note} ``--\'\': does not apply or did not run; ``mem\'\': did not fit in memory.}}', f'\\label{{tab:hist-{label}}}',
            '\\footnotesize', '\\resizebox{\\textwidth}{!}{%', '\\begin{tabular}{l' + 'r' * (ncols - 1) + '}', '\\toprule',
            ' & '.join(header) + ' \\\\', '\\midrule']
     out += body

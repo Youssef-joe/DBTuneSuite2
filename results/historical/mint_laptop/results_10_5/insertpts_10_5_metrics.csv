@@ -1,0 +1,217 @@
+dbms,label,iteration,metric,value
+postgres,"Sequential key, 1 threads",1,throughput (tx/s),1638.6
+postgres,"Sequential key, 1 threads",1,retries,0
+postgres,"Sequential key, 1 threads",2,throughput (tx/s),1542.0
+postgres,"Sequential key, 1 threads",2,retries,0
+postgres,"Sequential key, 1 threads",3,throughput (tx/s),1644.4
+postgres,"Sequential key, 1 threads",3,retries,0
+postgres,"Sequential key, 2 threads",1,throughput (tx/s),1821.1
+postgres,"Sequential key, 2 threads",1,retries,0
+postgres,"Sequential key, 2 threads",2,throughput (tx/s),1820.9
+postgres,"Sequential key, 2 threads",2,retries,0
+postgres,"Sequential key, 2 threads",3,throughput (tx/s),1798.8
+postgres,"Sequential key, 2 threads",3,retries,0
+postgres,"Sequential key, 4 threads",1,throughput (tx/s),3623.4
+postgres,"Sequential key, 4 threads",1,retries,0
+postgres,"Sequential key, 4 threads",2,throughput (tx/s),3710.3
+postgres,"Sequential key, 4 threads",2,retries,0
+postgres,"Sequential key, 4 threads",3,throughput (tx/s),3632.2
+postgres,"Sequential key, 4 threads",3,retries,0
+postgres,"Sequential key, 8 threads",1,throughput (tx/s),7610.7
+postgres,"Sequential key, 8 threads",1,retries,0
+postgres,"Sequential key, 8 threads",2,throughput (tx/s),7659.5
+postgres,"Sequential key, 8 threads",2,retries,0
+postgres,"Sequential key, 8 threads",3,throughput (tx/s),7634.0
+postgres,"Sequential key, 8 threads",3,retries,0
+postgres,"Random key, 1 threads",1,throughput (tx/s),1678.3
+postgres,"Random key, 1 threads",1,retries,0
+postgres,"Random key, 1 threads",2,throughput (tx/s),1678.8
+postgres,"Random key, 1 threads",2,retries,0
+postgres,"Random key, 1 threads",3,throughput (tx/s),1636.3
+postgres,"Random key, 1 threads",3,retries,0
+postgres,"Random key, 2 threads",1,throughput (tx/s),1791.4
+postgres,"Random key, 2 threads",1,retries,0
+postgres,"Random key, 2 threads",2,throughput (tx/s),1851.0
+postgres,"Random key, 2 threads",2,retries,0
+postgres,"Random key, 2 threads",3,throughput (tx/s),1814.5
+postgres,"Random key, 2 threads",3,retries,0
+postgres,"Random key, 4 threads",1,throughput (tx/s),3601.2
+postgres,"Random key, 4 threads",1,retries,0
+postgres,"Random key, 4 threads",2,throughput (tx/s),3707.1
+postgres,"Random key, 4 threads",2,retries,0
+postgres,"Random key, 4 threads",3,throughput (tx/s),3661.1
+postgres,"Random key, 4 threads",3,retries,0
+postgres,"Random key, 8 threads",1,throughput (tx/s),7554.5
+postgres,"Random key, 8 threads",1,retries,0
+postgres,"Random key, 8 threads",2,throughput (tx/s),7567.6
+postgres,"Random key, 8 threads",2,retries,0
+postgres,"Random key, 8 threads",3,throughput (tx/s),7634.4
+postgres,"Random key, 8 threads",3,retries,0
+postgres,"Hashed key (1021 values), 1 threads",1,throughput (tx/s),1648.7
+postgres,"Hashed key (1021 values), 1 threads",1,retries,0
+postgres,"Hashed key (1021 values), 1 threads",2,throughput (tx/s),1689.3
+postgres,"Hashed key (1021 values), 1 threads",2,retries,0
+postgres,"Hashed key (1021 values), 1 threads",3,throughput (tx/s),1652.6
+postgres,"Hashed key (1021 values), 1 threads",3,retries,0
+postgres,"Hashed key (1021 values), 2 threads",1,throughput (tx/s),1790.0
+postgres,"Hashed key (1021 values), 2 threads",1,retries,0
+postgres,"Hashed key (1021 values), 2 threads",2,throughput (tx/s),1854.2
+postgres,"Hashed key (1021 values), 2 threads",2,retries,0
+postgres,"Hashed key (1021 values), 2 threads",3,throughput (tx/s),1817.5
+postgres,"Hashed key (1021 values), 2 threads",3,retries,0
+postgres,"Hashed key (1021 values), 4 threads",1,throughput (tx/s),3588.0
+postgres,"Hashed key (1021 values), 4 threads",1,retries,0
+postgres,"Hashed key (1021 values), 4 threads",2,throughput (tx/s),3612.6
+postgres,"Hashed key (1021 values), 4 threads",2,retries,0
+postgres,"Hashed key (1021 values), 4 threads",3,throughput (tx/s),3594.7
+postgres,"Hashed key (1021 values), 4 threads",3,retries,0
+postgres,"Hashed key (1021 values), 8 threads",1,throughput (tx/s),7434.6
+postgres,"Hashed key (1021 values), 8 threads",1,retries,0
+postgres,"Hashed key (1021 values), 8 threads",2,throughput (tx/s),7882.6
+postgres,"Hashed key (1021 values), 8 threads",2,retries,0
+postgres,"Hashed key (1021 values), 8 threads",3,throughput (tx/s),7802.3
+postgres,"Hashed key (1021 values), 8 threads",3,retries,0
+mysql,"Sequential key, 1 threads",1,throughput (tx/s),510.8
+mysql,"Sequential key, 1 threads",1,retries,0
+mysql,"Sequential key, 1 threads",2,throughput (tx/s),293.6
+mysql,"Sequential key, 1 threads",2,retries,0
+mysql,"Sequential key, 1 threads",3,throughput (tx/s),297.0
+mysql,"Sequential key, 1 threads",3,retries,0
+mysql,"Sequential key, 2 threads",1,throughput (tx/s),748.8
+mysql,"Sequential key, 2 threads",1,retries,0
+mysql,"Sequential key, 2 threads",2,throughput (tx/s),766.3
+mysql,"Sequential key, 2 threads",2,retries,0
+mysql,"Sequential key, 2 threads",3,throughput (tx/s),397.3
+mysql,"Sequential key, 2 threads",3,retries,0
+mysql,"Sequential key, 4 threads",1,throughput (tx/s),1250.7
+mysql,"Sequential key, 4 threads",1,retries,0
+mysql,"Sequential key, 4 threads",2,throughput (tx/s),668.0
+mysql,"Sequential key, 4 threads",2,retries,0
+mysql,"Sequential key, 4 threads",3,throughput (tx/s),743.0
+mysql,"Sequential key, 4 threads",3,retries,0
+mysql,"Sequential key, 8 threads",1,throughput (tx/s),2234.3
+mysql,"Sequential key, 8 threads",1,retries,0
+mysql,"Sequential key, 8 threads",2,throughput (tx/s),2131.8
+mysql,"Sequential key, 8 threads",2,retries,0
+mysql,"Sequential key, 8 threads",3,throughput (tx/s),2175.8
+mysql,"Sequential key, 8 threads",3,retries,0
+mysql,"Random key, 1 threads",1,throughput (tx/s),307.0
+mysql,"Random key, 1 threads",1,retries,0
+mysql,"Random key, 1 threads",2,throughput (tx/s),216.9
+mysql,"Random key, 1 threads",2,retries,0
+mysql,"Random key, 1 threads",3,throughput (tx/s),487.6
+mysql,"Random key, 1 threads",3,retries,0
+mysql,"Random key, 2 threads",1,throughput (tx/s),385.3
+mysql,"Random key, 2 threads",1,retries,0
+mysql,"Random key, 2 threads",2,throughput (tx/s),800.5
+mysql,"Random key, 2 threads",2,retries,0
+mysql,"Random key, 2 threads",3,throughput (tx/s),463.5
+mysql,"Random key, 2 threads",3,retries,0
+mysql,"Random key, 4 threads",1,throughput (tx/s),850.2
+mysql,"Random key, 4 threads",1,retries,0
+mysql,"Random key, 4 threads",2,throughput (tx/s),1263.5
+mysql,"Random key, 4 threads",2,retries,0
+mysql,"Random key, 4 threads",3,throughput (tx/s),1249.7
+mysql,"Random key, 4 threads",3,retries,0
+mysql,"Random key, 8 threads",1,throughput (tx/s),551.3
+mysql,"Random key, 8 threads",1,retries,0
+mysql,"Random key, 8 threads",2,throughput (tx/s),2298.5
+mysql,"Random key, 8 threads",2,retries,0
+mysql,"Random key, 8 threads",3,throughput (tx/s),2209.8
+mysql,"Random key, 8 threads",3,retries,0
+mysql,"Hashed key (1021 values), 1 threads",1,throughput (tx/s),284.0
+mysql,"Hashed key (1021 values), 1 threads",1,retries,0
+mysql,"Hashed key (1021 values), 1 threads",2,throughput (tx/s),463.9
+mysql,"Hashed key (1021 values), 1 threads",2,retries,0
+mysql,"Hashed key (1021 values), 1 threads",3,throughput (tx/s),313.6
+mysql,"Hashed key (1021 values), 1 threads",3,retries,0
+mysql,"Hashed key (1021 values), 2 threads",1,throughput (tx/s),420.6
+mysql,"Hashed key (1021 values), 2 threads",1,retries,0
+mysql,"Hashed key (1021 values), 2 threads",2,throughput (tx/s),681.2
+mysql,"Hashed key (1021 values), 2 threads",2,retries,0
+mysql,"Hashed key (1021 values), 2 threads",3,throughput (tx/s),381.1
+mysql,"Hashed key (1021 values), 2 threads",3,retries,0
+mysql,"Hashed key (1021 values), 4 threads",1,throughput (tx/s),1332.7
+mysql,"Hashed key (1021 values), 4 threads",1,retries,0
+mysql,"Hashed key (1021 values), 4 threads",2,throughput (tx/s),1264.6
+mysql,"Hashed key (1021 values), 4 threads",2,retries,0
+mysql,"Hashed key (1021 values), 4 threads",3,throughput (tx/s),566.0
+mysql,"Hashed key (1021 values), 4 threads",3,retries,0
+mysql,"Hashed key (1021 values), 8 threads",1,throughput (tx/s),1226.2
+mysql,"Hashed key (1021 values), 8 threads",1,retries,0
+mysql,"Hashed key (1021 values), 8 threads",2,throughput (tx/s),2253.6
+mysql,"Hashed key (1021 values), 8 threads",2,retries,0
+mysql,"Hashed key (1021 values), 8 threads",3,throughput (tx/s),2179.0
+mysql,"Hashed key (1021 values), 8 threads",3,retries,0
+duckdb,"Sequential key, 1 threads",1,throughput (tx/s),340.3
+duckdb,"Sequential key, 1 threads",1,retries,0
+duckdb,"Sequential key, 1 threads",2,throughput (tx/s),331.9
+duckdb,"Sequential key, 1 threads",2,retries,0
+duckdb,"Sequential key, 1 threads",3,throughput (tx/s),471.0
+duckdb,"Sequential key, 1 threads",3,retries,0
+duckdb,"Sequential key, 2 threads",1,throughput (tx/s),309.4
+duckdb,"Sequential key, 2 threads",1,retries,0
+duckdb,"Sequential key, 2 threads",2,throughput (tx/s),673.9
+duckdb,"Sequential key, 2 threads",2,retries,0
+duckdb,"Sequential key, 2 threads",3,throughput (tx/s),614.6
+duckdb,"Sequential key, 2 threads",3,retries,0
+duckdb,"Sequential key, 4 threads",1,throughput (tx/s),388.2
+duckdb,"Sequential key, 4 threads",1,retries,0
+duckdb,"Sequential key, 4 threads",2,throughput (tx/s),869.5
+duckdb,"Sequential key, 4 threads",2,retries,0
+duckdb,"Sequential key, 4 threads",3,throughput (tx/s),546.2
+duckdb,"Sequential key, 4 threads",3,retries,0
+duckdb,"Sequential key, 8 threads",1,throughput (tx/s),538.1
+duckdb,"Sequential key, 8 threads",1,retries,0
+duckdb,"Sequential key, 8 threads",2,throughput (tx/s),840.1
+duckdb,"Sequential key, 8 threads",2,retries,0
+duckdb,"Sequential key, 8 threads",3,throughput (tx/s),267.5
+duckdb,"Sequential key, 8 threads",3,retries,0
+duckdb,"Random key, 1 threads",1,throughput (tx/s),491.8
+duckdb,"Random key, 1 threads",1,retries,0
+duckdb,"Random key, 1 threads",2,throughput (tx/s),454.4
+duckdb,"Random key, 1 threads",2,retries,0
+duckdb,"Random key, 1 threads",3,throughput (tx/s),285.3
+duckdb,"Random key, 1 threads",3,retries,0
+duckdb,"Random key, 2 threads",1,throughput (tx/s),529.2
+duckdb,"Random key, 2 threads",1,retries,0
+duckdb,"Random key, 2 threads",2,throughput (tx/s),630.5
+duckdb,"Random key, 2 threads",2,retries,0
+duckdb,"Random key, 2 threads",3,throughput (tx/s),367.5
+duckdb,"Random key, 2 threads",3,retries,0
+duckdb,"Random key, 4 threads",1,throughput (tx/s),637.8
+duckdb,"Random key, 4 threads",1,retries,0
+duckdb,"Random key, 4 threads",2,throughput (tx/s),837.8
+duckdb,"Random key, 4 threads",2,retries,0
+duckdb,"Random key, 4 threads",3,throughput (tx/s),485.0
+duckdb,"Random key, 4 threads",3,retries,0
+duckdb,"Random key, 8 threads",1,throughput (tx/s),617.6
+duckdb,"Random key, 8 threads",1,retries,0
+duckdb,"Random key, 8 threads",2,throughput (tx/s),826.1
+duckdb,"Random key, 8 threads",2,retries,0
+duckdb,"Random key, 8 threads",3,throughput (tx/s),500.3
+duckdb,"Random key, 8 threads",3,retries,0
+duckdb,"Hashed key (1021 values), 1 threads",1,throughput (tx/s),356.7
+duckdb,"Hashed key (1021 values), 1 threads",1,retries,0
+duckdb,"Hashed key (1021 values), 1 threads",2,throughput (tx/s),452.7
+duckdb,"Hashed key (1021 values), 1 threads",2,retries,0
+duckdb,"Hashed key (1021 values), 1 threads",3,throughput (tx/s),306.7
+duckdb,"Hashed key (1021 values), 1 threads",3,retries,0
+duckdb,"Hashed key (1021 values), 2 threads",1,throughput (tx/s),443.6
+duckdb,"Hashed key (1021 values), 2 threads",1,retries,0
+duckdb,"Hashed key (1021 values), 2 threads",2,throughput (tx/s),649.5
+duckdb,"Hashed key (1021 values), 2 threads",2,retries,0
+duckdb,"Hashed key (1021 values), 2 threads",3,throughput (tx/s),428.1
+duckdb,"Hashed key (1021 values), 2 threads",3,retries,0
+duckdb,"Hashed key (1021 values), 4 threads",1,throughput (tx/s),527.3
+duckdb,"Hashed key (1021 values), 4 threads",1,retries,0
+duckdb,"Hashed key (1021 values), 4 threads",2,throughput (tx/s),832.3
+duckdb,"Hashed key (1021 values), 4 threads",2,retries,0
+duckdb,"Hashed key (1021 values), 4 threads",3,throughput (tx/s),424.2
+duckdb,"Hashed key (1021 values), 4 threads",3,retries,0
+duckdb,"Hashed key (1021 values), 8 threads",1,throughput (tx/s),729.0
+duckdb,"Hashed key (1021 values), 8 threads",1,retries,0
+duckdb,"Hashed key (1021 values), 8 threads",2,throughput (tx/s),823.6
+duckdb,"Hashed key (1021 values), 8 threads",2,retries,0
+duckdb,"Hashed key (1021 values), 8 threads",3,throughput (tx/s),386.9
+duckdb,"Hashed key (1021 values), 8 threads",3,retries,0

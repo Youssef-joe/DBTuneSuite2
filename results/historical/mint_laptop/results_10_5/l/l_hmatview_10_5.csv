@@ -1,0 +1,56 @@
+dbms,label,iteration,execution_time,response_time
+l,Query on the join,1,0.000000,0.000371
+l,Query on the join,2,0.000000,0.000257
+l,Query on the join,3,0.000000,0.000239
+l,Query on the join,4,0.000000,0.000248
+l,Query on the join,5,0.000000,0.000258
+l,Query on the join,6,0.000000,0.000282
+l,Query on the join,7,0.000000,0.000257
+l,Query on the join,8,0.000000,0.000230
+l,Query on the join,9,0.000000,0.000238
+l,Query on the join,10,0.000000,0.000234
+l,Query on the join,11,0.000000,0.000235
+l,Query on the materialized view,1,0.000000,0.000036
+l,Query on the materialized view,2,0.000000,0.000022
+l,Query on the materialized view,3,0.000000,0.000021
+l,Query on the materialized view,4,0.000000,0.000021
+l,Query on the materialized view,5,0.000000,0.000022
+l,Query on the materialized view,6,0.000000,0.000033
+l,Query on the materialized view,7,0.000000,0.000020
+l,Query on the materialized view,8,0.000000,0.000020
+l,Query on the materialized view,9,0.000000,0.000022
+l,Query on the materialized view,10,0.000000,0.000020
+l,Query on the materialized view,11,0.000000,0.000020
+l,Rebuild the materialized view,1,0.000000,0.000275
+l,Rebuild the materialized view,2,0.000000,0.000236
+l,Rebuild the materialized view,3,0.000000,0.000282
+l,Rebuild the materialized view,4,0.000000,0.000234
+l,Rebuild the materialized view,5,0.000000,0.000241
+l,Rebuild the materialized view,6,0.000000,0.000233
+l,Rebuild the materialized view,7,0.000000,0.000239
+l,Rebuild the materialized view,8,0.000000,0.000232
+l,Rebuild the materialized view,9,0.000000,0.000232
+l,Rebuild the materialized view,10,0.000000,0.000224
+l,Rebuild the materialized view,11,0.000000,0.000228
+l,1000 inserts without maintenance,1,0.000000,0.019234
+l,1000 inserts without maintenance,2,0.000000,0.019081
+l,1000 inserts without maintenance,3,0.000000,0.018758
+l,1000 inserts without maintenance,4,0.000000,0.018252
+l,1000 inserts without maintenance,5,0.000000,0.018844
+l,1000 inserts without maintenance,6,0.000000,0.018519
+l,1000 inserts without maintenance,7,0.000000,0.018497
+l,1000 inserts without maintenance,8,0.000000,0.018225
+l,1000 inserts without maintenance,9,0.000000,0.018306
+l,1000 inserts without maintenance,10,0.000000,0.018376
+l,1000 inserts without maintenance,11,0.000000,0.018555
+l,1000 inserts with incremental maintenance,1,0.000000,0.025179
+l,1000 inserts with incremental maintenance,2,0.000000,0.025650
+l,1000 inserts with incremental maintenance,3,0.000000,0.023671
+l,1000 inserts with incremental maintenance,4,0.000000,0.023664
+l,1000 inserts with incremental maintenance,5,0.000000,0.023711
+l,1000 inserts with incremental maintenance,6,0.000000,0.024284
+l,1000 inserts with incremental maintenance,7,0.000000,0.023766
+l,1000 inserts with incremental maintenance,8,0.000000,0.023758
+l,1000 inserts with incremental maintenance,9,0.000000,0.023932
+l,1000 inserts with incremental maintenance,10,0.000000,0.023796
+l,1000 inserts with incremental maintenance,11,0.000000,0.023743

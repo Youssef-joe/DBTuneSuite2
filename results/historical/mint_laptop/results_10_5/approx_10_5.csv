@@ -1,0 +1,199 @@
+dbms,label,iteration,execution_time,response_time
+postgres,"Q1, full data",1,0,0.046713
+postgres,"Q1, full data",2,0,0.047951
+postgres,"Q1, full data",3,0,0.047470
+postgres,"Q1, full data",4,0,0.047732
+postgres,"Q1, full data",5,0,0.048132
+postgres,"Q1, full data",6,0,0.047721
+postgres,"Q1, full data",7,0,0.047705
+postgres,"Q1, full data",8,0,0.048134
+postgres,"Q1, full data",9,0,0.049070
+postgres,"Q1, full data",10,0,0.048192
+postgres,"Q1, full data",11,0,0.048097
+postgres,"Q1, 10% sample",1,0,0.009397
+postgres,"Q1, 10% sample",2,0,0.008729
+postgres,"Q1, 10% sample",3,0,0.008620
+postgres,"Q1, 10% sample",4,0,0.008347
+postgres,"Q1, 10% sample",5,0,0.008655
+postgres,"Q1, 10% sample",6,0,0.008348
+postgres,"Q1, 10% sample",7,0,0.008612
+postgres,"Q1, 10% sample",8,0,0.008572
+postgres,"Q1, 10% sample",9,0,0.008756
+postgres,"Q1, 10% sample",10,0,0.008426
+postgres,"Q1, 10% sample",11,0,0.008684
+postgres,"Q1, 1% sample",1,0,0.001182
+postgres,"Q1, 1% sample",2,0,0.001005
+postgres,"Q1, 1% sample",3,0,0.000997
+postgres,"Q1, 1% sample",4,0,0.000995
+postgres,"Q1, 1% sample",5,0,0.000992
+postgres,"Q1, 1% sample",6,0,0.001047
+postgres,"Q1, 1% sample",7,0,0.001002
+postgres,"Q1, 1% sample",8,0,0.001083
+postgres,"Q1, 1% sample",9,0,0.000998
+postgres,"Q1, 1% sample",10,0,0.001052
+postgres,"Q1, 1% sample",11,0,0.001065
+postgres,"6-way join, full data",1,0,0.010133
+postgres,"6-way join, full data",2,0,0.009961
+postgres,"6-way join, full data",3,0,0.009850
+postgres,"6-way join, full data",4,0,0.009835
+postgres,"6-way join, full data",5,0,0.010097
+postgres,"6-way join, full data",6,0,0.009795
+postgres,"6-way join, full data",7,0,0.010624
+postgres,"6-way join, full data",8,0,0.010507
+postgres,"6-way join, full data",9,0,0.010069
+postgres,"6-way join, full data",10,0,0.009802
+postgres,"6-way join, full data",11,0,0.010215
+postgres,"6-way join, 10% sample",1,0,0.001871
+postgres,"6-way join, 10% sample",2,0,0.001687
+postgres,"6-way join, 10% sample",3,0,0.001641
+postgres,"6-way join, 10% sample",4,0,0.001567
+postgres,"6-way join, 10% sample",5,0,0.001550
+postgres,"6-way join, 10% sample",6,0,0.001566
+postgres,"6-way join, 10% sample",7,0,0.001565
+postgres,"6-way join, 10% sample",8,0,0.001557
+postgres,"6-way join, 10% sample",9,0,0.001541
+postgres,"6-way join, 10% sample",10,0,0.001542
+postgres,"6-way join, 10% sample",11,0,0.001552
+postgres,"6-way join, 1% sample",1,0,0.000967
+postgres,"6-way join, 1% sample",2,0,0.000751
+postgres,"6-way join, 1% sample",3,0,0.000721
+postgres,"6-way join, 1% sample",4,0,0.000711
+postgres,"6-way join, 1% sample",5,0,0.000713
+postgres,"6-way join, 1% sample",6,0,0.000736
+postgres,"6-way join, 1% sample",7,0,0.000721
+postgres,"6-way join, 1% sample",8,0,0.000735
+postgres,"6-way join, 1% sample",9,0,0.000733
+postgres,"6-way join, 1% sample",10,0,0.000700
+postgres,"6-way join, 1% sample",11,0,0.000715
+mysql,"Q1, full data",1,0,0.173517
+mysql,"Q1, full data",2,0,0.171958
+mysql,"Q1, full data",3,0,0.174398
+mysql,"Q1, full data",4,0,0.173545
+mysql,"Q1, full data",5,0,0.174974
+mysql,"Q1, full data",6,0,0.175572
+mysql,"Q1, full data",7,0,0.174641
+mysql,"Q1, full data",8,0,0.174468
+mysql,"Q1, full data",9,0,0.174220
+mysql,"Q1, full data",10,0,0.174689
+mysql,"Q1, full data",11,0,0.175763
+mysql,"Q1, 10% sample",1,0,0.018705
+mysql,"Q1, 10% sample",2,0,0.018704
+mysql,"Q1, 10% sample",3,0,0.018194
+mysql,"Q1, 10% sample",4,0,0.018105
+mysql,"Q1, 10% sample",5,0,0.018105
+mysql,"Q1, 10% sample",6,0,0.018020
+mysql,"Q1, 10% sample",7,0,0.018062
+mysql,"Q1, 10% sample",8,0,0.017781
+mysql,"Q1, 10% sample",9,0,0.017870
+mysql,"Q1, 10% sample",10,0,0.017961
+mysql,"Q1, 10% sample",11,0,0.017736
+mysql,"Q1, 1% sample",1,0,0.002249
+mysql,"Q1, 1% sample",2,0,0.002124
+mysql,"Q1, 1% sample",3,0,0.002043
+mysql,"Q1, 1% sample",4,0,0.002032
+mysql,"Q1, 1% sample",5,0,0.001925
+mysql,"Q1, 1% sample",6,0,0.001978
+mysql,"Q1, 1% sample",7,0,0.002001
+mysql,"Q1, 1% sample",8,0,0.001920
+mysql,"Q1, 1% sample",9,0,0.002030
+mysql,"Q1, 1% sample",10,0,0.001903
+mysql,"Q1, 1% sample",11,0,0.001958
+mysql,"6-way join, full data",1,0,0.322805
+mysql,"6-way join, full data",2,0,0.320723
+mysql,"6-way join, full data",3,0,0.322417
+mysql,"6-way join, full data",4,0,0.321510
+mysql,"6-way join, full data",5,0,0.323225
+mysql,"6-way join, full data",6,0,0.322990
+mysql,"6-way join, full data",7,0,0.322963
+mysql,"6-way join, full data",8,0,0.322472
+mysql,"6-way join, full data",9,0,0.323223
+mysql,"6-way join, full data",10,0,0.322904
+mysql,"6-way join, full data",11,0,0.293714
+mysql,"6-way join, 10% sample",1,0,0.022595
+mysql,"6-way join, 10% sample",2,0,0.023031
+mysql,"6-way join, 10% sample",3,0,0.022820
+mysql,"6-way join, 10% sample",4,0,0.022536
+mysql,"6-way join, 10% sample",5,0,0.023324
+mysql,"6-way join, 10% sample",6,0,0.022645
+mysql,"6-way join, 10% sample",7,0,0.022581
+mysql,"6-way join, 10% sample",8,0,0.022896
+mysql,"6-way join, 10% sample",9,0,0.022795
+mysql,"6-way join, 10% sample",10,0,0.023020
+mysql,"6-way join, 10% sample",11,0,0.022964
+mysql,"6-way join, 1% sample",1,0,0.001494
+mysql,"6-way join, 1% sample",2,0,0.001048
+mysql,"6-way join, 1% sample",3,0,0.000853
+mysql,"6-way join, 1% sample",4,0,0.000835
+mysql,"6-way join, 1% sample",5,0,0.000830
+mysql,"6-way join, 1% sample",6,0,0.000809
+mysql,"6-way join, 1% sample",7,0,0.000822
+mysql,"6-way join, 1% sample",8,0,0.000816
+mysql,"6-way join, 1% sample",9,0,0.000965
+mysql,"6-way join, 1% sample",10,0,0.000812
+mysql,"6-way join, 1% sample",11,0,0.000817
+duckdb,"Q1, full data",1,0,0.007713
+duckdb,"Q1, full data",2,0,0.004065
+duckdb,"Q1, full data",3,0,0.003573
+duckdb,"Q1, full data",4,0,0.003663
+duckdb,"Q1, full data",5,0,0.003507
+duckdb,"Q1, full data",6,0,0.003767
+duckdb,"Q1, full data",7,0,0.003886
+duckdb,"Q1, full data",8,0,0.003890
+duckdb,"Q1, full data",9,0,0.003845
+duckdb,"Q1, full data",10,0,0.004035
+duckdb,"Q1, full data",11,0,0.003962
+duckdb,"Q1, 10% sample",1,0,0.002725
+duckdb,"Q1, 10% sample",2,0,0.002485
+duckdb,"Q1, 10% sample",3,0,0.002393
+duckdb,"Q1, 10% sample",4,0,0.002470
+duckdb,"Q1, 10% sample",5,0,0.002200
+duckdb,"Q1, 10% sample",6,0,0.002339
+duckdb,"Q1, 10% sample",7,0,0.002194
+duckdb,"Q1, 10% sample",8,0,0.002145
+duckdb,"Q1, 10% sample",9,0,0.002356
+duckdb,"Q1, 10% sample",10,0,0.002623
+duckdb,"Q1, 10% sample",11,0,0.002458
+duckdb,"Q1, 1% sample",1,0,0.002178
+duckdb,"Q1, 1% sample",2,0,0.002082
+duckdb,"Q1, 1% sample",3,0,0.002042
+duckdb,"Q1, 1% sample",4,0,0.002053
+duckdb,"Q1, 1% sample",5,0,0.002190
+duckdb,"Q1, 1% sample",6,0,0.002074
+duckdb,"Q1, 1% sample",7,0,0.001982
+duckdb,"Q1, 1% sample",8,0,0.002005
+duckdb,"Q1, 1% sample",9,0,0.002397
+duckdb,"Q1, 1% sample",10,0,0.002291
+duckdb,"Q1, 1% sample",11,0,0.002024
+duckdb,"6-way join, full data",1,0,0.011147
+duckdb,"6-way join, full data",2,0,0.004959
+duckdb,"6-way join, full data",3,0,0.005204
+duckdb,"6-way join, full data",4,0,0.004792
+duckdb,"6-way join, full data",5,0,0.004503
+duckdb,"6-way join, full data",6,0,0.005140
+duckdb,"6-way join, full data",7,0,0.004543
+duckdb,"6-way join, full data",8,0,0.005177
+duckdb,"6-way join, full data",9,0,0.004654
+duckdb,"6-way join, full data",10,0,0.004770
+duckdb,"6-way join, full data",11,0,0.004686
+duckdb,"6-way join, 10% sample",1,0,0.004730
+duckdb,"6-way join, 10% sample",2,0,0.004411
+duckdb,"6-way join, 10% sample",3,0,0.004039
+duckdb,"6-way join, 10% sample",4,0,0.004162
+duckdb,"6-way join, 10% sample",5,0,0.004285
+duckdb,"6-way join, 10% sample",6,0,0.004123
+duckdb,"6-way join, 10% sample",7,0,0.003944
+duckdb,"6-way join, 10% sample",8,0,0.004005
+duckdb,"6-way join, 10% sample",9,0,0.003939
+duckdb,"6-way join, 10% sample",10,0,0.004549
+duckdb,"6-way join, 10% sample",11,0,0.004255
+duckdb,"6-way join, 1% sample",1,0,0.003945
+duckdb,"6-way join, 1% sample",2,0,0.003630
+duckdb,"6-way join, 1% sample",3,0,0.003695
+duckdb,"6-way join, 1% sample",4,0,0.004108
+duckdb,"6-way join, 1% sample",5,0,0.003806
+duckdb,"6-way join, 1% sample",6,0,0.003614
+duckdb,"6-way join, 1% sample",7,0,0.003664
+duckdb,"6-way join, 1% sample",8,0,0.003747
+duckdb,"6-way join, 1% sample",9,0,0.003988
+duckdb,"6-way join, 1% sample",10,0,0.003692
+duckdb,"6-way join, 1% sample",11,0,0.003750
