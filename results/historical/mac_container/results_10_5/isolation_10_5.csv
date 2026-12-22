@@ -1,0 +1,27 @@
+dbms,label,iteration,execution_time,response_time
+postgres,"Read Committed, 1 swap threads",1,0,10.006677
+postgres,"Read Committed, 1 swap threads",2,0,10.002907
+postgres,"Read Committed, 1 swap threads",3,0,10.009523
+postgres,"Read Committed, 2 swap threads",1,0,10.003035
+postgres,"Read Committed, 2 swap threads",2,0,10.008730
+postgres,"Read Committed, 2 swap threads",3,0,10.008213
+postgres,"Read Committed, 4 swap threads",1,0,10.009926
+mysql,"Read Committed, 1 swap threads",1,0,10.015416
+mysql,"Read Committed, 1 swap threads",2,0,10.006900
+mysql,"Read Committed, 1 swap threads",3,0,10.006997
+mysql,"Read Committed, 2 swap threads",1,0,10.006113
+mysql,"Read Committed, 2 swap threads",2,0,10.008287
+mysql,"Read Committed, 2 swap threads",3,0,10.008980
+mysql,"Read Committed, 4 swap threads",1,0,10.006109
+duckdb,"Snapshot, 1 swap threads",1,0,10.013441
+duckdb,"Snapshot, 1 swap threads",2,0,10.003326
+duckdb,"Snapshot, 1 swap threads",3,0,10.001604
+duckdb,"Snapshot, 2 swap threads",1,0,10.002899
+duckdb,"Snapshot, 2 swap threads",2,0,10.011341
+duckdb,"Snapshot, 2 swap threads",3,0,10.002675
+duckdb,"Snapshot, 4 swap threads",1,0,10.008385
+duckdb,"Snapshot, 4 swap threads",2,0,10.006254
+duckdb,"Snapshot, 4 swap threads",3,0,10.009146
+duckdb,"Snapshot, 8 swap threads",1,0,10.022422
+duckdb,"Snapshot, 8 swap threads",2,0,10.014085
+duckdb,"Snapshot, 8 swap threads",3,0,10.022542

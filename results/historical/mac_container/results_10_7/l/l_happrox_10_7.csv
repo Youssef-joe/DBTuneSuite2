@@ -1,0 +1,67 @@
+dbms,label,iteration,execution_time,response_time
+l,Q1 full data,1,0.114000,0.118726
+l,Q1 full data,2,0.120000,0.118029
+l,Q1 full data,3,0.127000,0.120861
+l,Q1 full data,4,0.116000,0.135031
+l,Q1 full data,5,0.128000,0.137517
+l,Q1 full data,6,0.118000,0.116274
+l,Q1 full data,7,0.113000,0.123936
+l,Q1 full data,8,0.119000,0.117477
+l,Q1 full data,9,0.113000,0.115254
+l,Q1 full data,10,0.117000,0.114328
+l,Q1 full data,11,0.115000,0.118155
+l,Q1 10pct sample,1,0.010000,0.011626
+l,Q1 10pct sample,2,0.010000,0.010409
+l,Q1 10pct sample,3,0.009000,0.010538
+l,Q1 10pct sample,4,0.011000,0.011068
+l,Q1 10pct sample,5,0.010000,0.010205
+l,Q1 10pct sample,6,0.010000,0.010531
+l,Q1 10pct sample,7,0.010000,0.010477
+l,Q1 10pct sample,8,0.009000,0.010133
+l,Q1 10pct sample,9,0.010000,0.010725
+l,Q1 10pct sample,10,0.009000,0.010082
+l,Q1 10pct sample,11,0.010000,0.009832
+l,Q1 1pct sample,1,0.001000,0.001324
+l,Q1 1pct sample,2,0.000000,0.001218
+l,Q1 1pct sample,3,0.001000,0.001310
+l,Q1 1pct sample,4,0.001000,0.001179
+l,Q1 1pct sample,5,0.001000,0.001247
+l,Q1 1pct sample,6,0.001000,0.001199
+l,Q1 1pct sample,7,0.001000,0.001204
+l,Q1 1pct sample,8,0.001000,0.001224
+l,Q1 1pct sample,9,0.001000,0.001249
+l,Q1 1pct sample,10,0.001000,0.001401
+l,Q1 1pct sample,11,0.001000,0.001601
+l,6-way join full data,1,0.018000,0.021730
+l,6-way join full data,2,0.018000,0.019636
+l,6-way join full data,3,0.019000,0.019166
+l,6-way join full data,4,0.020000,0.020014
+l,6-way join full data,5,0.018000,0.019546
+l,6-way join full data,6,0.018000,0.021409
+l,6-way join full data,7,0.019000,0.019828
+l,6-way join full data,8,0.020000,0.019225
+l,6-way join full data,9,0.020000,0.019082
+l,6-way join full data,10,0.019000,0.019596
+l,6-way join full data,11,0.019000,0.021225
+l,6-way join 10pct sample,1,0.005000,0.005607
+l,6-way join 10pct sample,2,0.005000,0.005500
+l,6-way join 10pct sample,3,0.005000,0.005409
+l,6-way join 10pct sample,4,0.005000,0.005518
+l,6-way join 10pct sample,5,0.006000,0.007227
+l,6-way join 10pct sample,6,0.005000,0.005601
+l,6-way join 10pct sample,7,0.004000,0.005201
+l,6-way join 10pct sample,8,0.005000,0.005249
+l,6-way join 10pct sample,9,0.005000,0.005425
+l,6-way join 10pct sample,10,0.005000,0.005438
+l,6-way join 10pct sample,11,0.004000,0.005445
+l,6-way join 1pct sample,1,0.002000,0.002527
+l,6-way join 1pct sample,2,0.001000,0.002296
+l,6-way join 1pct sample,3,0.002000,0.002165
+l,6-way join 1pct sample,4,0.002000,0.002089
+l,6-way join 1pct sample,5,0.002000,0.002707
+l,6-way join 1pct sample,6,0.002000,0.002313
+l,6-way join 1pct sample,7,0.001000,0.002297
+l,6-way join 1pct sample,8,0.001000,0.002157
+l,6-way join 1pct sample,9,0.002000,0.002109
+l,6-way join 1pct sample,10,0.001000,0.002084
+l,6-way join 1pct sample,11,0.001000,0.002025

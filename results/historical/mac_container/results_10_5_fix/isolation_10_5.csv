@@ -1,0 +1,85 @@
+dbms,label,iteration,execution_time,response_time
+postgres,"Read Committed, 1 swap threads",1,0,10.002257
+postgres,"Read Committed, 1 swap threads",2,0,10.002772
+postgres,"Read Committed, 1 swap threads",3,0,10.008320
+postgres,"Read Committed, 2 swap threads",1,0,10.007510
+postgres,"Read Committed, 2 swap threads",2,0,10.005076
+postgres,"Read Committed, 2 swap threads",3,0,10.005104
+postgres,"Read Committed, 4 swap threads",1,0,10.006744
+postgres,"Read Committed, 4 swap threads",2,0,10.008757
+postgres,"Read Committed, 4 swap threads",3,0,10.009457
+postgres,"Read Committed, 8 swap threads",1,0,10.006009
+postgres,"Read Committed, 8 swap threads",2,0,10.004011
+postgres,"Read Committed, 8 swap threads",3,0,10.006214
+postgres,"Repeatable Read, 1 swap threads",1,0,10.010927
+postgres,"Repeatable Read, 1 swap threads",2,0,10.009501
+postgres,"Repeatable Read, 1 swap threads",3,0,10.010312
+postgres,"Repeatable Read, 2 swap threads",1,0,10.001157
+postgres,"Repeatable Read, 2 swap threads",2,0,10.004020
+postgres,"Repeatable Read, 2 swap threads",3,0,10.003824
+postgres,"Repeatable Read, 4 swap threads",1,0,10.004694
+postgres,"Repeatable Read, 4 swap threads",2,0,10.005377
+postgres,"Repeatable Read, 4 swap threads",3,0,10.003314
+postgres,"Repeatable Read, 8 swap threads",1,0,10.006481
+postgres,"Repeatable Read, 8 swap threads",2,0,10.015184
+postgres,"Repeatable Read, 8 swap threads",3,0,10.005805
+postgres,"Serializable, 1 swap threads",1,0,10.010816
+postgres,"Serializable, 1 swap threads",2,0,10.009271
+postgres,"Serializable, 1 swap threads",3,0,10.010556
+postgres,"Serializable, 2 swap threads",1,0,10.009898
+postgres,"Serializable, 2 swap threads",2,0,10.005691
+postgres,"Serializable, 2 swap threads",3,0,10.007957
+postgres,"Serializable, 4 swap threads",1,0,10.012132
+postgres,"Serializable, 4 swap threads",2,0,10.002556
+postgres,"Serializable, 4 swap threads",3,0,10.003330
+postgres,"Serializable, 8 swap threads",1,0,10.014192
+postgres,"Serializable, 8 swap threads",2,0,10.007573
+postgres,"Serializable, 8 swap threads",3,0,10.008704
+mysql,"Read Committed, 1 swap threads",1,0,10.008496
+mysql,"Read Committed, 1 swap threads",2,0,10.013287
+mysql,"Read Committed, 1 swap threads",3,0,10.011260
+mysql,"Read Committed, 2 swap threads",1,0,10.002252
+mysql,"Read Committed, 2 swap threads",2,0,10.008484
+mysql,"Read Committed, 2 swap threads",3,0,10.008416
+mysql,"Read Committed, 4 swap threads",1,0,10.005944
+mysql,"Read Committed, 4 swap threads",2,0,10.017939
+mysql,"Read Committed, 4 swap threads",3,0,10.010067
+mysql,"Read Committed, 8 swap threads",1,0,10.007801
+mysql,"Read Committed, 8 swap threads",2,0,10.015442
+mysql,"Read Committed, 8 swap threads",3,0,10.009378
+mysql,"Repeatable Read, 1 swap threads",1,0,10.009526
+mysql,"Repeatable Read, 1 swap threads",2,0,10.009324
+mysql,"Repeatable Read, 1 swap threads",3,0,10.002642
+mysql,"Repeatable Read, 2 swap threads",1,0,10.003014
+mysql,"Repeatable Read, 2 swap threads",2,0,10.009422
+mysql,"Repeatable Read, 2 swap threads",3,0,10.011461
+mysql,"Repeatable Read, 4 swap threads",1,0,10.012578
+mysql,"Repeatable Read, 4 swap threads",2,0,10.006015
+mysql,"Repeatable Read, 4 swap threads",3,0,10.004900
+mysql,"Repeatable Read, 8 swap threads",1,0,10.013084
+mysql,"Repeatable Read, 8 swap threads",2,0,10.017153
+mysql,"Repeatable Read, 8 swap threads",3,0,10.008201
+mysql,"Serializable, 1 swap threads",1,0,10.003766
+mysql,"Serializable, 1 swap threads",2,0,10.041863
+mysql,"Serializable, 1 swap threads",3,0,10.025158
+mysql,"Serializable, 2 swap threads",1,0,10.031459
+mysql,"Serializable, 2 swap threads",2,0,10.034858
+mysql,"Serializable, 2 swap threads",3,0,10.030305
+mysql,"Serializable, 4 swap threads",1,0,10.032111
+mysql,"Serializable, 4 swap threads",2,0,10.028555
+mysql,"Serializable, 4 swap threads",3,0,10.023079
+mysql,"Serializable, 8 swap threads",1,0,10.025889
+mysql,"Serializable, 8 swap threads",2,0,10.015407
+mysql,"Serializable, 8 swap threads",3,0,10.040032
+duckdb,"Snapshot, 1 swap threads",1,0,10.001648
+duckdb,"Snapshot, 1 swap threads",2,0,10.003328
+duckdb,"Snapshot, 1 swap threads",3,0,10.002545
+duckdb,"Snapshot, 2 swap threads",1,0,10.007223
+duckdb,"Snapshot, 2 swap threads",2,0,10.007291
+duckdb,"Snapshot, 2 swap threads",3,0,10.007126
+duckdb,"Snapshot, 4 swap threads",1,0,10.004979
+duckdb,"Snapshot, 4 swap threads",2,0,10.007034
+duckdb,"Snapshot, 4 swap threads",3,0,10.007323
+duckdb,"Snapshot, 8 swap threads",1,0,10.017303
+duckdb,"Snapshot, 8 swap threads",2,0,10.018665
+duckdb,"Snapshot, 8 swap threads",3,0,10.015427

@@ -1,0 +1,109 @@
+dbms,label,iteration,execution_time,response_time
+postgres,"Sequential key, 1 threads",1,0,10.169634
+postgres,"Sequential key, 1 threads",2,0,10.228027
+postgres,"Sequential key, 1 threads",3,0,10.197256
+postgres,"Sequential key, 2 threads",1,0,5.347669
+postgres,"Sequential key, 2 threads",2,0,5.252099
+postgres,"Sequential key, 2 threads",3,0,4.883620
+postgres,"Sequential key, 4 threads",1,0,3.473923
+postgres,"Sequential key, 4 threads",2,0,3.362949
+postgres,"Sequential key, 4 threads",3,0,3.618225
+postgres,"Sequential key, 8 threads",1,0,2.147911
+postgres,"Sequential key, 8 threads",2,0,2.227444
+postgres,"Sequential key, 8 threads",3,0,2.237510
+postgres,"Random key, 1 threads",1,0,10.177657
+postgres,"Random key, 1 threads",2,0,9.746001
+postgres,"Random key, 1 threads",3,0,9.618973
+postgres,"Random key, 2 threads",1,0,5.195296
+postgres,"Random key, 2 threads",2,0,4.825643
+postgres,"Random key, 2 threads",3,0,5.302057
+postgres,"Random key, 4 threads",1,0,3.792558
+postgres,"Random key, 4 threads",2,0,3.603912
+postgres,"Random key, 4 threads",3,0,3.517197
+postgres,"Random key, 8 threads",1,0,2.244268
+postgres,"Random key, 8 threads",2,0,2.526550
+postgres,"Random key, 8 threads",3,0,3.017478
+postgres,"Hashed key (1021 values), 1 threads",1,0,11.398413
+postgres,"Hashed key (1021 values), 1 threads",2,0,12.593952
+postgres,"Hashed key (1021 values), 1 threads",3,0,15.045198
+postgres,"Hashed key (1021 values), 2 threads",1,0,7.796039
+postgres,"Hashed key (1021 values), 2 threads",2,0,8.316954
+postgres,"Hashed key (1021 values), 2 threads",3,0,7.666335
+postgres,"Hashed key (1021 values), 4 threads",1,0,5.440034
+postgres,"Hashed key (1021 values), 4 threads",2,0,5.381303
+postgres,"Hashed key (1021 values), 4 threads",3,0,5.521304
+postgres,"Hashed key (1021 values), 8 threads",1,0,3.677439
+postgres,"Hashed key (1021 values), 8 threads",2,0,3.542225
+postgres,"Hashed key (1021 values), 8 threads",3,0,3.496820
+mysql,"Sequential key, 1 threads",1,0,36.520493
+mysql,"Sequential key, 1 threads",2,0,26.570715
+mysql,"Sequential key, 1 threads",3,0,23.938657
+mysql,"Sequential key, 2 threads",1,0,16.910097
+mysql,"Sequential key, 2 threads",2,0,20.914336
+mysql,"Sequential key, 2 threads",3,0,21.028670
+mysql,"Sequential key, 4 threads",1,0,11.118386
+mysql,"Sequential key, 4 threads",2,0,9.818336
+mysql,"Sequential key, 4 threads",3,0,10.325049
+mysql,"Sequential key, 8 threads",1,0,8.110778
+mysql,"Sequential key, 8 threads",2,0,9.268380
+mysql,"Sequential key, 8 threads",3,0,8.713320
+mysql,"Random key, 1 threads",1,0,24.820415
+mysql,"Random key, 1 threads",2,0,29.911472
+mysql,"Random key, 1 threads",3,0,23.719755
+mysql,"Random key, 2 threads",1,0,12.447067
+mysql,"Random key, 2 threads",2,0,14.056454
+mysql,"Random key, 2 threads",3,0,16.776309
+mysql,"Random key, 4 threads",1,0,12.315401
+mysql,"Random key, 4 threads",2,0,10.858412
+mysql,"Random key, 4 threads",3,0,9.768051
+mysql,"Random key, 8 threads",1,0,7.453947
+mysql,"Random key, 8 threads",2,0,8.657751
+mysql,"Random key, 8 threads",3,0,8.018709
+mysql,"Hashed key (1021 values), 1 threads",1,0,24.874391
+mysql,"Hashed key (1021 values), 1 threads",2,0,22.146932
+mysql,"Hashed key (1021 values), 1 threads",3,0,21.224932
+mysql,"Hashed key (1021 values), 2 threads",1,0,10.721368
+mysql,"Hashed key (1021 values), 2 threads",2,0,10.354745
+mysql,"Hashed key (1021 values), 2 threads",3,0,10.585110
+mysql,"Hashed key (1021 values), 4 threads",1,0,8.006158
+mysql,"Hashed key (1021 values), 4 threads",2,0,8.271306
+mysql,"Hashed key (1021 values), 4 threads",3,0,9.654461
+mysql,"Hashed key (1021 values), 8 threads",1,0,7.367795
+mysql,"Hashed key (1021 values), 8 threads",2,0,7.997463
+mysql,"Hashed key (1021 values), 8 threads",3,0,7.679650
+duckdb,"Sequential key, 1 threads",1,0,29.448383
+duckdb,"Sequential key, 1 threads",2,0,27.264798
+duckdb,"Sequential key, 1 threads",3,0,28.885931
+duckdb,"Sequential key, 2 threads",1,0,18.449332
+duckdb,"Sequential key, 2 threads",2,0,19.105424
+duckdb,"Sequential key, 2 threads",3,0,19.859612
+duckdb,"Sequential key, 4 threads",1,0,14.000240
+duckdb,"Sequential key, 4 threads",2,0,14.468058
+duckdb,"Sequential key, 4 threads",3,0,14.857047
+duckdb,"Sequential key, 8 threads",1,0,14.534476
+duckdb,"Sequential key, 8 threads",2,0,15.594250
+duckdb,"Sequential key, 8 threads",3,0,15.171224
+duckdb,"Random key, 1 threads",1,0,30.112206
+duckdb,"Random key, 1 threads",2,0,28.442832
+duckdb,"Random key, 1 threads",3,0,28.839799
+duckdb,"Random key, 2 threads",1,0,19.173316
+duckdb,"Random key, 2 threads",2,0,18.554817
+duckdb,"Random key, 2 threads",3,0,19.156328
+duckdb,"Random key, 4 threads",1,0,14.381457
+duckdb,"Random key, 4 threads",2,0,15.909092
+duckdb,"Random key, 4 threads",3,0,16.488288
+duckdb,"Random key, 8 threads",1,0,15.340440
+duckdb,"Random key, 8 threads",2,0,13.895517
+duckdb,"Random key, 8 threads",3,0,12.263346
+duckdb,"Hashed key (1021 values), 1 threads",1,0,30.380810
+duckdb,"Hashed key (1021 values), 1 threads",2,0,28.970446
+duckdb,"Hashed key (1021 values), 1 threads",3,0,31.529394
+duckdb,"Hashed key (1021 values), 2 threads",1,0,18.337688
+duckdb,"Hashed key (1021 values), 2 threads",2,0,18.551002
+duckdb,"Hashed key (1021 values), 2 threads",3,0,20.187212
+duckdb,"Hashed key (1021 values), 4 threads",1,0,15.664381
+duckdb,"Hashed key (1021 values), 4 threads",2,0,15.765818
+duckdb,"Hashed key (1021 values), 4 threads",3,0,14.970133
+duckdb,"Hashed key (1021 values), 8 threads",1,0,15.312173
+duckdb,"Hashed key (1021 values), 8 threads",2,0,14.120991
+duckdb,"Hashed key (1021 values), 8 threads",3,0,13.654759

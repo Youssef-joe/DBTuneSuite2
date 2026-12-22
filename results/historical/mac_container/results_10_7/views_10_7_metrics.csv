@@ -1,0 +1,7 @@
+dbms,label,iteration,metric,value
+postgres,View (join),11,rows,11
+postgres,Base table,11,rows,100
+mysql,View (join),11,rows,11
+mysql,Base table,11,rows,100
+duckdb,View (join),11,rows,11
+duckdb,Base table,11,rows,100

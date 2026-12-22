@@ -1,0 +1,25 @@
+dbms,label,iteration,execution_time,response_time
+postgres,"Update, row locking",1,0,22.731144
+postgres,"Update, row locking",2,0,19.691215
+postgres,"Update, row locking",3,0,16.640341
+postgres,"Insert, row locking",1,0,14.348166
+postgres,"Insert, row locking",2,0,15.339752
+postgres,"Insert, row locking",3,0,16.287794
+postgres,"Update, table locking",1,0,15.644103
+postgres,"Update, table locking",2,0,16.391689
+postgres,"Update, table locking",3,0,17.085645
+postgres,"Insert, table locking",1,0,15.695499
+postgres,"Insert, table locking",2,0,23.621252
+postgres,"Insert, table locking",3,0,18.362061
+mysql,"Update, row locking",1,0,28.048154
+mysql,"Update, row locking",2,0,37.943975
+mysql,"Update, row locking",3,0,36.028295
+mysql,"Insert, row locking",1,0,39.984109
+mysql,"Insert, row locking",2,0,26.484450
+mysql,"Insert, row locking",3,0,27.579614
+mysql,"Update, table locking",1,0,42.681442
+mysql,"Update, table locking",2,0,41.052902
+mysql,"Update, table locking",3,0,43.377660
+mysql,"Insert, table locking",1,0,35.440312
+mysql,"Insert, table locking",2,0,29.603237
+mysql,"Insert, table locking",3,0,28.856702

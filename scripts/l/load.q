@@ -79,7 +79,7 @@ loadSales:{[fs;fi;fc;fst]
   count sales}
 splitIn:{[] ok:(sales[`itemid] in item`itemid) & (sales[`customerid] in customer`customerid) & sales[`storeid] in store`storeid;
   `successfulsales set sales where ok; `unsuccessfulsales set sales where not ok; count successfulsales}
-splitLj:{[] t:sales lj (1!update i:1b from item) lj (1!update c:1b from customer) lj 1!update s:1b from store;
+splitLj:{[] t:((sales lj 1!update i:1b from item) lj 1!update c:1b from customer) lj 1!update s:1b from store;  / q reads right to left
   ok:t[`i] & t[`c] & t`s;
   `successfulsales set sales where ok; `unsuccessfulsales set sales where not ok; count successfulsales}
 

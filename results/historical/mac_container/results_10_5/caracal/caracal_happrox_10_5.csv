@@ -1,0 +1,67 @@
+dbms,label,iteration,execution_time,response_time
+caracal_native,Q1 full data,1,0.006989,0.006856
+caracal_native,Q1 full data,2,0.006962,0.006680
+caracal_native,Q1 full data,3,0.006953,0.006951
+caracal_native,Q1 full data,4,0.007106,0.007038
+caracal_native,Q1 full data,5,0.007006,0.006978
+caracal_native,Q1 full data,6,0.005846,0.006557
+caracal_native,Q1 full data,7,0.007120,0.006621
+caracal_native,Q1 full data,8,0.006981,0.007228
+caracal_native,Q1 full data,9,0.005880,0.006464
+caracal_native,Q1 full data,10,0.007159,0.006680
+caracal_native,Q1 full data,11,0.007844,0.007719
+caracal_native,Q1 10pct sample,1,0.001149,0.000719
+caracal_native,Q1 10pct sample,2,0.000000,0.000585
+caracal_native,Q1 10pct sample,3,0.000995,0.000585
+caracal_native,Q1 10pct sample,4,0.000919,0.000595
+caracal_native,Q1 10pct sample,5,0.000000,0.000703
+caracal_native,Q1 10pct sample,6,0.000976,0.000637
+caracal_native,Q1 10pct sample,7,0.000951,0.000614
+caracal_native,Q1 10pct sample,8,0.000000,0.000584
+caracal_native,Q1 10pct sample,9,0.000944,0.000607
+caracal_native,Q1 10pct sample,10,0.000000,0.000601
+caracal_native,Q1 10pct sample,11,0.001434,0.000526
+caracal_native,Q1 1pct sample,1,0.000000,0.000066
+caracal_native,Q1 1pct sample,2,0.000000,0.000057
+caracal_native,Q1 1pct sample,3,0.000000,0.000056
+caracal_native,Q1 1pct sample,4,0.000000,0.000056
+caracal_native,Q1 1pct sample,5,0.000000,0.000056
+caracal_native,Q1 1pct sample,6,0.000000,0.000056
+caracal_native,Q1 1pct sample,7,0.000000,0.000056
+caracal_native,Q1 1pct sample,8,0.000000,0.000056
+caracal_native,Q1 1pct sample,9,0.000000,0.000056
+caracal_native,Q1 1pct sample,10,0.000000,0.000056
+caracal_native,Q1 1pct sample,11,0.000000,0.000071
+caracal_native,6-way join full data,1,0.007593,0.007608
+caracal_native,6-way join full data,2,0.008026,0.007835
+caracal_native,6-way join full data,3,0.007163,0.007439
+caracal_native,6-way join full data,4,0.007900,0.007653
+caracal_native,6-way join full data,5,0.009136,0.008587
+caracal_native,6-way join full data,6,0.007893,0.008085
+caracal_native,6-way join full data,7,0.007089,0.007480
+caracal_native,6-way join full data,8,0.008033,0.007630
+caracal_native,6-way join full data,9,0.007753,0.007653
+caracal_native,6-way join full data,10,0.007030,0.007722
+caracal_native,6-way join full data,11,0.008955,0.008117
+caracal_native,6-way join 10pct sample,1,0.001086,0.001236
+caracal_native,6-way join 10pct sample,2,0.001029,0.001011
+caracal_native,6-way join 10pct sample,3,0.000948,0.000982
+caracal_native,6-way join 10pct sample,4,0.000000,0.000940
+caracal_native,6-way join 10pct sample,5,0.002148,0.000890
+caracal_native,6-way join 10pct sample,6,0.000000,0.000839
+caracal_native,6-way join 10pct sample,7,0.001040,0.000856
+caracal_native,6-way join 10pct sample,8,0.000937,0.000820
+caracal_native,6-way join 10pct sample,9,0.000933,0.000898
+caracal_native,6-way join 10pct sample,10,0.001011,0.000788
+caracal_native,6-way join 10pct sample,11,0.000000,0.000771
+caracal_native,6-way join 1pct sample,1,0.001244,0.000165
+caracal_native,6-way join 1pct sample,2,0.000000,0.000104
+caracal_native,6-way join 1pct sample,3,0.000000,0.000097
+caracal_native,6-way join 1pct sample,4,0.000000,0.000095
+caracal_native,6-way join 1pct sample,5,0.000000,0.000094
+caracal_native,6-way join 1pct sample,6,0.000000,0.000094
+caracal_native,6-way join 1pct sample,7,0.000000,0.000094
+caracal_native,6-way join 1pct sample,8,0.000000,0.000094
+caracal_native,6-way join 1pct sample,9,0.000889,0.000118
+caracal_native,6-way join 1pct sample,10,0.000000,0.000097
+caracal_native,6-way join 1pct sample,11,0.000000,0.000152

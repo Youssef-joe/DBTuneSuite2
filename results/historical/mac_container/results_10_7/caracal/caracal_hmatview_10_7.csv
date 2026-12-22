@@ -1,0 +1,45 @@
+dbms,label,iteration,execution_time,response_time
+caracal,Query on the join,1,1.552933,1.552663
+caracal,Query on the join,2,1.421003,1.420764
+caracal,Query on the join,3,1.156906,1.157066
+caracal,Query on the join,4,1.091958,1.092304
+caracal,Query on the join,5,1.190966,1.190398
+caracal,Query on the join,6,1.295923,1.296139
+caracal,Query on the join,7,1.162894,1.162880
+caracal,Query on the join,8,1.296682,1.297649
+caracal,Query on the join,9,1.294894,1.294305
+caracal,Query on the join,10,1.438983,1.439138
+caracal,Query on the join,11,1.084927,1.084977
+caracal_native,Query on the join,1,0.576134,0.576185
+caracal_native,Query on the join,2,0.514816,0.515146
+caracal_native,Query on the join,3,0.559119,0.558758
+caracal_native,Query on the join,4,0.490812,0.490935
+caracal_native,Query on the join,5,0.486085,0.486366
+caracal_native,Query on the join,6,0.617901,0.617451
+caracal_native,Query on the join,7,0.535160,0.535265
+caracal_native,Query on the join,8,0.504932,0.505282
+caracal_native,Query on the join,9,0.581050,0.580970
+caracal_native,Query on the join,10,0.510913,0.510209
+caracal_native,Query on the join,11,0.490909,0.491087
+caracal,Query on the materialized view,1,0.000000,0.000153
+caracal,Query on the materialized view,2,0.000000,0.000022
+caracal,Query on the materialized view,3,0.000000,0.000011
+caracal,Query on the materialized view,4,0.000000,0.000008
+caracal,Query on the materialized view,5,0.000000,0.000008
+caracal,Query on the materialized view,6,0.000000,0.000008
+caracal,Query on the materialized view,7,0.000000,0.000008
+caracal,Query on the materialized view,8,0.000000,0.000008
+caracal,Query on the materialized view,9,0.000000,0.000008
+caracal,Query on the materialized view,10,0.000000,0.000008
+caracal,Query on the materialized view,11,0.000000,0.000008
+caracal_native,Query on the materialized view,1,0.000000,0.000116
+caracal_native,Query on the materialized view,2,0.000000,0.000015
+caracal_native,Query on the materialized view,3,0.000000,0.000013
+caracal_native,Query on the materialized view,4,0.000000,0.000013
+caracal_native,Query on the materialized view,5,0.000000,0.000013
+caracal_native,Query on the materialized view,6,0.000000,0.000013
+caracal_native,Query on the materialized view,7,0.000000,0.000013
+caracal_native,Query on the materialized view,8,0.000000,0.000013
+caracal_native,Query on the materialized view,9,0.000000,0.000013
+caracal_native,Query on the materialized view,10,0.000000,0.000013
+caracal_native,Query on the materialized view,11,0.000000,0.000013

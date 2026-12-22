@@ -1,0 +1,23 @@
+dbms,label,iteration,execution_time,response_time
+l,Membership tests (in),1,0.008000,0.007142
+l,Membership tests (in),2,0.005000,0.006241
+l,Membership tests (in),3,0.006000,0.006594
+l,Membership tests (in),4,0.006000,0.006662
+l,Membership tests (in),5,0.006000,0.006615
+l,Membership tests (in),6,0.006000,0.006291
+l,Membership tests (in),7,0.006000,0.007496
+l,Membership tests (in),8,0.005000,0.006516
+l,Membership tests (in),9,0.006000,0.006671
+l,Membership tests (in),10,0.006000,0.006413
+l,Membership tests (in),11,0.005000,0.006498
+l,Outer join (lj),1,0.008000,0.008729
+l,Outer join (lj),2,0.009000,0.008316
+l,Outer join (lj),3,0.008000,0.008861
+l,Outer join (lj),4,0.007000,0.008377
+l,Outer join (lj),5,0.008000,0.008701
+l,Outer join (lj),6,0.008000,0.008365
+l,Outer join (lj),7,0.008000,0.008586
+l,Outer join (lj),8,0.009000,0.008112
+l,Outer join (lj),9,0.008000,0.008342
+l,Outer join (lj),10,0.007000,0.008487
+l,Outer join (lj),11,0.009000,0.008485

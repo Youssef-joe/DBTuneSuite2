@@ -1,0 +1,73 @@
+dbms,label,iteration,execution_time,response_time
+postgres,"System counter, 1 threads",1,0,10.232688
+postgres,"System counter, 1 threads",2,0,10.203221
+postgres,"System counter, 1 threads",3,0,11.100920
+postgres,"System counter, 2 threads",1,0,5.427124
+postgres,"System counter, 2 threads",2,0,5.969467
+postgres,"System counter, 2 threads",3,0,6.236678
+postgres,"System counter, 4 threads",1,0,4.943000
+postgres,"System counter, 4 threads",2,0,4.955730
+postgres,"System counter, 4 threads",3,0,5.740473
+postgres,"System counter, 8 threads",1,0,3.133456
+postgres,"System counter, 8 threads",2,0,3.964660
+postgres,"System counter, 8 threads",3,0,3.424963
+postgres,"Ad hoc counter table, 1 threads",1,0,41.697664
+postgres,"Ad hoc counter table, 1 threads",2,0,37.823859
+postgres,"Ad hoc counter table, 1 threads",3,0,12.489873
+postgres,"Ad hoc counter table, 2 threads",1,0,10.135789
+postgres,"Ad hoc counter table, 2 threads",2,0,13.659862
+postgres,"Ad hoc counter table, 2 threads",3,0,15.515608
+postgres,"Ad hoc counter table, 4 threads",1,0,15.685586
+postgres,"Ad hoc counter table, 4 threads",2,0,15.354751
+postgres,"Ad hoc counter table, 4 threads",3,0,14.153611
+postgres,"Ad hoc counter table, 8 threads",1,0,14.929720
+postgres,"Ad hoc counter table, 8 threads",2,0,15.113482
+postgres,"Ad hoc counter table, 8 threads",3,0,16.058164
+mysql,"System counter, 1 threads",1,0,28.396227
+mysql,"System counter, 1 threads",2,0,24.294378
+mysql,"System counter, 1 threads",3,0,24.503398
+mysql,"System counter, 2 threads",1,0,14.839190
+mysql,"System counter, 2 threads",2,0,14.738802
+mysql,"System counter, 2 threads",3,0,14.222244
+mysql,"System counter, 4 threads",1,0,11.336179
+mysql,"System counter, 4 threads",2,0,11.949502
+mysql,"System counter, 4 threads",3,0,11.673833
+mysql,"System counter, 8 threads",1,0,9.411929
+mysql,"System counter, 8 threads",2,0,9.378386
+mysql,"System counter, 8 threads",3,0,8.760124
+mysql,"Ad hoc counter table, 1 threads",1,0,34.166654
+mysql,"Ad hoc counter table, 1 threads",2,0,29.340577
+mysql,"Ad hoc counter table, 1 threads",3,0,32.625349
+mysql,"Ad hoc counter table, 2 threads",1,0,26.803959
+mysql,"Ad hoc counter table, 2 threads",2,0,28.770770
+mysql,"Ad hoc counter table, 2 threads",3,0,29.086202
+mysql,"Ad hoc counter table, 4 threads",1,0,28.362074
+mysql,"Ad hoc counter table, 4 threads",2,0,30.490289
+mysql,"Ad hoc counter table, 4 threads",3,0,30.417151
+mysql,"Ad hoc counter table, 8 threads",1,0,30.216909
+mysql,"Ad hoc counter table, 8 threads",2,0,24.200529
+mysql,"Ad hoc counter table, 8 threads",3,0,19.375085
+duckdb,"System counter, 1 threads",1,0,21.856989
+duckdb,"System counter, 1 threads",2,0,21.891892
+duckdb,"System counter, 1 threads",3,0,21.426661
+duckdb,"System counter, 2 threads",1,0,13.115331
+duckdb,"System counter, 2 threads",2,0,13.460843
+duckdb,"System counter, 2 threads",3,0,13.112655
+duckdb,"System counter, 4 threads",1,0,10.715009
+duckdb,"System counter, 4 threads",2,0,11.585759
+duckdb,"System counter, 4 threads",3,0,11.859019
+duckdb,"System counter, 8 threads",1,0,11.410095
+duckdb,"System counter, 8 threads",2,0,10.795838
+duckdb,"System counter, 8 threads",3,0,10.353380
+duckdb,"Ad hoc counter table, 1 threads",1,0,33.585826
+duckdb,"Ad hoc counter table, 1 threads",2,0,33.520100
+duckdb,"Ad hoc counter table, 1 threads",3,0,33.302472
+duckdb,"Ad hoc counter table, 2 threads",1,0,31.655400
+duckdb,"Ad hoc counter table, 2 threads",2,0,38.068370
+duckdb,"Ad hoc counter table, 2 threads",3,0,34.230197
+duckdb,"Ad hoc counter table, 4 threads",1,0,46.939181
+duckdb,"Ad hoc counter table, 4 threads",2,0,46.224653
+duckdb,"Ad hoc counter table, 4 threads",3,0,46.538981
+duckdb,"Ad hoc counter table, 8 threads",1,0,174.360208
+duckdb,"Ad hoc counter table, 8 threads",2,0,189.690061
+duckdb,"Ad hoc counter table, 8 threads",3,0,306.718486

@@ -1,0 +1,19 @@
+dbms,label,iteration,metric,value
+postgres,"Insert, then delete",11,successful,91334
+postgres,"Insert, then delete",11,unsuccessful,8666
+postgres,Small batches,11,successful,91334
+postgres,Small batches,11,unsuccessful,8666
+postgres,Outer join,11,successful,91334
+postgres,Outer join,11,unsuccessful,8666
+mysql,"Insert, then delete",11,successful,91334
+mysql,"Insert, then delete",11,unsuccessful,8666
+mysql,Small batches,11,successful,91334
+mysql,Small batches,11,unsuccessful,8666
+mysql,Outer join,11,successful,91334
+mysql,Outer join,11,unsuccessful,8666
+duckdb,"Insert, then delete",11,successful,91334
+duckdb,"Insert, then delete",11,unsuccessful,8666
+duckdb,Small batches,11,successful,91334
+duckdb,Small batches,11,unsuccessful,8666
+duckdb,Outer join,11,successful,91334
+duckdb,Outer join,11,unsuccessful,8666

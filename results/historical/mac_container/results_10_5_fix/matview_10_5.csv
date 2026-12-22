@@ -1,0 +1,56 @@
+dbms,label,iteration,execution_time,response_time
+postgres,Query on the join,1,0,0.052007
+postgres,Query on the join,2,0,0.052755
+postgres,Query on the join,3,0,0.053999
+postgres,Query on the join,4,0,0.058424
+postgres,Query on the join,5,0,0.058056
+postgres,Query on the join,6,0,0.051960
+postgres,Query on the join,7,0,0.049728
+postgres,Query on the join,8,0,0.051468
+postgres,Query on the join,9,0,0.052885
+postgres,Query on the join,10,0,0.055373
+postgres,Query on the join,11,0,0.054026
+postgres,Query on the materialized view,1,0,0.000350
+postgres,Query on the materialized view,2,0,0.000180
+postgres,Query on the materialized view,3,0,0.000176
+postgres,Query on the materialized view,4,0,0.000174
+postgres,Query on the materialized view,5,0,0.000281
+postgres,Query on the materialized view,6,0,0.000186
+postgres,Query on the materialized view,7,0,0.000193
+postgres,Query on the materialized view,8,0,0.000174
+postgres,Query on the materialized view,9,0,0.000245
+postgres,Query on the materialized view,10,0,0.000212
+postgres,Query on the materialized view,11,0,0.000184
+postgres,Rebuild the materialized view,1,0,0.056897
+postgres,Rebuild the materialized view,2,0,0.058455
+postgres,Rebuild the materialized view,3,0,0.054869
+postgres,Rebuild the materialized view,4,0,0.055560
+postgres,Rebuild the materialized view,5,0,0.063932
+postgres,Rebuild the materialized view,6,0,0.073754
+postgres,Rebuild the materialized view,7,0,0.058251
+postgres,Rebuild the materialized view,8,0,0.053896
+postgres,Rebuild the materialized view,9,0,0.056602
+postgres,Rebuild the materialized view,10,0,0.054205
+postgres,Rebuild the materialized view,11,0,0.056879
+postgres,"1000 inserts, no maintenance",1,0,0.410528
+postgres,"1000 inserts, no maintenance",2,0,0.428965
+postgres,"1000 inserts, no maintenance",3,0,0.434269
+postgres,"1000 inserts, no maintenance",4,0,0.426896
+postgres,"1000 inserts, no maintenance",5,0,0.418641
+postgres,"1000 inserts, no maintenance",6,0,0.413418
+postgres,"1000 inserts, no maintenance",7,0,0.445943
+postgres,"1000 inserts, no maintenance",8,0,0.432844
+postgres,"1000 inserts, no maintenance",9,0,0.475957
+postgres,"1000 inserts, no maintenance",10,0,0.432683
+postgres,"1000 inserts, no maintenance",11,0,0.403396
+postgres,"1000 inserts, incremental maintenance (trigger)",1,0,0.457281
+postgres,"1000 inserts, incremental maintenance (trigger)",2,0,0.466879
+postgres,"1000 inserts, incremental maintenance (trigger)",3,0,0.460359
+postgres,"1000 inserts, incremental maintenance (trigger)",4,0,0.472605
+postgres,"1000 inserts, incremental maintenance (trigger)",5,0,0.469377
+postgres,"1000 inserts, incremental maintenance (trigger)",6,0,0.456940
+postgres,"1000 inserts, incremental maintenance (trigger)",7,0,0.481768
+postgres,"1000 inserts, incremental maintenance (trigger)",8,0,0.471984
+postgres,"1000 inserts, incremental maintenance (trigger)",9,0,0.474520
+postgres,"1000 inserts, incremental maintenance (trigger)",10,0,0.477339
+postgres,"1000 inserts, incremental maintenance (trigger)",11,0,0.471767

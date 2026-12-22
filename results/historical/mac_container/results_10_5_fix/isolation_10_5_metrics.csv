@@ -1,0 +1,421 @@
+dbms,label,iteration,metric,value
+postgres,"Read Committed, 1 swap threads",1,correct sums,1134
+postgres,"Read Committed, 1 swap threads",1,wrong sums,0
+postgres,"Read Committed, 1 swap threads",1,swaps/s,670.7
+postgres,"Read Committed, 1 swap threads",1,aborted swaps,0
+postgres,"Read Committed, 1 swap threads",1,total drift,0
+postgres,"Read Committed, 1 swap threads",2,correct sums,1218
+postgres,"Read Committed, 1 swap threads",2,wrong sums,0
+postgres,"Read Committed, 1 swap threads",2,swaps/s,754.1
+postgres,"Read Committed, 1 swap threads",2,aborted swaps,0
+postgres,"Read Committed, 1 swap threads",2,total drift,0
+postgres,"Read Committed, 1 swap threads",3,correct sums,1203
+postgres,"Read Committed, 1 swap threads",3,wrong sums,0
+postgres,"Read Committed, 1 swap threads",3,swaps/s,744.9
+postgres,"Read Committed, 1 swap threads",3,aborted swaps,0
+postgres,"Read Committed, 1 swap threads",3,total drift,0
+postgres,"Read Committed, 2 swap threads",1,correct sums,1095
+postgres,"Read Committed, 2 swap threads",1,wrong sums,0
+postgres,"Read Committed, 2 swap threads",1,swaps/s,1313.7
+postgres,"Read Committed, 2 swap threads",1,aborted swaps,0
+postgres,"Read Committed, 2 swap threads",1,total drift,0
+postgres,"Read Committed, 2 swap threads",2,correct sums,189
+postgres,"Read Committed, 2 swap threads",2,wrong sums,912
+postgres,"Read Committed, 2 swap threads",2,swaps/s,1325.5
+postgres,"Read Committed, 2 swap threads",2,aborted swaps,0
+postgres,"Read Committed, 2 swap threads",2,total drift,20341
+postgres,"Read Committed, 2 swap threads",3,correct sums,1062
+postgres,"Read Committed, 2 swap threads",3,wrong sums,0
+postgres,"Read Committed, 2 swap threads",3,swaps/s,1400.6
+postgres,"Read Committed, 2 swap threads",3,aborted swaps,0
+postgres,"Read Committed, 2 swap threads",3,total drift,0
+postgres,"Read Committed, 4 swap threads",1,correct sums,134
+postgres,"Read Committed, 4 swap threads",1,wrong sums,922
+postgres,"Read Committed, 4 swap threads",1,swaps/s,2286.3
+postgres,"Read Committed, 4 swap threads",1,aborted swaps,0
+postgres,"Read Committed, 4 swap threads",1,total drift,37145
+postgres,"Read Committed, 4 swap threads",2,correct sums,537
+postgres,"Read Committed, 4 swap threads",2,wrong sums,490
+postgres,"Read Committed, 4 swap threads",2,swaps/s,2176.9
+postgres,"Read Committed, 4 swap threads",2,aborted swaps,0
+postgres,"Read Committed, 4 swap threads",2,total drift,64022
+postgres,"Read Committed, 4 swap threads",3,correct sums,109
+postgres,"Read Committed, 4 swap threads",3,wrong sums,791
+postgres,"Read Committed, 4 swap threads",3,swaps/s,1933.4
+postgres,"Read Committed, 4 swap threads",3,aborted swaps,0
+postgres,"Read Committed, 4 swap threads",3,total drift,-86219
+postgres,"Read Committed, 8 swap threads",1,correct sums,111
+postgres,"Read Committed, 8 swap threads",1,wrong sums,605
+postgres,"Read Committed, 8 swap threads",1,swaps/s,1483.7
+postgres,"Read Committed, 8 swap threads",1,aborted swaps,0
+postgres,"Read Committed, 8 swap threads",1,total drift,99958
+postgres,"Read Committed, 8 swap threads",2,correct sums,8
+postgres,"Read Committed, 8 swap threads",2,wrong sums,671
+postgres,"Read Committed, 8 swap threads",2,swaps/s,1443.8
+postgres,"Read Committed, 8 swap threads",2,aborted swaps,0
+postgres,"Read Committed, 8 swap threads",2,total drift,-33378
+postgres,"Read Committed, 8 swap threads",3,correct sums,145
+postgres,"Read Committed, 8 swap threads",3,wrong sums,621
+postgres,"Read Committed, 8 swap threads",3,swaps/s,1473.5
+postgres,"Read Committed, 8 swap threads",3,aborted swaps,0
+postgres,"Read Committed, 8 swap threads",3,total drift,37206
+postgres,"Repeatable Read, 1 swap threads",1,correct sums,893
+postgres,"Repeatable Read, 1 swap threads",1,wrong sums,0
+postgres,"Repeatable Read, 1 swap threads",1,swaps/s,597.7
+postgres,"Repeatable Read, 1 swap threads",1,aborted swaps,0
+postgres,"Repeatable Read, 1 swap threads",1,total drift,0
+postgres,"Repeatable Read, 1 swap threads",2,correct sums,980
+postgres,"Repeatable Read, 1 swap threads",2,wrong sums,0
+postgres,"Repeatable Read, 1 swap threads",2,swaps/s,758.3
+postgres,"Repeatable Read, 1 swap threads",2,aborted swaps,0
+postgres,"Repeatable Read, 1 swap threads",2,total drift,0
+postgres,"Repeatable Read, 1 swap threads",3,correct sums,987
+postgres,"Repeatable Read, 1 swap threads",3,wrong sums,0
+postgres,"Repeatable Read, 1 swap threads",3,swaps/s,756.6
+postgres,"Repeatable Read, 1 swap threads",3,aborted swaps,0
+postgres,"Repeatable Read, 1 swap threads",3,total drift,0
+postgres,"Repeatable Read, 2 swap threads",1,correct sums,956
+postgres,"Repeatable Read, 2 swap threads",1,wrong sums,0
+postgres,"Repeatable Read, 2 swap threads",1,swaps/s,1419.6
+postgres,"Repeatable Read, 2 swap threads",1,aborted swaps,2
+postgres,"Repeatable Read, 2 swap threads",1,total drift,0
+postgres,"Repeatable Read, 2 swap threads",2,correct sums,945
+postgres,"Repeatable Read, 2 swap threads",2,wrong sums,0
+postgres,"Repeatable Read, 2 swap threads",2,swaps/s,1408.3
+postgres,"Repeatable Read, 2 swap threads",2,aborted swaps,0
+postgres,"Repeatable Read, 2 swap threads",2,total drift,0
+postgres,"Repeatable Read, 2 swap threads",3,correct sums,830
+postgres,"Repeatable Read, 2 swap threads",3,wrong sums,0
+postgres,"Repeatable Read, 2 swap threads",3,swaps/s,1361.8
+postgres,"Repeatable Read, 2 swap threads",3,aborted swaps,0
+postgres,"Repeatable Read, 2 swap threads",3,total drift,0
+postgres,"Repeatable Read, 4 swap threads",1,correct sums,811
+postgres,"Repeatable Read, 4 swap threads",1,wrong sums,0
+postgres,"Repeatable Read, 4 swap threads",1,swaps/s,2068.2
+postgres,"Repeatable Read, 4 swap threads",1,aborted swaps,0
+postgres,"Repeatable Read, 4 swap threads",1,total drift,0
+postgres,"Repeatable Read, 4 swap threads",2,correct sums,758
+postgres,"Repeatable Read, 4 swap threads",2,wrong sums,0
+postgres,"Repeatable Read, 4 swap threads",2,swaps/s,1901.7
+postgres,"Repeatable Read, 4 swap threads",2,aborted swaps,4
+postgres,"Repeatable Read, 4 swap threads",2,total drift,0
+postgres,"Repeatable Read, 4 swap threads",3,correct sums,740
+postgres,"Repeatable Read, 4 swap threads",3,wrong sums,0
+postgres,"Repeatable Read, 4 swap threads",3,swaps/s,1879.3
+postgres,"Repeatable Read, 4 swap threads",3,aborted swaps,3
+postgres,"Repeatable Read, 4 swap threads",3,total drift,0
+postgres,"Repeatable Read, 8 swap threads",1,correct sums,638
+postgres,"Repeatable Read, 8 swap threads",1,wrong sums,0
+postgres,"Repeatable Read, 8 swap threads",1,swaps/s,1549.2
+postgres,"Repeatable Read, 8 swap threads",1,aborted swaps,1
+postgres,"Repeatable Read, 8 swap threads",1,total drift,0
+postgres,"Repeatable Read, 8 swap threads",2,correct sums,572
+postgres,"Repeatable Read, 8 swap threads",2,wrong sums,0
+postgres,"Repeatable Read, 8 swap threads",2,swaps/s,1339.3
+postgres,"Repeatable Read, 8 swap threads",2,aborted swaps,3
+postgres,"Repeatable Read, 8 swap threads",2,total drift,0
+postgres,"Repeatable Read, 8 swap threads",3,correct sums,623
+postgres,"Repeatable Read, 8 swap threads",3,wrong sums,0
+postgres,"Repeatable Read, 8 swap threads",3,swaps/s,1505.6
+postgres,"Repeatable Read, 8 swap threads",3,aborted swaps,7
+postgres,"Repeatable Read, 8 swap threads",3,total drift,0
+postgres,"Serializable, 1 swap threads",1,correct sums,790
+postgres,"Serializable, 1 swap threads",1,wrong sums,0
+postgres,"Serializable, 1 swap threads",1,swaps/s,636.5
+postgres,"Serializable, 1 swap threads",1,aborted swaps,0
+postgres,"Serializable, 1 swap threads",1,total drift,0
+postgres,"Serializable, 1 swap threads",2,correct sums,900
+postgres,"Serializable, 1 swap threads",2,wrong sums,0
+postgres,"Serializable, 1 swap threads",2,swaps/s,742.5
+postgres,"Serializable, 1 swap threads",2,aborted swaps,0
+postgres,"Serializable, 1 swap threads",2,total drift,0
+postgres,"Serializable, 1 swap threads",3,correct sums,880
+postgres,"Serializable, 1 swap threads",3,wrong sums,0
+postgres,"Serializable, 1 swap threads",3,swaps/s,746.7
+postgres,"Serializable, 1 swap threads",3,aborted swaps,0
+postgres,"Serializable, 1 swap threads",3,total drift,0
+postgres,"Serializable, 2 swap threads",1,correct sums,839
+postgres,"Serializable, 2 swap threads",1,wrong sums,0
+postgres,"Serializable, 2 swap threads",1,swaps/s,1403.1
+postgres,"Serializable, 2 swap threads",1,aborted swaps,3
+postgres,"Serializable, 2 swap threads",1,total drift,0
+postgres,"Serializable, 2 swap threads",2,correct sums,882
+postgres,"Serializable, 2 swap threads",2,wrong sums,0
+postgres,"Serializable, 2 swap threads",2,swaps/s,1396.1
+postgres,"Serializable, 2 swap threads",2,aborted swaps,0
+postgres,"Serializable, 2 swap threads",2,total drift,0
+postgres,"Serializable, 2 swap threads",3,correct sums,820
+postgres,"Serializable, 2 swap threads",3,wrong sums,0
+postgres,"Serializable, 2 swap threads",3,swaps/s,1354.9
+postgres,"Serializable, 2 swap threads",3,aborted swaps,0
+postgres,"Serializable, 2 swap threads",3,total drift,0
+postgres,"Serializable, 4 swap threads",1,correct sums,731
+postgres,"Serializable, 4 swap threads",1,wrong sums,0
+postgres,"Serializable, 4 swap threads",1,swaps/s,2052.0
+postgres,"Serializable, 4 swap threads",1,aborted swaps,7
+postgres,"Serializable, 4 swap threads",1,total drift,0
+postgres,"Serializable, 4 swap threads",2,correct sums,687
+postgres,"Serializable, 4 swap threads",2,wrong sums,0
+postgres,"Serializable, 4 swap threads",2,swaps/s,1901.1
+postgres,"Serializable, 4 swap threads",2,aborted swaps,5
+postgres,"Serializable, 4 swap threads",2,total drift,0
+postgres,"Serializable, 4 swap threads",3,correct sums,678
+postgres,"Serializable, 4 swap threads",3,wrong sums,0
+postgres,"Serializable, 4 swap threads",3,swaps/s,1903.7
+postgres,"Serializable, 4 swap threads",3,aborted swaps,6
+postgres,"Serializable, 4 swap threads",3,total drift,0
+postgres,"Serializable, 8 swap threads",1,correct sums,581
+postgres,"Serializable, 8 swap threads",1,wrong sums,0
+postgres,"Serializable, 8 swap threads",1,swaps/s,1547.7
+postgres,"Serializable, 8 swap threads",1,aborted swaps,13
+postgres,"Serializable, 8 swap threads",1,total drift,0
+postgres,"Serializable, 8 swap threads",2,correct sums,577
+postgres,"Serializable, 8 swap threads",2,wrong sums,0
+postgres,"Serializable, 8 swap threads",2,swaps/s,1501.6
+postgres,"Serializable, 8 swap threads",2,aborted swaps,8
+postgres,"Serializable, 8 swap threads",2,total drift,0
+postgres,"Serializable, 8 swap threads",3,correct sums,582
+postgres,"Serializable, 8 swap threads",3,wrong sums,0
+postgres,"Serializable, 8 swap threads",3,swaps/s,1541.3
+postgres,"Serializable, 8 swap threads",3,aborted swaps,11
+postgres,"Serializable, 8 swap threads",3,total drift,0
+mysql,"Read Committed, 1 swap threads",1,correct sums,695
+mysql,"Read Committed, 1 swap threads",1,wrong sums,0
+mysql,"Read Committed, 1 swap threads",1,swaps/s,366.4
+mysql,"Read Committed, 1 swap threads",1,aborted swaps,0
+mysql,"Read Committed, 1 swap threads",1,total drift,0
+mysql,"Read Committed, 1 swap threads",2,correct sums,754
+mysql,"Read Committed, 1 swap threads",2,wrong sums,0
+mysql,"Read Committed, 1 swap threads",2,swaps/s,394.3
+mysql,"Read Committed, 1 swap threads",2,aborted swaps,0
+mysql,"Read Committed, 1 swap threads",2,total drift,0
+mysql,"Read Committed, 1 swap threads",3,correct sums,768
+mysql,"Read Committed, 1 swap threads",3,wrong sums,0
+mysql,"Read Committed, 1 swap threads",3,swaps/s,403.0
+mysql,"Read Committed, 1 swap threads",3,aborted swaps,0
+mysql,"Read Committed, 1 swap threads",3,total drift,0
+mysql,"Read Committed, 2 swap threads",1,correct sums,739
+mysql,"Read Committed, 2 swap threads",1,wrong sums,0
+mysql,"Read Committed, 2 swap threads",1,swaps/s,761.4
+mysql,"Read Committed, 2 swap threads",1,aborted swaps,0
+mysql,"Read Committed, 2 swap threads",1,total drift,0
+mysql,"Read Committed, 2 swap threads",2,correct sums,225
+mysql,"Read Committed, 2 swap threads",2,wrong sums,463
+mysql,"Read Committed, 2 swap threads",2,swaps/s,695.3
+mysql,"Read Committed, 2 swap threads",2,aborted swaps,0
+mysql,"Read Committed, 2 swap threads",2,total drift,61636
+mysql,"Read Committed, 2 swap threads",3,correct sums,655
+mysql,"Read Committed, 2 swap threads",3,wrong sums,0
+mysql,"Read Committed, 2 swap threads",3,swaps/s,684.8
+mysql,"Read Committed, 2 swap threads",3,aborted swaps,0
+mysql,"Read Committed, 2 swap threads",3,total drift,0
+mysql,"Read Committed, 4 swap threads",1,correct sums,580
+mysql,"Read Committed, 4 swap threads",1,wrong sums,0
+mysql,"Read Committed, 4 swap threads",1,swaps/s,891.9
+mysql,"Read Committed, 4 swap threads",1,aborted swaps,0
+mysql,"Read Committed, 4 swap threads",1,total drift,0
+mysql,"Read Committed, 4 swap threads",2,correct sums,572
+mysql,"Read Committed, 4 swap threads",2,wrong sums,0
+mysql,"Read Committed, 4 swap threads",2,swaps/s,844.6
+mysql,"Read Committed, 4 swap threads",2,aborted swaps,0
+mysql,"Read Committed, 4 swap threads",2,total drift,0
+mysql,"Read Committed, 4 swap threads",3,correct sums,537
+mysql,"Read Committed, 4 swap threads",3,wrong sums,0
+mysql,"Read Committed, 4 swap threads",3,swaps/s,777.4
+mysql,"Read Committed, 4 swap threads",3,aborted swaps,0
+mysql,"Read Committed, 4 swap threads",3,total drift,0
+mysql,"Read Committed, 8 swap threads",1,correct sums,470
+mysql,"Read Committed, 8 swap threads",1,wrong sums,0
+mysql,"Read Committed, 8 swap threads",1,swaps/s,763.3
+mysql,"Read Committed, 8 swap threads",1,aborted swaps,0
+mysql,"Read Committed, 8 swap threads",1,total drift,0
+mysql,"Read Committed, 8 swap threads",2,correct sums,497
+mysql,"Read Committed, 8 swap threads",2,wrong sums,0
+mysql,"Read Committed, 8 swap threads",2,swaps/s,792.6
+mysql,"Read Committed, 8 swap threads",2,aborted swaps,0
+mysql,"Read Committed, 8 swap threads",2,total drift,0
+mysql,"Read Committed, 8 swap threads",3,correct sums,218
+mysql,"Read Committed, 8 swap threads",3,wrong sums,279
+mysql,"Read Committed, 8 swap threads",3,swaps/s,825.4
+mysql,"Read Committed, 8 swap threads",3,aborted swaps,0
+mysql,"Read Committed, 8 swap threads",3,total drift,-40070
+mysql,"Repeatable Read, 1 swap threads",1,correct sums,696
+mysql,"Repeatable Read, 1 swap threads",1,wrong sums,0
+mysql,"Repeatable Read, 1 swap threads",1,swaps/s,381.1
+mysql,"Repeatable Read, 1 swap threads",1,aborted swaps,0
+mysql,"Repeatable Read, 1 swap threads",1,total drift,0
+mysql,"Repeatable Read, 1 swap threads",2,correct sums,762
+mysql,"Repeatable Read, 1 swap threads",2,wrong sums,0
+mysql,"Repeatable Read, 1 swap threads",2,swaps/s,417.2
+mysql,"Repeatable Read, 1 swap threads",2,aborted swaps,0
+mysql,"Repeatable Read, 1 swap threads",2,total drift,0
+mysql,"Repeatable Read, 1 swap threads",3,correct sums,756
+mysql,"Repeatable Read, 1 swap threads",3,wrong sums,0
+mysql,"Repeatable Read, 1 swap threads",3,swaps/s,408.2
+mysql,"Repeatable Read, 1 swap threads",3,aborted swaps,0
+mysql,"Repeatable Read, 1 swap threads",3,total drift,0
+mysql,"Repeatable Read, 2 swap threads",1,correct sums,387
+mysql,"Repeatable Read, 2 swap threads",1,wrong sums,324
+mysql,"Repeatable Read, 2 swap threads",1,swaps/s,772.9
+mysql,"Repeatable Read, 2 swap threads",1,aborted swaps,0
+mysql,"Repeatable Read, 2 swap threads",1,total drift,28671
+mysql,"Repeatable Read, 2 swap threads",2,correct sums,224
+mysql,"Repeatable Read, 2 swap threads",2,wrong sums,458
+mysql,"Repeatable Read, 2 swap threads",2,swaps/s,711.9
+mysql,"Repeatable Read, 2 swap threads",2,aborted swaps,0
+mysql,"Repeatable Read, 2 swap threads",2,total drift,-66326
+mysql,"Repeatable Read, 2 swap threads",3,correct sums,634
+mysql,"Repeatable Read, 2 swap threads",3,wrong sums,0
+mysql,"Repeatable Read, 2 swap threads",3,swaps/s,684.1
+mysql,"Repeatable Read, 2 swap threads",3,aborted swaps,0
+mysql,"Repeatable Read, 2 swap threads",3,total drift,0
+mysql,"Repeatable Read, 4 swap threads",1,correct sums,583
+mysql,"Repeatable Read, 4 swap threads",1,wrong sums,0
+mysql,"Repeatable Read, 4 swap threads",1,swaps/s,877.4
+mysql,"Repeatable Read, 4 swap threads",1,aborted swaps,0
+mysql,"Repeatable Read, 4 swap threads",1,total drift,0
+mysql,"Repeatable Read, 4 swap threads",2,correct sums,584
+mysql,"Repeatable Read, 4 swap threads",2,wrong sums,0
+mysql,"Repeatable Read, 4 swap threads",2,swaps/s,848.4
+mysql,"Repeatable Read, 4 swap threads",2,aborted swaps,0
+mysql,"Repeatable Read, 4 swap threads",2,total drift,0
+mysql,"Repeatable Read, 4 swap threads",3,correct sums,157
+mysql,"Repeatable Read, 4 swap threads",3,wrong sums,402
+mysql,"Repeatable Read, 4 swap threads",3,swaps/s,841.5
+mysql,"Repeatable Read, 4 swap threads",3,aborted swaps,0
+mysql,"Repeatable Read, 4 swap threads",3,total drift,9068
+mysql,"Repeatable Read, 8 swap threads",1,correct sums,473
+mysql,"Repeatable Read, 8 swap threads",1,wrong sums,0
+mysql,"Repeatable Read, 8 swap threads",1,swaps/s,765.4
+mysql,"Repeatable Read, 8 swap threads",1,aborted swaps,0
+mysql,"Repeatable Read, 8 swap threads",1,total drift,0
+mysql,"Repeatable Read, 8 swap threads",2,correct sums,229
+mysql,"Repeatable Read, 8 swap threads",2,wrong sums,231
+mysql,"Repeatable Read, 8 swap threads",2,swaps/s,747.5
+mysql,"Repeatable Read, 8 swap threads",2,aborted swaps,0
+mysql,"Repeatable Read, 8 swap threads",2,total drift,-126577
+mysql,"Repeatable Read, 8 swap threads",3,correct sums,151
+mysql,"Repeatable Read, 8 swap threads",3,wrong sums,338
+mysql,"Repeatable Read, 8 swap threads",3,swaps/s,786.6
+mysql,"Repeatable Read, 8 swap threads",3,aborted swaps,0
+mysql,"Repeatable Read, 8 swap threads",3,total drift,-88637
+mysql,"Serializable, 1 swap threads",1,correct sums,260
+mysql,"Serializable, 1 swap threads",1,wrong sums,0
+mysql,"Serializable, 1 swap threads",1,swaps/s,86.6
+mysql,"Serializable, 1 swap threads",1,aborted swaps,0
+mysql,"Serializable, 1 swap threads",1,total drift,0
+mysql,"Serializable, 1 swap threads",2,correct sums,264
+mysql,"Serializable, 1 swap threads",2,wrong sums,0
+mysql,"Serializable, 1 swap threads",2,swaps/s,89.4
+mysql,"Serializable, 1 swap threads",2,aborted swaps,0
+mysql,"Serializable, 1 swap threads",2,total drift,0
+mysql,"Serializable, 1 swap threads",3,correct sums,272
+mysql,"Serializable, 1 swap threads",3,wrong sums,0
+mysql,"Serializable, 1 swap threads",3,swaps/s,92.3
+mysql,"Serializable, 1 swap threads",3,aborted swaps,0
+mysql,"Serializable, 1 swap threads",3,total drift,0
+mysql,"Serializable, 2 swap threads",1,correct sums,262
+mysql,"Serializable, 2 swap threads",1,wrong sums,0
+mysql,"Serializable, 2 swap threads",1,swaps/s,178.7
+mysql,"Serializable, 2 swap threads",1,aborted swaps,0
+mysql,"Serializable, 2 swap threads",1,total drift,0
+mysql,"Serializable, 2 swap threads",2,correct sums,262
+mysql,"Serializable, 2 swap threads",2,wrong sums,0
+mysql,"Serializable, 2 swap threads",2,swaps/s,180.3
+mysql,"Serializable, 2 swap threads",2,aborted swaps,0
+mysql,"Serializable, 2 swap threads",2,total drift,0
+mysql,"Serializable, 2 swap threads",3,correct sums,264
+mysql,"Serializable, 2 swap threads",3,wrong sums,0
+mysql,"Serializable, 2 swap threads",3,swaps/s,177.9
+mysql,"Serializable, 2 swap threads",3,aborted swaps,0
+mysql,"Serializable, 2 swap threads",3,total drift,0
+mysql,"Serializable, 4 swap threads",1,correct sums,238
+mysql,"Serializable, 4 swap threads",1,wrong sums,0
+mysql,"Serializable, 4 swap threads",1,swaps/s,305.5
+mysql,"Serializable, 4 swap threads",1,aborted swaps,0
+mysql,"Serializable, 4 swap threads",1,total drift,0
+mysql,"Serializable, 4 swap threads",2,correct sums,200
+mysql,"Serializable, 4 swap threads",2,wrong sums,0
+mysql,"Serializable, 4 swap threads",2,swaps/s,255.9
+mysql,"Serializable, 4 swap threads",2,aborted swaps,0
+mysql,"Serializable, 4 swap threads",2,total drift,0
+mysql,"Serializable, 4 swap threads",3,correct sums,239
+mysql,"Serializable, 4 swap threads",3,wrong sums,0
+mysql,"Serializable, 4 swap threads",3,swaps/s,299.3
+mysql,"Serializable, 4 swap threads",3,aborted swaps,0
+mysql,"Serializable, 4 swap threads",3,total drift,0
+mysql,"Serializable, 8 swap threads",1,correct sums,208
+mysql,"Serializable, 8 swap threads",1,wrong sums,0
+mysql,"Serializable, 8 swap threads",1,swaps/s,463.3
+mysql,"Serializable, 8 swap threads",1,aborted swaps,1
+mysql,"Serializable, 8 swap threads",1,total drift,0
+mysql,"Serializable, 8 swap threads",2,correct sums,217
+mysql,"Serializable, 8 swap threads",2,wrong sums,0
+mysql,"Serializable, 8 swap threads",2,swaps/s,475.1
+mysql,"Serializable, 8 swap threads",2,aborted swaps,0
+mysql,"Serializable, 8 swap threads",2,total drift,0
+mysql,"Serializable, 8 swap threads",3,correct sums,217
+mysql,"Serializable, 8 swap threads",3,wrong sums,0
+mysql,"Serializable, 8 swap threads",3,swaps/s,477.1
+mysql,"Serializable, 8 swap threads",3,aborted swaps,2
+mysql,"Serializable, 8 swap threads",3,total drift,0
+duckdb,"Snapshot, 1 swap threads",1,correct sums,5936
+duckdb,"Snapshot, 1 swap threads",1,wrong sums,0
+duckdb,"Snapshot, 1 swap threads",1,swaps/s,219.6
+duckdb,"Snapshot, 1 swap threads",1,aborted swaps,0
+duckdb,"Snapshot, 1 swap threads",1,total drift,0
+duckdb,"Snapshot, 1 swap threads",2,correct sums,5650
+duckdb,"Snapshot, 1 swap threads",2,wrong sums,0
+duckdb,"Snapshot, 1 swap threads",2,swaps/s,208.3
+duckdb,"Snapshot, 1 swap threads",2,aborted swaps,0
+duckdb,"Snapshot, 1 swap threads",2,total drift,0
+duckdb,"Snapshot, 1 swap threads",3,correct sums,5300
+duckdb,"Snapshot, 1 swap threads",3,wrong sums,0
+duckdb,"Snapshot, 1 swap threads",3,swaps/s,195.5
+duckdb,"Snapshot, 1 swap threads",3,aborted swaps,0
+duckdb,"Snapshot, 1 swap threads",3,total drift,0
+duckdb,"Snapshot, 2 swap threads",1,correct sums,4603
+duckdb,"Snapshot, 2 swap threads",1,wrong sums,0
+duckdb,"Snapshot, 2 swap threads",1,swaps/s,336.2
+duckdb,"Snapshot, 2 swap threads",1,aborted swaps,0
+duckdb,"Snapshot, 2 swap threads",1,total drift,0
+duckdb,"Snapshot, 2 swap threads",2,correct sums,4613
+duckdb,"Snapshot, 2 swap threads",2,wrong sums,0
+duckdb,"Snapshot, 2 swap threads",2,swaps/s,334.5
+duckdb,"Snapshot, 2 swap threads",2,aborted swaps,0
+duckdb,"Snapshot, 2 swap threads",2,total drift,0
+duckdb,"Snapshot, 2 swap threads",3,correct sums,4579
+duckdb,"Snapshot, 2 swap threads",3,wrong sums,0
+duckdb,"Snapshot, 2 swap threads",3,swaps/s,333.5
+duckdb,"Snapshot, 2 swap threads",3,aborted swaps,0
+duckdb,"Snapshot, 2 swap threads",3,total drift,0
+duckdb,"Snapshot, 4 swap threads",1,correct sums,2927
+duckdb,"Snapshot, 4 swap threads",1,wrong sums,0
+duckdb,"Snapshot, 4 swap threads",1,swaps/s,493.6
+duckdb,"Snapshot, 4 swap threads",1,aborted swaps,0
+duckdb,"Snapshot, 4 swap threads",1,total drift,0
+duckdb,"Snapshot, 4 swap threads",2,correct sums,2711
+duckdb,"Snapshot, 4 swap threads",2,wrong sums,0
+duckdb,"Snapshot, 4 swap threads",2,swaps/s,467.1
+duckdb,"Snapshot, 4 swap threads",2,aborted swaps,1
+duckdb,"Snapshot, 4 swap threads",2,total drift,0
+duckdb,"Snapshot, 4 swap threads",3,correct sums,2776
+duckdb,"Snapshot, 4 swap threads",3,wrong sums,0
+duckdb,"Snapshot, 4 swap threads",3,swaps/s,472.9
+duckdb,"Snapshot, 4 swap threads",3,aborted swaps,0
+duckdb,"Snapshot, 4 swap threads",3,total drift,0
+duckdb,"Snapshot, 8 swap threads",1,correct sums,699
+duckdb,"Snapshot, 8 swap threads",1,wrong sums,0
+duckdb,"Snapshot, 8 swap threads",1,swaps/s,253.1
+duckdb,"Snapshot, 8 swap threads",1,aborted swaps,1
+duckdb,"Snapshot, 8 swap threads",1,total drift,0
+duckdb,"Snapshot, 8 swap threads",2,correct sums,685
+duckdb,"Snapshot, 8 swap threads",2,wrong sums,0
+duckdb,"Snapshot, 8 swap threads",2,swaps/s,251.0
+duckdb,"Snapshot, 8 swap threads",2,aborted swaps,1
+duckdb,"Snapshot, 8 swap threads",2,total drift,0
+duckdb,"Snapshot, 8 swap threads",3,correct sums,694
+duckdb,"Snapshot, 8 swap threads",3,wrong sums,0
+duckdb,"Snapshot, 8 swap threads",3,swaps/s,255.1
+duckdb,"Snapshot, 8 swap threads",3,aborted swaps,2
+duckdb,"Snapshot, 8 swap threads",3,total drift,0
