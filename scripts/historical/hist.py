@@ -145,6 +145,12 @@ def drop(db, *tables):
         db.sql(f'DROP TABLE IF EXISTS {t}')
 
 
+def drop_pg_mv(db):
+    k = db.rows("SELECT relkind FROM pg_class WHERE relname = 'vendoroutstanding'")
+    if k and k[0][0] == 'm':
+        db.sql('DROP MATERIALIZED VIEW vendoroutstanding')
+
+
 def analyze(db, *tables):
     for t in tables:
         if db.kind == 'postgres':
@@ -361,7 +367,7 @@ def exp_matview(kind):
     out = get_out('matview')
     say(f'matview {kind}: loading {n} orders')
     if kind == 'postgres':
-        db.sql('DROP MATERIALIZED VIEW IF EXISTS vendoroutstanding')
+        drop_pg_mv(db)
     if kind == 'mysql':
         db.sql('DROP TRIGGER IF EXISTS orders_mv')
     drop(db, 'vendoroutstanding', 'orders', 'item')
@@ -414,8 +420,7 @@ def exp_matview(kind):
             db.sql('DROP TRIGGER orders_mv')
     if DROP_AFTER:
         if kind == 'postgres':
-            db.sql('DROP MATERIALIZED VIEW IF EXISTS vendoroutstanding')
-            db.sql('DROP TRIGGER IF EXISTS orders_mv ON orders')
+            drop_pg_mv(db)
         drop(db, 'vendoroutstanding', 'orders', 'item')
     db.close()
 
@@ -751,9 +756,13 @@ def exp_isolation(kind):
                 out.metric(kind, label, it, 'wrong sums', bad)
                 out.metric(kind, label, it, 'swaps/s', f'{swaps / el:.1f}')
                 out.metric(kind, label, it, 'aborted swaps', aborts)
-                # the swaps keep the total; a sum may only be wrong while they run
-                assert int(base.one('SELECT sum(balance) FROM accounts')) == total, 'balances lost'
-            say(f'  {kind:9s} {label:45s} correct {good}/{good + bad} sums, {swaps / el:.0f} swaps/s, {aborts} aborts')
+                # serializable swaps keep the total; at weaker levels concurrent swaps of a shared
+                # account can lose an update (the read-then-write anomaly). Record it, then reset.
+                drift = int(base.one('SELECT sum(balance) FROM accounts')) - int(total)
+                out.metric(kind, label, it, 'total drift', drift)
+                if drift:
+                    base.sql('UPDATE accounts SET balance = number + 1')
+            say(f'  {kind:9s} {label:45s} correct {good}/{good + bad} sums, {swaps / el:.0f} swaps/s, {aborts} aborts, drift {drift}')
     base.close()
 
 
