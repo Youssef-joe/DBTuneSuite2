@@ -137,6 +137,32 @@ def experiments(E, D):
          ("Q2", "select avg total_amount by passenger_count from trips"),
          ("Q3", "select count i by passenger_count, y:pickup_datetime.year from trips"),
          ("Q4", "`y xasc `c xdesc select c:count i by passenger_count, y:pickup_datetime.year, d:floor 0.5+trip_distance from trips")])
+    # experiments of the lecture notes with only historical results (scripts/historical); data in HIST_DATA
+    H = os.environ.get("HIST_DATA", f"{D}/hist")
+    import random
+    n = 10 ** E
+    keys = random.Random(101).sample(range(n), 100)
+    exps["hviews"] = (
+        [f"loadViews[{q_str(f'{H}/employee_{E}.csv')};{q_str(f'{H}/techdept.csv')}]"],
+        [("View (join)", [f"select dept from techlocation where ssnum={k}" for k in keys]),
+         ("Join written in the query", [f"select dept from (select from employee where ssnum={k}) ij techdept" for k in keys]),
+         ("Base table", [f"select dept from employee where ssnum={k}" for k in keys])])
+    exps["hsuperlin"] = (
+        [f"loadSales[{q_str(f'{H}/sales_{E}.csv')};{q_str(f'{H}/item_{E}.csv')};{q_str(f'{H}/customer_{E}.csv')};{q_str(f'{H}/store_{E}.csv')}]"],
+        [("Membership tests (in)", "splitIn[]"), ("Outer join (lj)", "splitLj[]")])
+    nm = 10 ** 5 if E == 5 else 10 ** 6
+    r = random.Random(1001)
+    rows = [f"({nm + 10 ** 7 + j}i;{r.randrange(int(0.4 * nm))}i;{r.randrange(1, 10)}i;{r.randrange(max(10, nm // 100))}i;`vendor{r.randrange(20)})" for j in range(1000)]
+    exps["hmatview"] = (
+        [f"loadMv[{q_str(f'{H}/orders_{E}.csv')};{q_str(f'{H}/mvitem_{E}.csv')}]"],
+        [("Query on the join", "vq[]"), ("Query on the materialized view", "0!vo"), ("Rebuild the materialized view", "`vo set vq[]"),
+         ("1000 inserts without maintenance", [f"`orders insert {x}" for x in rows]),
+         ("1000 inserts with incremental maintenance", [f"insMv[{x}]" for x in rows])])
+    qs = []
+    for qn, f in (("Q1", "q1[{li}]"), ("6-way join", "sixway[{li};{o};{c}]")):
+        for pct, (li, o, c) in ((100, ("lineitem", "orders", "customer")), (10, ("li10", "ord10", "cu10")), (1, ("li1", "ord1", "cu1"))):
+            qs.append((f"{qn} {'full data' if pct == 100 else f'{pct}pct sample'}", f.format(li=li, o=o, c=c)))
+    exps["happrox"] = ([f"loadApprox[{q_str(tpch)}]"], qs)
     return exps
 
 

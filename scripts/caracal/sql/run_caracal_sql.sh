@@ -170,6 +170,53 @@ Q
     done
   fi
   run $x;;
+hviews|hmatview|happrox)  # lecture-notes experiments with only historical results (scripts/historical; data: HIST_DATA)
+  H=${HIST_DATA:-$D/hist}
+  if [[ $x == hviews ]]; then
+    printf 'TABLE|employee|%s|,|0|ssnum|ssnum:INT,name:TEXT,dept:TEXT,salary:INT\nTABLE|techdept|%s|,|0|dept|dept:TEXT,manager:TEXT,location:TEXT\n' \
+      $H/employee_$E.csv $H/techdept.csv > $W/$x.spec
+    KEYS=$(python3 -c "import random; print(' '.join(map(str, random.Random(101).sample(range(10**$E), 100))))")
+    { echo "-- label: View (join)"; echo "-- native: viewjoin"
+      for k in $KEYS; do echo "SELECT techdept.dept FROM employee, techdept WHERE employee.dept = techdept.dept AND ssnum = $k;"; done
+      echo "-- label: Base table"; echo "-- native: viewbase"
+      for k in $KEYS; do echo "SELECT dept FROM employee WHERE ssnum = $k;"; done; } > $W/$x.sql
+  elif [[ $x == hmatview ]]; then
+    printf '%s\n' "TABLE|orders|$H/orders_$E.csv|,|0|ordernum|ordernum:INT,itemnum:INT,quantity:INT,storeid:INT,vendor:TEXT" \
+      "TABLE|item|$H/mvitem_$E.csv|,|0|itemnum|itemnum:INT,price:REAL" \
+      "DERIVED|vendoroutstanding|vendor|vendor:TEXT,amount:REAL|SELECT vendor, sum(quantity * price) FROM orders, item WHERE orders.itemnum = item.itemnum GROUP BY vendor" > $W/$x.spec
+    cat > $W/$x.sql <<'Q'
+-- label: Query on the join
+-- native: mvjoin
+SELECT orders.vendor, sum(orders.quantity * item.price) FROM orders, item WHERE orders.itemnum = item.itemnum GROUP BY orders.vendor;
+-- label: Query on the materialized view
+-- native: scan vendoroutstanding *
+SELECT * FROM vendoroutstanding;
+Q
+  else
+    ORD_COLS="o_orderkey:INT,o_custkey:INT,o_orderstatus:TEXT,o_totalprice:REAL,o_orderdate:TEXT,o_orderpriority:TEXT,o_clerk:TEXT,o_shippriority:INT,o_comment:TEXT"
+    CU_COLS="c_custkey:INT,c_name:TEXT,c_address:TEXT,c_nationkey:INT,c_phone:TEXT,c_acctbal:REAL,c_mktsegment:TEXT,c_comment:TEXT"
+    { echo "TABLE|region|$T/region.tbl|pipe|0|r_regionkey|r_regionkey:INT,r_name:TEXT,r_comment:TEXT"
+      echo "TABLE|nation|$T/nation.tbl|pipe|0|n_nationkey|n_nationkey:INT,n_name:TEXT,n_regionkey:INT,n_comment:TEXT"
+      echo "TABLE|supplier|$T/supplier.tbl|pipe|0|s_suppkey|s_suppkey:INT,s_name:TEXT,s_address:TEXT,s_nationkey:INT,s_phone:TEXT,s_acctbal:REAL,s_comment:TEXT"
+      echo "TABLE|customer|$T/customer.tbl|pipe|0|c_custkey|$CU_COLS"
+      echo "TABLE|orders|$T/orders.tbl|pipe|0|o_orderkey|$ORD_COLS"
+      echo "TABLE|lineitem|$T/lineitem.tbl|pipe|0|l_orderkey,l_linenumber|$LI_COLS"
+      for p in 1 10; do m=$((100 / p))
+        echo "DERIVED|li$p|l_orderkey,l_linenumber|$LI_COLS|SELECT * FROM lineitem WHERE l_orderkey % $m = 0"
+        echo "DERIVED|ord$p|o_orderkey|$ORD_COLS|SELECT * FROM orders WHERE o_orderkey % $m = 0"
+        echo "DERIVED|cu$p|c_custkey|$CU_COLS|SELECT * FROM customer WHERE c_custkey IN (SELECT o_custkey FROM ord$p)"
+      done; } > $W/$x.spec
+    : > $W/$x.sql
+    for p in 100 10 1; do
+      [[ $p == 100 ]] && { li=lineitem; o=orders; c=customer; lab="full data"; } || { li=li$p; o=ord$p; c=cu$p; lab="${p}pct sample"; }
+      printf -- '-- label: Q1 %s\n-- native: tpchq1 %s\nSELECT l_returnflag, l_linestatus, count(*) FROM %s WHERE l_shipdate <= '"'"'1998-08-03'"'"' GROUP BY 1, 2;\n' "$lab" $li $li >> $W/$x.sql
+    done
+    for p in 100 10 1; do
+      [[ $p == 100 ]] && { li=lineitem; o=orders; c=customer; lab="full data"; } || { li=li$p; o=ord$p; c=cu$p; lab="${p}pct sample"; }
+      printf -- '-- label: 6-way join %s\n-- native: sixway %s %s %s\nSELECT 1;\n' "$lab" $li $o $c >> $W/$x.sql
+    done
+  fi
+  run $x;;
 taxi)  # NYC Taxi Q1-Q4 (scripts/nyc_taxi) on data_dir/taxi_10_E.csv; native plans "taxi 1".."taxi 4" (hash grouping in C++).
         # Caracal keeps the timestamps as text: SQLite's strftime parses them, DuckDB casts them.
   echo "TABLE|trips|$D/taxi_10_$E.csv|,|1|trip_id|trip_id:INT,vendor_name:TEXT,pickup_datetime:TEXT,dropoff_datetime:TEXT,passenger_count:INT,trip_distance:REAL,payment_type:TEXT,fare_amount:REAL,tip_amount:REAL,total_amount:REAL" > $W/taxi.spec
