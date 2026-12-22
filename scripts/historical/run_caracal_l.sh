@@ -17,6 +17,8 @@ for E in 5 7; do
   python3 $H/hist.py $E $R gen
   if [[ ${SKIP_CARACAL:-0} != 1 ]]; then
     say "10^$E: Caracal"
+    # free and defragment memory first: after the SQL runs the page cache can leave too few 2 MB pages
+    sync; python3 $H/squeeze_cache.py; sleep 2
     for i in 1 2 3 4 5 6; do ${HUGE_CMD}$HUGE_PAGES > /dev/null 2>&1; (( $(hp_total) >= HUGE_PAGES )) && break; sync; sleep 5; done
     echo "huge pages: $(hp_total)"
     pkill -f "[a]ssembly.dest/out.jar"; sleep 1; $CARACAL_CONTROLLER > /dev/null 2>&1
@@ -26,6 +28,7 @@ for E in 5 7; do
     grep -h "native\|abort\|exit" $R/caracal/*.log | grep -v "^\s*$" | head -30
     pkill -f "[a]ssembly.dest/out.jar"; ${HUGE_CMD}0 > /dev/null 2>&1
   fi
+  [[ ${SKIP_L:-0} == 1 ]] && continue
   say "10^$E: L"
   mkdir -p $R/l
   (cd $L_HOME && nohup ./l_l64 -p 5001 -s 8 -q > $R/l/l_server.log 2>&1 < /dev/null &); sleep 2
