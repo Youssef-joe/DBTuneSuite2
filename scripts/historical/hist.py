@@ -31,6 +31,7 @@ RUNS = int(os.environ.get('RUNS', '11'))           # query experiments: 11 runs,
 TRUNS = int(os.environ.get('TRUNS', '3'))          # throughput experiments: 3 runs each
 DUR = float(os.environ.get('DURATION', '10'))      # isolation: seconds per run
 THREADS = [int(x) for x in os.environ.get('THREADS', '1 2 4 8').split()]
+DROP_AFTER = os.environ.get('DROP_AFTER', '1') == '1'   # drop each experiment's tables when it is done (disk space)
 WORK = os.environ.get('HIST_DATA') or os.path.join(OUT, 'work')   # generated data (HIST_DATA: keep it for L and Caracal)
 os.makedirs(WORK, exist_ok=True)
 DBNAME = f'hist{E}'
@@ -265,6 +266,8 @@ def exp_views(kind):
     f2 = timed_runs(out, db, 'Base table', batch(f'SELECT dept FROM employee WHERE ssnum = {p}'))
     out.metric(kind, 'View (join)', RUNS, 'rows', f1)
     out.metric(kind, 'Base table', RUNS, 'rows', f2)
+    if DROP_AFTER:
+        db.sql('DROP VIEW techlocation'); drop(db, 'employee', 'techdept')
     db.close()
 
 
@@ -332,6 +335,8 @@ def exp_superlin(kind):
         out.metric(kind, label, RUNS, 'successful', db.one('SELECT count(*) FROM successfulsales'))
         out.metric(kind, label, RUNS, 'unsuccessful', db.one('SELECT count(*) FROM unsuccessfulsales'))
     reset()
+    if DROP_AFTER:
+        drop(db, 'sales', 'item', 'customer', 'store', 'successfulsales', 'unsuccessfulsales', 'tempsales')
     db.close()
 
 
@@ -407,6 +412,11 @@ def exp_matview(kind):
         out.metric(kind, 'incremental maintenance', RUNS, 'max relative error', max(abs(mv[v] - ex[v]) / ex[v] for v in ex))
         if kind == 'mysql':
             db.sql('DROP TRIGGER orders_mv')
+    if DROP_AFTER:
+        if kind == 'postgres':
+            db.sql('DROP MATERIALIZED VIEW IF EXISTS vendoroutstanding')
+            db.sql('DROP TRIGGER IF EXISTS orders_mv ON orders')
+        drop(db, 'vendoroutstanding', 'orders', 'item')
     db.close()
 
 
@@ -491,6 +501,8 @@ def exp_approx(kind):
                 err = max([(abs(a - b) / abs(b) if b else 0) for k in ex if k in vals for a, b in zip(vals[k], ex[k])], default=float('nan'))
                 out.metric(kind, label, RUNS, 'max relative error', f'{err:.4f}')
                 out.metric(kind, label, RUNS, 'groups missing', sum(1 for k in ex if k not in vals))
+    if DROP_AFTER:
+        drop(db, *TPCH_COLS, 'li1', 'ord1', 'cu1', 'li10', 'ord10', 'cu10')
     db.close()
 
 
