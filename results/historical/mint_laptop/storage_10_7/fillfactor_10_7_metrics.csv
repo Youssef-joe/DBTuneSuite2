@@ -1,0 +1,9 @@
+dbms,label,iteration,metric,value
+postgres,usage factor 100%,1,table MB,176
+postgres,usage factor 75%,1,table MB,235
+postgres,usage factor 50%,1,table MB,356
+postgres,usage factor 25%,1,table MB,725
+mysql,usage factor 100%,1,table MB,201.7500
+mysql,usage factor 75%,1,table MB,252.8750
+mysql,usage factor 50%,1,table MB,382.9844
+mysql,usage factor 25%,1,table MB,787.0000

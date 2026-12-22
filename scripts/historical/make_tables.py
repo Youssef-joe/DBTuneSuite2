@@ -268,6 +268,93 @@ for metric, what in (('correct', 'Share of the summation queries that returned t
         'DuckDB offers only snapshot isolation. Caracal and L do not apply (see the text).',
         ['Setting', 'PostgreSQL', 'MySQL', 'DuckDB'], body, 4))
 
+# ------------------------------------------------------------------ storage experiments (storage.py; laptop only)
+SB = os.path.join(ROOT, 'mint_laptop', 'storage_10_7')
+SNAME = 'Mint laptop (4 cores / 8 threads, 7.5 GB, NVMe SSD)'
+
+
+def smetric(exp):
+    return read_metrics(os.path.join(SB, f'{exp}_10_7_metrics.csv'))
+
+
+def stimes(exp):
+    return read_times(os.path.join(SB, f'{exp}_10_7.csv'), drop_first=False)
+
+
+if os.path.isdir(SB):
+    mt = smetric('groupcommit')
+    gen = [('No delay (default)', {'postgres': 'commit_delay 0', 'mysql': 'group commit delay 0', 'duckdb': 'default'}),
+           ('Delay of 100 $\\mu$s', {'postgres': 'commit_delay 100 us', 'mysql': 'group commit delay 100 us'}),
+           ('Delay of 1000 $\\mu$s', {'postgres': 'commit_delay 1000 us', 'mysql': 'group commit delay 1000 us'}),
+           ('No wait for the log', {'postgres': 'synchronous_commit off', 'mysql': 'flush log at commit off (2)'})]
+    body = []
+    for rl, sel in gen:
+        for nt in (1, 4, 16):
+            th = f'{nt} thread{"s" if nt > 1 else ""}'
+            cells = []
+            for sy, _ in SYS3:
+                v = mt.get((sy, f'{sel[sy]}, {th}', 'throughput (tx/s)')) if sy in sel else None
+                cells.append(cell(v) if v else '--')
+            body.append(f'{rl}, {th} & ' + ' & '.join(cells) + ' \\\\')
+    out.append(table('groupcommit', 'Group commit: throughput of 20{,}000 single-row insert transactions, in transactions per second, mean (standard deviation) of 3 runs',
+        f'{SNAME}. Delay: PostgreSQL \\texttt{{commit\\_delay}} (with \\texttt{{commit\\_siblings}} 1), MySQL \\texttt{{binlog\\_group\\_commit\\_sync\\_delay}}. '
+        'No wait for the log: PostgreSQL \\texttt{synchronous\\_commit = off}; MySQL \\texttt{innodb\\_flush\\_log\\_at\\_trx\\_commit = 2} and \\texttt{sync\\_binlog = 0}. '
+        'DuckDB has no group-commit setting.', ['Setting'] + [n for _, n in SYS3], body, 4))
+
+    mt = smetric('checkpoint')
+    sel = {'Frequent checkpoints': {'postgres': 'frequent checkpoints (max_wal_size 32MB, timeout 30s)', 'mysql': 'small redo log (8MB)', 'duckdb': 'checkpoint threshold 1MB'},
+           'Rare checkpoints': {'postgres': 'rare checkpoints (max_wal_size 8GB, timeout 1h)', 'mysql': 'large redo log (1GB)', 'duckdb': 'checkpoint threshold 1GB'}}
+    body = []
+    for rl, m in sel.items():
+        body.append(f'{rl} & ' + ' & '.join(cell(mt.get((sy, m[sy], 'throughput (tx/s)'))) or '--' for sy, _ in SYS3) + ' \\\\')
+    for rl, m in sel.items():
+        v = mt.get(('postgres', m['postgres'], 'checkpoints'))
+        body.append(f'PostgreSQL checkpoints per run, {rl.lower()} & {cell(v, sd=False) if v else "--"} & & \\\\')
+    out.append(table('checkpoint', 'Checkpoints: throughput of single-row updates by 4 threads on $10^6$ accounts, in transactions per second, mean (standard deviation) of 3 runs of 30 seconds',
+        f'{SNAME}. Frequent: PostgreSQL \\texttt{{max\\_wal\\_size}} 32 MB and \\texttt{{checkpoint\\_timeout}} 30 s; MySQL \\texttt{{innodb\\_redo\\_log\\_capacity}} 8 MB; '
+        'DuckDB \\texttt{checkpoint\\_threshold} 1 MB. Rare: 8 GB and 1 hour; 1 GB; 1 GB.', ['Setting'] + [n for _, n in SYS3], body, 4))
+
+    mt = smetric('bufsize')
+    sizes = sorted({k[1].split('buffer ')[1] for k in mt if 'buffer ' in k[1]}, key=lambda x: float(x[:-2]) * (1024 if x.endswith('GB') else 1))
+    body = []
+    for qn in ('Scan query', 'Multipoint query'):
+        for sz in sizes:
+            body.append(f'{qn}, buffer {sz} & ' + ' & '.join(cell(mt.get((sy, f'{qn}, buffer {sz}', 'queries/s'))) or '--' for sy, _ in SYS3) + ' \\\\')
+    tsz = ' and '.join(f'{n} {int(mt[(sy, "table size", "MB")][0])} MB' for sy, n in SYS3[:2] if (sy, 'table size', 'MB') in mt)
+    out.append(table('bufsize', 'Buffer size: throughput of scan and multipoint queries on a warm buffer, in queries per second, mean (standard deviation) of 3 runs of 5 queries',
+        f'{SNAME}. \\texttt{{employees}} with $10^7$ rows, clustered on \\texttt{{lat}} (10 values); table size {tsz}. Buffer: PostgreSQL \\texttt{{shared\\_buffers}}, '
+        'MySQL \\texttt{innodb\\_buffer\\_pool\\_size}, DuckDB \\texttt{memory\\_limit}. Scan: \\texttt{SELECT sum(long) FROM employees}; multipoint: the rows of one value of '
+        '\\texttt{lat} (10\\% of the table), aggregated so that no rows are sent to the client. PostgreSQL and DuckDB read through the OS page cache, MySQL does not (\\texttt{O\\_DIRECT}).',
+        ['Setting'] + [n for _, n in SYS3], body, 4))
+
+    t = stimes('prefetch')
+    body = []
+    for sy, n in (('mysql', 'MySQL, full scan'), ('postgres', 'PostgreSQL, bitmap heap scan')):
+        labs = [k[1] for k in t if k[0] == sy]
+        if labs:
+            body.append(f'\\multicolumn{{2}}{{l}}{{\\textit{{{n}}}}} \\\\')
+            for l in labs:
+                body.append(f'{l.replace("_", chr(92) + "_")} & {cell(t[(sy, l)])} \\\\')
+    out.append(table('prefetch', 'Prefetching: cold query time on TPC-H \\texttt{lineitem} ($6 \\times 10^6$ rows), in seconds, mean (standard deviation) of 3 runs',
+        f'{SNAME}. Before each run the system is restarted and its files are dropped from the OS page cache. MySQL: \\texttt{{SELECT avg(l\\_discount) FROM lineitem}} '
+        'with \\texttt{innodb\\_read\\_ahead\\_threshold} (the number of pages of an extent read in sequence that triggers reading the next extent; 0 is the most aggressive) '
+        'or random read-ahead. PostgreSQL 16 prefetches only for bitmap heap scans: \\texttt{avg(l\\_discount)} of the rows with \\texttt{l\\_partkey} $<$ 4000 (2\\% of the rows, '
+        'spread over the table) with \\texttt{effective\\_io\\_concurrency}.', ['Setting', 'Time (s)'], body, 2))
+
+    t, mt = stimes('fillfactor'), smetric('fillfactor')
+    body = []
+    for ff in (100, 75, 50, 25):
+        l = f'usage factor {ff}%'
+        cells = []
+        for sy in ('postgres', 'mysql'):
+            sz = mt.get((sy, l, 'table MB'))
+            cells += [f'{sz[0]:.0f}' if sz else '--', cell(t.get((sy, l + ', cold'))) or '--', cell(t.get((sy, l + ', warm'))) or '--']
+        body.append(f'{ff}\\% & ' + ' & '.join(cells) + ' \\\\')
+    out.append(table('fillfactor', 'Usage factor: size of \\texttt{lineitem} ($1.2 \\times 10^6$ rows) and time of a full scan, cold and warm, in seconds, mean (standard deviation) of 3 runs',
+        f'{SNAME}. PostgreSQL: \\texttt{{fillfactor}} of the heap. MySQL: \\texttt{{innodb\\_fill\\_factor}}, applied when the clustered index is rebuilt after the load. '
+        'Query: \\texttt{SELECT avg(l\\_discount) FROM lineitem}.',
+        ['Usage', 'PG MB', 'PG cold', 'PG warm', 'MySQL MB', 'MySQL cold', 'MySQL warm'], body, 7))
+
 path = os.path.join(ROOT, 'historical_tables.tex')
 with open(path, 'w') as f:
     f.write('% generated by scripts/historical/make_tables.py\n' + '\n'.join(out))

@@ -1,0 +1,19 @@
+dbms,label,iteration,execution_time,response_time
+postgres,"frequent checkpoints (max_wal_size 32MB, timeout 30s)",1,0,30.017228
+postgres,"frequent checkpoints (max_wal_size 32MB, timeout 30s)",2,0,30.000839
+postgres,"frequent checkpoints (max_wal_size 32MB, timeout 30s)",3,0,30.000834
+postgres,"rare checkpoints (max_wal_size 8GB, timeout 1h)",1,0,30.000659
+postgres,"rare checkpoints (max_wal_size 8GB, timeout 1h)",2,0,30.000736
+postgres,"rare checkpoints (max_wal_size 8GB, timeout 1h)",3,0,30.000827
+mysql,small redo log (8MB),1,0,30.002541
+mysql,small redo log (8MB),2,0,30.150415
+mysql,small redo log (8MB),3,0,30.002713
+mysql,large redo log (1GB),1,0,30.001925
+mysql,large redo log (1GB),2,0,30.394294
+mysql,large redo log (1GB),3,0,30.001190
+duckdb,checkpoint threshold 1MB,1,0,30.003718
+duckdb,checkpoint threshold 1MB,2,0,30.053119
+duckdb,checkpoint threshold 1MB,3,0,30.003838
+duckdb,checkpoint threshold 1GB,1,0,30.052583
+duckdb,checkpoint threshold 1GB,2,0,30.003301
+duckdb,checkpoint threshold 1GB,3,0,30.047461

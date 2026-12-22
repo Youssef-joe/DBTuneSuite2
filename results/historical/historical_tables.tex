@@ -394,3 +394,118 @@ Serializable, 8 threads & 0 (0) & 0 (0) & -- \\
 \bottomrule
 \end{tabular}}
 \end{table}
+
+\begin{table}[H]
+\centering
+\caption{Group commit: throughput of 20{,}000 single-row insert transactions, in transactions per second, mean (standard deviation) of 3 runs. Mint laptop (4 cores / 8 threads, 7.5 GB, NVMe SSD). Delay: PostgreSQL \texttt{commit\_delay} (with \texttt{commit\_siblings} 1), MySQL \texttt{binlog\_group\_commit\_sync\_delay}. No wait for the log: PostgreSQL \texttt{synchronous\_commit = off}; MySQL \texttt{innodb\_flush\_log\_at\_trx\_commit = 2} and \texttt{sync\_binlog = 0}. DuckDB has no group-commit setting. ``--'': does not apply or did not run; ``mem'': did not fit in memory.}
+\label{tab:hist-groupcommit}
+\footnotesize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrr}
+\toprule
+Setting & PostgreSQL & MySQL & DuckDB \\
+\midrule
+No delay (default), 1 thread & 1720 (8.65) & 382 (97.9) & 432 (126) \\
+No delay (default), 4 threads & 3794 (14.6) & 742 (263) & 612 (234) \\
+No delay (default), 16 threads & 16041 (327) & 2634 (1327) & 627 (162) \\
+Delay of 100 $\mu$s, 1 thread & 1633 (140) & 259 (30.4) & -- \\
+Delay of 100 $\mu$s, 4 threads & 4990 (36.7) & 981 (431) & -- \\
+Delay of 100 $\mu$s, 16 threads & 12246 (86.9) & 2488 (1133) & -- \\
+Delay of 1000 $\mu$s, 1 thread & 1761 (28.3) & 214 (14.8) & -- \\
+Delay of 1000 $\mu$s, 4 threads & 2307 (11.4) & 699 (301) & -- \\
+Delay of 1000 $\mu$s, 16 threads & 8501 (55.4) & 3131 (123) & -- \\
+No wait for the log, 1 thread & 15771 (747) & 2091 (1517) & -- \\
+No wait for the log, 4 threads & 29779 (424) & 8165 (78.1) & -- \\
+No wait for the log, 16 threads & 24052 (266) & 7542 (89.5) & -- \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Checkpoints: throughput of single-row updates by 4 threads on $10^6$ accounts, in transactions per second, mean (standard deviation) of 3 runs of 30 seconds. Mint laptop (4 cores / 8 threads, 7.5 GB, NVMe SSD). Frequent: PostgreSQL \texttt{max\_wal\_size} 32 MB and \texttt{checkpoint\_timeout} 30 s; MySQL \texttt{innodb\_redo\_log\_capacity} 8 MB; DuckDB \texttt{checkpoint\_threshold} 1 MB. Rare: 8 GB and 1 hour; 1 GB; 1 GB. ``--'': does not apply or did not run; ``mem'': did not fit in memory.}
+\label{tab:hist-checkpoint}
+\footnotesize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrr}
+\toprule
+Setting & PostgreSQL & MySQL & DuckDB \\
+\midrule
+Frequent checkpoints & 2886 (850) & 830 (317) & 543 (44.3) \\
+Rare checkpoints & 3716 (38.4) & 610 (180) & 503 (73.8) \\
+PostgreSQL checkpoints per run, frequent checkpoints & 51.3 & & \\
+PostgreSQL checkpoints per run, rare checkpoints & 0 & & \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Buffer size: throughput of scan and multipoint queries on a warm buffer, in queries per second, mean (standard deviation) of 3 runs of 5 queries. Mint laptop (4 cores / 8 threads, 7.5 GB, NVMe SSD). \texttt{employees} with $10^7$ rows, clustered on \texttt{lat} (10 values); table size PostgreSQL 640 MB and MySQL 572 MB. Buffer: PostgreSQL \texttt{shared\_buffers}, MySQL \texttt{innodb\_buffer\_pool\_size}, DuckDB \texttt{memory\_limit}. Scan: \texttt{SELECT sum(long) FROM employees}; multipoint: the rows of one value of \texttt{lat} (10\% of the table), aggregated so that no rows are sent to the client. PostgreSQL and DuckDB read through the OS page cache, MySQL does not (\texttt{O\_DIRECT}). ``--'': does not apply or did not run; ``mem'': did not fit in memory.}
+\label{tab:hist-bufsize}
+\footnotesize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrr}
+\toprule
+Setting & PostgreSQL & MySQL & DuckDB \\
+\midrule
+Scan query, buffer 64MB & 3.70 (0.0603) & 0.510 (0.0100) & 442 (9.46) \\
+Scan query, buffer 128MB & 3.54 (0.0306) & 0.500 (0.0100) & 439 (6.14) \\
+Scan query, buffer 256MB & 3.46 (0.0802) & 0.457 (0.00577) & 443 (3.20) \\
+Scan query, buffer 512MB & 3.46 (0.0500) & 0.380 (0) & 440 (4.15) \\
+Scan query, buffer 1GB & 3.12 (0.00577) & 0.937 (0.00577) & 443 (11.3) \\
+Scan query, buffer 2GB & 3.24 (0.0265) & 0.860 (0.0265) & 442 (8.23) \\
+Multipoint query, buffer 64MB & 8.74 (0.01000) & 2.72 (0.0173) & 106 (5.62) \\
+Multipoint query, buffer 128MB & 8.78 (0.388) & 2.90 (0.0557) & 103 (5.02) \\
+Multipoint query, buffer 256MB & 8.46 (0.118) & 2.94 (0.190) & 104 (4.65) \\
+Multipoint query, buffer 512MB & 8.20 (0.177) & 3.51 (0.632) & 104 (4.79) \\
+Multipoint query, buffer 1GB & 7.71 (0.531) & 4.01 (0.0700) & 103 (5.67) \\
+Multipoint query, buffer 2GB & 7.84 (0.511) & 3.56 (0.0346) & 102 (3.67) \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Prefetching: cold query time on TPC-H \texttt{lineitem} ($6 \times 10^6$ rows), in seconds, mean (standard deviation) of 3 runs. Mint laptop (4 cores / 8 threads, 7.5 GB, NVMe SSD). Before each run the system is restarted and its files are dropped from the OS page cache. MySQL: \texttt{SELECT avg(l\_discount) FROM lineitem} with \texttt{innodb\_read\_ahead\_threshold} (the number of pages of an extent read in sequence that triggers reading the next extent; 0 is the most aggressive) or random read-ahead. PostgreSQL 16 prefetches only for bitmap heap scans: \texttt{avg(l\_discount)} of the rows with \texttt{l\_partkey} $<$ 4000 (2\% of the rows, spread over the table) with \texttt{effective\_io\_concurrency}. ``--'': does not apply or did not run; ``mem'': did not fit in memory.}
+\label{tab:hist-prefetch}
+\footnotesize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lr}
+\toprule
+Setting & Time (s) \\
+\midrule
+\multicolumn{2}{l}{\textit{MySQL, full scan}} \\
+read-ahead threshold 0 & 2.93 (0.0228) \\
+read-ahead threshold 16 & 1.49 (0.0596) \\
+read-ahead threshold 32 & 1.58 (0.143) \\
+read-ahead threshold 56 & 1.76 (0.102) \\
+read-ahead threshold 64 & 1.57 (0.133) \\
+random read-ahead on & 1.52 (0.0668) \\
+\multicolumn{2}{l}{\textit{PostgreSQL, bitmap heap scan}} \\
+effective\_io\_concurrency 0 & 1.83 (0.0287) \\
+effective\_io\_concurrency 1 & 1.57 (0.00871) \\
+effective\_io\_concurrency 8 & 1.31 (0.0307) \\
+effective\_io\_concurrency 32 & 1.06 (0.00943) \\
+effective\_io\_concurrency 128 & 1.15 (0.00872) \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Usage factor: size of \texttt{lineitem} ($1.2 \times 10^6$ rows) and time of a full scan, cold and warm, in seconds, mean (standard deviation) of 3 runs. Mint laptop (4 cores / 8 threads, 7.5 GB, NVMe SSD). PostgreSQL: \texttt{fillfactor} of the heap. MySQL: \texttt{innodb\_fill\_factor}, applied when the clustered index is rebuilt after the load. Query: \texttt{SELECT avg(l\_discount) FROM lineitem}. ``--'': does not apply or did not run; ``mem'': did not fit in memory.}
+\label{tab:hist-fillfactor}
+\footnotesize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Usage & PG MB & PG cold & PG warm & MySQL MB & MySQL cold & MySQL warm \\
+\midrule
+100\% & 176 & 0.271 (0.000879) & 0.0667 (0.00336) & 202 & 0.732 (0.00702) & 0.658 (0.00841) \\
+75\% & 235 & 0.343 (0.00185) & 0.0672 (0.00250) & 253 & 1.15 (0.0382) & 0.839 (0.0531) \\
+50\% & 356 & 0.557 (0.0678) & 0.0845 (0.00387) & 383 & 1.21 (0.0136) & 1.12 (0.00613) \\
+25\% & 725 & 1.09 (0.151) & 0.122 (0.00369) & 787 & 2.36 (0.0312) & 1.98 (0.0168) \\
+\bottomrule
+\end{tabular}}
+\end{table}

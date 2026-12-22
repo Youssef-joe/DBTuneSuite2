@@ -1,0 +1,82 @@
+dbms,label,iteration,execution_time,response_time
+postgres,"commit_delay 0, 1 thread",1,0,11.624253
+postgres,"commit_delay 0, 1 thread",2,0,11.567825
+postgres,"commit_delay 0, 1 thread",3,0,11.684790
+postgres,"commit_delay 0, 4 threads",1,0,5.283164
+postgres,"commit_delay 0, 4 threads",2,0,5.248431
+postgres,"commit_delay 0, 4 threads",3,0,5.283717
+postgres,"commit_delay 0, 16 threads",1,0,1.224878
+postgres,"commit_delay 0, 16 threads",2,0,1.275023
+postgres,"commit_delay 0, 16 threads",3,0,1.241479
+postgres,"commit_delay 100 us, 1 thread",1,0,12.091379
+postgres,"commit_delay 100 us, 1 thread",2,0,13.475413
+postgres,"commit_delay 100 us, 1 thread",3,0,11.355583
+postgres,"commit_delay 100 us, 4 threads",1,0,3.979269
+postgres,"commit_delay 100 us, 4 threads",2,0,4.007785
+postgres,"commit_delay 100 us, 4 threads",3,0,4.038183
+postgres,"commit_delay 100 us, 16 threads",1,0,1.621823
+postgres,"commit_delay 100 us, 16 threads",2,0,1.633008
+postgres,"commit_delay 100 us, 16 threads",3,0,1.644991
+postgres,"commit_delay 1000 us, 1 thread",1,0,11.231146
+postgres,"commit_delay 1000 us, 1 thread",2,0,11.570258
+postgres,"commit_delay 1000 us, 1 thread",3,0,11.277337
+postgres,"commit_delay 1000 us, 4 threads",1,0,8.704837
+postgres,"commit_delay 1000 us, 4 threads",2,0,8.683674
+postgres,"commit_delay 1000 us, 4 threads",3,0,8.622373
+postgres,"commit_delay 1000 us, 16 threads",1,0,2.369075
+postgres,"commit_delay 1000 us, 16 threads",2,0,2.338681
+postgres,"commit_delay 1000 us, 16 threads",3,0,2.350055
+postgres,"synchronous_commit off, 1 thread",1,0,1.240079
+postgres,"synchronous_commit off, 1 thread",2,0,1.229054
+postgres,"synchronous_commit off, 1 thread",3,0,1.341139
+postgres,"synchronous_commit off, 4 threads",1,0,0.661119
+postgres,"synchronous_commit off, 4 threads",2,0,0.674521
+postgres,"synchronous_commit off, 4 threads",3,0,0.679490
+postgres,"synchronous_commit off, 16 threads",1,0,0.821094
+postgres,"synchronous_commit off, 16 threads",2,0,0.836006
+postgres,"synchronous_commit off, 16 threads",3,0,0.837698
+mysql,"group commit delay 0, 1 thread",1,0,40.814492
+mysql,"group commit delay 0, 1 thread",2,0,66.823308
+mysql,"group commit delay 0, 1 thread",3,0,56.093815
+mysql,"group commit delay 0, 4 threads",1,0,41.717853
+mysql,"group commit delay 0, 4 threads",2,0,19.888408
+mysql,"group commit delay 0, 4 threads",3,0,26.975005
+mysql,"group commit delay 0, 16 threads",1,0,6.518283
+mysql,"group commit delay 0, 16 threads",2,0,17.473277
+mysql,"group commit delay 0, 16 threads",3,0,5.420231
+mysql,"group commit delay 100 us, 1 thread",1,0,69.946075
+mysql,"group commit delay 100 us, 1 thread",2,0,88.444260
+mysql,"group commit delay 100 us, 1 thread",3,0,75.392581
+mysql,"group commit delay 100 us, 4 threads",1,0,16.327523
+mysql,"group commit delay 100 us, 4 threads",2,0,41.316532
+mysql,"group commit delay 100 us, 4 threads",3,0,16.195551
+mysql,"group commit delay 100 us, 16 threads",1,0,6.439589
+mysql,"group commit delay 100 us, 16 threads",2,0,16.933813
+mysql,"group commit delay 100 us, 16 threads",3,0,6.291996
+mysql,"group commit delay 1000 us, 1 thread",1,0,97.205024
+mysql,"group commit delay 1000 us, 1 thread",2,0,86.574423
+mysql,"group commit delay 1000 us, 1 thread",3,0,97.524968
+mysql,"group commit delay 1000 us, 4 threads",1,0,44.108694
+mysql,"group commit delay 1000 us, 4 threads",2,0,19.335544
+mysql,"group commit delay 1000 us, 4 threads",3,0,32.772159
+mysql,"group commit delay 1000 us, 16 threads",1,0,6.641239
+mysql,"group commit delay 1000 us, 16 threads",2,0,6.139359
+mysql,"group commit delay 1000 us, 16 threads",3,0,6.400945
+mysql,"flush log at commit off (2), 1 thread",1,0,18.159955
+mysql,"flush log at commit off (2), 1 thread",2,0,14.984733
+mysql,"flush log at commit off (2), 1 thread",3,0,5.210721
+mysql,"flush log at commit off (2), 4 threads",1,0,2.450536
+mysql,"flush log at commit off (2), 4 threads",2,0,2.425663
+mysql,"flush log at commit off (2), 4 threads",3,0,2.472420
+mysql,"flush log at commit off (2), 16 threads",1,0,2.688098
+mysql,"flush log at commit off (2), 16 threads",2,0,2.638103
+mysql,"flush log at commit off (2), 16 threads",3,0,2.629456
+duckdb,"default, 1 thread",1,0,39.282025
+duckdb,"default, 1 thread",2,0,39.868130
+duckdb,"default, 1 thread",3,0,69.749881
+duckdb,"default, 4 threads",1,0,35.760989
+duckdb,"default, 4 threads",2,0,23.054911
+duckdb,"default, 4 threads",3,0,49.000328
+duckdb,"default, 16 threads",1,0,24.558425
+duckdb,"default, 16 threads",2,0,37.718865
+duckdb,"default, 16 threads",3,0,37.262779

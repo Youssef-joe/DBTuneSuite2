@@ -1,0 +1,25 @@
+dbms,label,iteration,metric,value
+postgres,"frequent checkpoints (max_wal_size 32MB, timeout 30s)",1,throughput (tx/s),1906.4
+postgres,"frequent checkpoints (max_wal_size 32MB, timeout 30s)",1,checkpoints,48
+postgres,"frequent checkpoints (max_wal_size 32MB, timeout 30s)",2,throughput (tx/s),3422.4
+postgres,"frequent checkpoints (max_wal_size 32MB, timeout 30s)",2,checkpoints,53
+postgres,"frequent checkpoints (max_wal_size 32MB, timeout 30s)",3,throughput (tx/s),3330.1
+postgres,"frequent checkpoints (max_wal_size 32MB, timeout 30s)",3,checkpoints,53
+postgres,"rare checkpoints (max_wal_size 8GB, timeout 1h)",1,throughput (tx/s),3672.0
+postgres,"rare checkpoints (max_wal_size 8GB, timeout 1h)",1,checkpoints,0
+postgres,"rare checkpoints (max_wal_size 8GB, timeout 1h)",2,throughput (tx/s),3743.7
+postgres,"rare checkpoints (max_wal_size 8GB, timeout 1h)",2,checkpoints,0
+postgres,"rare checkpoints (max_wal_size 8GB, timeout 1h)",3,throughput (tx/s),3731.5
+postgres,"rare checkpoints (max_wal_size 8GB, timeout 1h)",3,checkpoints,0
+mysql,small redo log (8MB),1,throughput (tx/s),1168.3
+mysql,small redo log (8MB),2,throughput (tx/s),539.8
+mysql,small redo log (8MB),3,throughput (tx/s),782.2
+mysql,large redo log (1GB),1,throughput (tx/s),534.6
+mysql,large redo log (1GB),2,throughput (tx/s),815.6
+mysql,large redo log (1GB),3,throughput (tx/s),479.1
+duckdb,checkpoint threshold 1MB,1,throughput (tx/s),569.4
+duckdb,checkpoint threshold 1MB,2,throughput (tx/s),492.1
+duckdb,checkpoint threshold 1MB,3,throughput (tx/s),568.2
+duckdb,checkpoint threshold 1GB,1,throughput (tx/s),489.5
+duckdb,checkpoint threshold 1GB,2,throughput (tx/s),582.0
+duckdb,checkpoint threshold 1GB,3,throughput (tx/s),436.1

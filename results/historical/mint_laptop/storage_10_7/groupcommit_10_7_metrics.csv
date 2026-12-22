@@ -1,0 +1,163 @@
+dbms,label,iteration,metric,value
+postgres,"commit_delay 0, 1 thread",1,throughput (tx/s),1720.5
+postgres,"commit_delay 0, 1 thread",1,rows,20000
+postgres,"commit_delay 0, 1 thread",2,throughput (tx/s),1728.9
+postgres,"commit_delay 0, 1 thread",2,rows,20000
+postgres,"commit_delay 0, 1 thread",3,throughput (tx/s),1711.6
+postgres,"commit_delay 0, 1 thread",3,rows,20000
+postgres,"commit_delay 0, 4 threads",1,throughput (tx/s),3785.6
+postgres,"commit_delay 0, 4 threads",1,rows,20000
+postgres,"commit_delay 0, 4 threads",2,throughput (tx/s),3810.7
+postgres,"commit_delay 0, 4 threads",2,rows,20000
+postgres,"commit_delay 0, 4 threads",3,throughput (tx/s),3785.2
+postgres,"commit_delay 0, 4 threads",3,rows,20000
+postgres,"commit_delay 0, 16 threads",1,throughput (tx/s),16328.2
+postgres,"commit_delay 0, 16 threads",1,rows,20000
+postgres,"commit_delay 0, 16 threads",2,throughput (tx/s),15686.0
+postgres,"commit_delay 0, 16 threads",2,rows,20000
+postgres,"commit_delay 0, 16 threads",3,throughput (tx/s),16109.8
+postgres,"commit_delay 0, 16 threads",3,rows,20000
+postgres,"commit_delay 100 us, 1 thread",1,throughput (tx/s),1654.1
+postgres,"commit_delay 100 us, 1 thread",1,rows,20000
+postgres,"commit_delay 100 us, 1 thread",2,throughput (tx/s),1484.2
+postgres,"commit_delay 100 us, 1 thread",2,rows,20000
+postgres,"commit_delay 100 us, 1 thread",3,throughput (tx/s),1761.2
+postgres,"commit_delay 100 us, 1 thread",3,rows,20000
+postgres,"commit_delay 100 us, 4 threads",1,throughput (tx/s),5026.0
+postgres,"commit_delay 100 us, 4 threads",1,rows,20000
+postgres,"commit_delay 100 us, 4 threads",2,throughput (tx/s),4990.3
+postgres,"commit_delay 100 us, 4 threads",2,rows,20000
+postgres,"commit_delay 100 us, 4 threads",3,throughput (tx/s),4952.7
+postgres,"commit_delay 100 us, 4 threads",3,rows,20000
+postgres,"commit_delay 100 us, 16 threads",1,throughput (tx/s),12331.8
+postgres,"commit_delay 100 us, 16 threads",1,rows,20000
+postgres,"commit_delay 100 us, 16 threads",2,throughput (tx/s),12247.3
+postgres,"commit_delay 100 us, 16 threads",2,rows,20000
+postgres,"commit_delay 100 us, 16 threads",3,throughput (tx/s),12158.1
+postgres,"commit_delay 100 us, 16 threads",3,rows,20000
+postgres,"commit_delay 1000 us, 1 thread",1,throughput (tx/s),1780.8
+postgres,"commit_delay 1000 us, 1 thread",1,rows,20000
+postgres,"commit_delay 1000 us, 1 thread",2,throughput (tx/s),1728.6
+postgres,"commit_delay 1000 us, 1 thread",2,rows,20000
+postgres,"commit_delay 1000 us, 1 thread",3,throughput (tx/s),1773.5
+postgres,"commit_delay 1000 us, 1 thread",3,rows,20000
+postgres,"commit_delay 1000 us, 4 threads",1,throughput (tx/s),2297.6
+postgres,"commit_delay 1000 us, 4 threads",1,rows,20000
+postgres,"commit_delay 1000 us, 4 threads",2,throughput (tx/s),2303.2
+postgres,"commit_delay 1000 us, 4 threads",2,rows,20000
+postgres,"commit_delay 1000 us, 4 threads",3,throughput (tx/s),2319.5
+postgres,"commit_delay 1000 us, 4 threads",3,rows,20000
+postgres,"commit_delay 1000 us, 16 threads",1,throughput (tx/s),8442.1
+postgres,"commit_delay 1000 us, 16 threads",1,rows,20000
+postgres,"commit_delay 1000 us, 16 threads",2,throughput (tx/s),8551.8
+postgres,"commit_delay 1000 us, 16 threads",2,rows,20000
+postgres,"commit_delay 1000 us, 16 threads",3,throughput (tx/s),8510.4
+postgres,"commit_delay 1000 us, 16 threads",3,rows,20000
+postgres,"synchronous_commit off, 1 thread",1,throughput (tx/s),16128.0
+postgres,"synchronous_commit off, 1 thread",1,rows,20000
+postgres,"synchronous_commit off, 1 thread",2,throughput (tx/s),16272.7
+postgres,"synchronous_commit off, 1 thread",2,rows,20000
+postgres,"synchronous_commit off, 1 thread",3,throughput (tx/s),14912.7
+postgres,"synchronous_commit off, 1 thread",3,rows,20000
+postgres,"synchronous_commit off, 4 threads",1,throughput (tx/s),30251.7
+postgres,"synchronous_commit off, 4 threads",1,rows,20000
+postgres,"synchronous_commit off, 4 threads",2,throughput (tx/s),29650.7
+postgres,"synchronous_commit off, 4 threads",2,rows,20000
+postgres,"synchronous_commit off, 4 threads",3,throughput (tx/s),29433.9
+postgres,"synchronous_commit off, 4 threads",3,rows,20000
+postgres,"synchronous_commit off, 16 threads",1,throughput (tx/s),24357.7
+postgres,"synchronous_commit off, 16 threads",1,rows,20000
+postgres,"synchronous_commit off, 16 threads",2,throughput (tx/s),23923.3
+postgres,"synchronous_commit off, 16 threads",2,rows,20000
+postgres,"synchronous_commit off, 16 threads",3,throughput (tx/s),23875.0
+postgres,"synchronous_commit off, 16 threads",3,rows,20000
+mysql,"group commit delay 0, 1 thread",1,throughput (tx/s),490.0
+mysql,"group commit delay 0, 1 thread",1,rows,20000
+mysql,"group commit delay 0, 1 thread",2,throughput (tx/s),299.3
+mysql,"group commit delay 0, 1 thread",2,rows,20000
+mysql,"group commit delay 0, 1 thread",3,throughput (tx/s),356.5
+mysql,"group commit delay 0, 1 thread",3,rows,20000
+mysql,"group commit delay 0, 4 threads",1,throughput (tx/s),479.4
+mysql,"group commit delay 0, 4 threads",1,rows,20000
+mysql,"group commit delay 0, 4 threads",2,throughput (tx/s),1005.6
+mysql,"group commit delay 0, 4 threads",2,rows,20000
+mysql,"group commit delay 0, 4 threads",3,throughput (tx/s),741.4
+mysql,"group commit delay 0, 4 threads",3,rows,20000
+mysql,"group commit delay 0, 16 threads",1,throughput (tx/s),3068.3
+mysql,"group commit delay 0, 16 threads",1,rows,20000
+mysql,"group commit delay 0, 16 threads",2,throughput (tx/s),1144.6
+mysql,"group commit delay 0, 16 threads",2,rows,20000
+mysql,"group commit delay 0, 16 threads",3,throughput (tx/s),3689.9
+mysql,"group commit delay 0, 16 threads",3,rows,20000
+mysql,"group commit delay 100 us, 1 thread",1,throughput (tx/s),285.9
+mysql,"group commit delay 100 us, 1 thread",1,rows,20000
+mysql,"group commit delay 100 us, 1 thread",2,throughput (tx/s),226.1
+mysql,"group commit delay 100 us, 1 thread",2,rows,20000
+mysql,"group commit delay 100 us, 1 thread",3,throughput (tx/s),265.3
+mysql,"group commit delay 100 us, 1 thread",3,rows,20000
+mysql,"group commit delay 100 us, 4 threads",1,throughput (tx/s),1224.9
+mysql,"group commit delay 100 us, 4 threads",1,rows,20000
+mysql,"group commit delay 100 us, 4 threads",2,throughput (tx/s),484.1
+mysql,"group commit delay 100 us, 4 threads",2,rows,20000
+mysql,"group commit delay 100 us, 4 threads",3,throughput (tx/s),1234.9
+mysql,"group commit delay 100 us, 4 threads",3,rows,20000
+mysql,"group commit delay 100 us, 16 threads",1,throughput (tx/s),3105.8
+mysql,"group commit delay 100 us, 16 threads",1,rows,20000
+mysql,"group commit delay 100 us, 16 threads",2,throughput (tx/s),1181.1
+mysql,"group commit delay 100 us, 16 threads",2,rows,20000
+mysql,"group commit delay 100 us, 16 threads",3,throughput (tx/s),3178.6
+mysql,"group commit delay 100 us, 16 threads",3,rows,20000
+mysql,"group commit delay 1000 us, 1 thread",1,throughput (tx/s),205.8
+mysql,"group commit delay 1000 us, 1 thread",1,rows,20000
+mysql,"group commit delay 1000 us, 1 thread",2,throughput (tx/s),231.0
+mysql,"group commit delay 1000 us, 1 thread",2,rows,20000
+mysql,"group commit delay 1000 us, 1 thread",3,throughput (tx/s),205.1
+mysql,"group commit delay 1000 us, 1 thread",3,rows,20000
+mysql,"group commit delay 1000 us, 4 threads",1,throughput (tx/s),453.4
+mysql,"group commit delay 1000 us, 4 threads",1,rows,20000
+mysql,"group commit delay 1000 us, 4 threads",2,throughput (tx/s),1034.4
+mysql,"group commit delay 1000 us, 4 threads",2,rows,20000
+mysql,"group commit delay 1000 us, 4 threads",3,throughput (tx/s),610.3
+mysql,"group commit delay 1000 us, 4 threads",3,rows,20000
+mysql,"group commit delay 1000 us, 16 threads",1,throughput (tx/s),3011.5
+mysql,"group commit delay 1000 us, 16 threads",1,rows,20000
+mysql,"group commit delay 1000 us, 16 threads",2,throughput (tx/s),3257.7
+mysql,"group commit delay 1000 us, 16 threads",2,rows,20000
+mysql,"group commit delay 1000 us, 16 threads",3,throughput (tx/s),3124.5
+mysql,"group commit delay 1000 us, 16 threads",3,rows,20000
+mysql,"flush log at commit off (2), 1 thread",1,throughput (tx/s),1101.3
+mysql,"flush log at commit off (2), 1 thread",1,rows,20000
+mysql,"flush log at commit off (2), 1 thread",2,throughput (tx/s),1334.7
+mysql,"flush log at commit off (2), 1 thread",2,rows,20000
+mysql,"flush log at commit off (2), 1 thread",3,throughput (tx/s),3838.2
+mysql,"flush log at commit off (2), 1 thread",3,rows,20000
+mysql,"flush log at commit off (2), 4 threads",1,throughput (tx/s),8161.5
+mysql,"flush log at commit off (2), 4 threads",1,rows,20000
+mysql,"flush log at commit off (2), 4 threads",2,throughput (tx/s),8245.2
+mysql,"flush log at commit off (2), 4 threads",2,rows,20000
+mysql,"flush log at commit off (2), 4 threads",3,throughput (tx/s),8089.2
+mysql,"flush log at commit off (2), 4 threads",3,rows,20000
+mysql,"flush log at commit off (2), 16 threads",1,throughput (tx/s),7440.2
+mysql,"flush log at commit off (2), 16 threads",1,rows,20000
+mysql,"flush log at commit off (2), 16 threads",2,throughput (tx/s),7581.2
+mysql,"flush log at commit off (2), 16 threads",2,rows,20000
+mysql,"flush log at commit off (2), 16 threads",3,throughput (tx/s),7606.1
+mysql,"flush log at commit off (2), 16 threads",3,rows,20000
+duckdb,"default, 1 thread",1,throughput (tx/s),509.1
+duckdb,"default, 1 thread",1,rows,20000
+duckdb,"default, 1 thread",2,throughput (tx/s),501.7
+duckdb,"default, 1 thread",2,rows,20000
+duckdb,"default, 1 thread",3,throughput (tx/s),286.7
+duckdb,"default, 1 thread",3,rows,20000
+duckdb,"default, 4 threads",1,throughput (tx/s),559.3
+duckdb,"default, 4 threads",1,rows,20000
+duckdb,"default, 4 threads",2,throughput (tx/s),867.5
+duckdb,"default, 4 threads",2,rows,20000
+duckdb,"default, 4 threads",3,throughput (tx/s),408.2
+duckdb,"default, 4 threads",3,rows,20000
+duckdb,"default, 16 threads",1,throughput (tx/s),814.4
+duckdb,"default, 16 threads",1,rows,20000
+duckdb,"default, 16 threads",2,throughput (tx/s),530.2
+duckdb,"default, 16 threads",2,rows,20000
+duckdb,"default, 16 threads",3,throughput (tx/s),536.7
+duckdb,"default, 16 threads",3,rows,20000
