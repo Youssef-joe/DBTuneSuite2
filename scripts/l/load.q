@@ -83,6 +83,10 @@ splitLj:{[] t:((sales lj 1!update i:1b from item) lj 1!update c:1b from customer
   ok:t[`i] & t[`c] & t`s;
   `successfulsales set sales where ok; `unsuccessfulsales set sales where not ok; count successfulsales}
 
+/ the same splits with both results saved to files in directory d; f=1b also forces the files to disk (fsync, through coreutils' sync FILE)
+splitDisk:{[g;d;f] g[]; (hsym `$d,"/successfulsales") set successfulsales; (hsym `$d,"/unsuccessfulsales") set unsuccessfulsales;
+  if[f; system "sync ",d,"/successfulsales ",d,"/unsuccessfulsales"]; count successfulsales}
+
 / materialized views [260-263]: vendor totals on the join or in a table kept as a materialized view
 loadMv:{[fo;fi]
   `orders set loadNoHdr["IIIIS";`ordernum`itemnum`quantity`storeid`vendor;fo];

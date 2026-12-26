@@ -150,6 +150,12 @@ def experiments(E, D):
     exps["hsuperlin"] = (
         [f"loadSales[{q_str(f'{H}/sales_{E}.csv')};{q_str(f'{H}/item_{E}.csv')};{q_str(f'{H}/customer_{E}.csv')};{q_str(f'{H}/store_{E}.csv')}]"],
         [("Membership tests (in)", "splitIn[]"), ("Outer join (lj)", "splitLj[]")])
+    # hsuperlindisk: the same splits, with the two result tables saved to L_DISK_DIR and forced to disk
+    dd = os.environ.get("L_DISK_DIR", H)
+    exps["hsuperlindisk"] = (exps["hsuperlin"][0],
+        [(f"{n} {m}", f"splitDisk[{g};{q_str(dd)};{b}]") for n, g in (("Membership tests (in)", "splitIn"), ("Outer join (lj)", "splitLj"))
+         for m, b in (("written to files", "0b"), ("forced to disk", "1b"))]
+        + [("Membership tests (in) in memory", "splitIn[]"), ("Outer join (lj) in memory", "splitLj[]")])
     nm = 10 ** 5 if E == 5 else 10 ** 6
     r = random.Random(1001)
     rows = [f"({nm + 10 ** 7 + j}i;{r.randrange(int(0.4 * nm))}i;{r.randrange(1, 10)}i;{r.randrange(max(10, nm // 100))}i;`vendor{r.randrange(20)})" for j in range(1000)]

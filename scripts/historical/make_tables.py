@@ -96,6 +96,8 @@ def times_for(m, e, exp):
         t.update({k: v for k, v in read_times(f).items() if k[0] == 'caracal_native'})
     for f in glob.glob(os.path.join(base, 'l', f'l_h{exp}_{e}.csv')):
         t.update(read_times(f))
+    if exp == 'superlin':  # L's splits saved to files, a separate run
+        t.update({k: v for k, v in read_times(os.path.join(base, 'l', f'l_hsuperlindisk_{e}.csv')).items() if not k[1].endswith('in memory')})
     return t
 
 
@@ -125,7 +127,8 @@ def query_table(exp, title, note, rows, systems=SYS5):
                     v = t.get((s, lab)) if lab else None
                     mark = MISSING.get((m, e, s, exp))
                     cells.append(mark if (mark and not v) else (cell(v) or '--'))
-                body.append(f'{rl} & ' + ' & '.join(cells) + ' \\\\')
+                if any(c != '--' for c in cells):  # a setting that no system ran on this machine has no row
+                    body.append(f'{rl} & ' + ' & '.join(cells) + ' \\\\')
             body.append('\\midrule')
     if body and body[-1] == '\\midrule':
         body.pop()
@@ -169,15 +172,19 @@ out.append(query_table('views', 'Views on a join: time for 100 point queries, in
 out.append(query_table('superlin', 'Circumventing superlinearity: splitting the sales into successful and unsuccessful sales, in seconds, mean (standard deviation) of 10 runs after the first',
     'Sales: $10^5$ rows in the $10^5$ run and $10^6$ rows in the $10^7$ run; 400 customers, 40 items, and 1 store per 1000 sales, as in the slides; '
     'each reference misses its table with probability 3\\%. L has no transactions or indexes on these tables: its two forms are membership tests '
-    '(\\texttt{in}) and left joins (\\texttt{lj}). Caracal\'s workload only reads, so the experiment does not apply.',
+    '(\\texttt{in}) and left joins (\\texttt{lj}), in memory, or with both result tables also saved to files, without and with forcing the files to disk (Mac only). The plans we wrote for Caracal only read, so it was not run.',
     [('Insert, then delete', same('Insert, then delete', ('postgres', 'mysql', 'duckdb'))),
      ('Small batches', same('Small batches', ('postgres', 'mysql', 'duckdb'))),
      ('Outer join', {'postgres': 'Outer join', 'mysql': 'Outer join', 'duckdb': 'Outer join', 'l': 'Outer join (lj)'}),
-     ('Membership tests (L, \\texttt{in})', {'l': 'Membership tests (in)'})]))
+     ('Outer join, saved to files (L)', {'l': 'Outer join (lj) written to files'}),
+     ('Outer join, forced to disk (L)', {'l': 'Outer join (lj) forced to disk'}),
+     ('Membership tests (L, \\texttt{in})', {'l': 'Membership tests (in)'}),
+     ('Membership tests, saved to files (L)', {'l': 'Membership tests (in) written to files'}),
+     ('Membership tests, forced to disk (L)', {'l': 'Membership tests (in) forced to disk'})]))
 out.append(query_table('matview', 'Materialized views: vendor totals, in seconds, mean (standard deviation) of 10 runs after the first',
     'Orders: $10^5$ rows in the $10^5$ run and $10^6$ rows in the $10^7$ run. PostgreSQL has materialized views (rebuilt by \\texttt{REFRESH}); MySQL, '
     'DuckDB, Caracal, and L keep the totals in a table rebuilt from the query. Incremental maintenance: a trigger in PostgreSQL and MySQL '
-    '(DuckDB has no triggers), a function that inserts and updates the totals in L. Caracal\'s workload only reads.',
+    '(DuckDB has no triggers), a function that inserts and updates the totals in L. The plans we wrote for Caracal only read.',
     [('Query on the join', same('Query on the join')),
      ('Query on the materialized view', same('Query on the materialized view')),
      ('Rebuild the materialized view', same('Rebuild the materialized view', ('postgres', 'mysql', 'duckdb', 'l'))),

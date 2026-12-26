@@ -1,0 +1,67 @@
+dbms,label,iteration,execution_time,response_time
+l,Membership tests (in) written to files,1,0.003000,0.021861
+l,Membership tests (in) written to files,2,0.002000,0.003318
+l,Membership tests (in) written to files,3,0.001000,0.001694
+l,Membership tests (in) written to files,4,0.001000,0.001626
+l,Membership tests (in) written to files,5,0.001000,0.001720
+l,Membership tests (in) written to files,6,0.001000,0.001684
+l,Membership tests (in) written to files,7,0.001000,0.001788
+l,Membership tests (in) written to files,8,0.001000,0.001673
+l,Membership tests (in) written to files,9,0.001000,0.001664
+l,Membership tests (in) written to files,10,0.001000,0.001840
+l,Membership tests (in) written to files,11,0.001000,0.001664
+l,Membership tests (in) forced to disk,1,0.006000,0.021853
+l,Membership tests (in) forced to disk,2,0.005000,0.006219
+l,Membership tests (in) forced to disk,3,0.005000,0.005746
+l,Membership tests (in) forced to disk,4,0.005000,0.005213
+l,Membership tests (in) forced to disk,5,0.005000,0.005791
+l,Membership tests (in) forced to disk,6,0.005000,0.005243
+l,Membership tests (in) forced to disk,7,0.004000,0.005513
+l,Membership tests (in) forced to disk,8,0.005000,0.006221
+l,Membership tests (in) forced to disk,9,0.006000,0.005686
+l,Membership tests (in) forced to disk,10,0.005000,0.005319
+l,Membership tests (in) forced to disk,11,0.005000,0.005739
+l,Outer join (lj) written to files,1,0.004000,0.002273
+l,Outer join (lj) written to files,2,0.001000,0.003410
+l,Outer join (lj) written to files,3,0.002000,0.002533
+l,Outer join (lj) written to files,4,0.002000,0.002947
+l,Outer join (lj) written to files,5,0.002000,0.002920
+l,Outer join (lj) written to files,6,0.002000,0.002957
+l,Outer join (lj) written to files,7,0.002000,0.002998
+l,Outer join (lj) written to files,8,0.002000,0.003143
+l,Outer join (lj) written to files,9,0.002000,0.002529
+l,Outer join (lj) written to files,10,0.002000,0.002234
+l,Outer join (lj) written to files,11,0.002000,0.003169
+l,Outer join (lj) forced to disk,1,0.007000,0.029536
+l,Outer join (lj) forced to disk,2,0.005000,0.007368
+l,Outer join (lj) forced to disk,3,0.006000,0.006887
+l,Outer join (lj) forced to disk,4,0.006000,0.006104
+l,Outer join (lj) forced to disk,5,0.006000,0.006956
+l,Outer join (lj) forced to disk,6,0.005000,0.006131
+l,Outer join (lj) forced to disk,7,0.006000,0.007162
+l,Outer join (lj) forced to disk,8,0.007000,0.007147
+l,Outer join (lj) forced to disk,9,0.005000,0.005986
+l,Outer join (lj) forced to disk,10,0.005000,0.005435
+l,Outer join (lj) forced to disk,11,0.006000,0.005937
+l,Membership tests (in) in memory,1,0.000000,0.001085
+l,Membership tests (in) in memory,2,0.000000,0.000621
+l,Membership tests (in) in memory,3,0.000000,0.000609
+l,Membership tests (in) in memory,4,0.000000,0.000564
+l,Membership tests (in) in memory,5,0.000000,0.000567
+l,Membership tests (in) in memory,6,0.000000,0.000558
+l,Membership tests (in) in memory,7,0.000000,0.000645
+l,Membership tests (in) in memory,8,0.000000,0.000590
+l,Membership tests (in) in memory,9,0.000000,0.000552
+l,Membership tests (in) in memory,10,0.000000,0.000516
+l,Membership tests (in) in memory,11,0.000000,0.000579
+l,Outer join (lj) in memory,1,0.000000,0.001480
+l,Outer join (lj) in memory,2,0.000000,0.001051
+l,Outer join (lj) in memory,3,0.000000,0.000939
+l,Outer join (lj) in memory,4,0.000000,0.001033
+l,Outer join (lj) in memory,5,0.000000,0.000996
+l,Outer join (lj) in memory,6,0.001000,0.001524
+l,Outer join (lj) in memory,7,0.000000,0.001049
+l,Outer join (lj) in memory,8,0.001000,0.001515
+l,Outer join (lj) in memory,9,0.001000,0.001510
+l,Outer join (lj) in memory,10,0.001000,0.001603
+l,Outer join (lj) in memory,11,0.001000,0.001497

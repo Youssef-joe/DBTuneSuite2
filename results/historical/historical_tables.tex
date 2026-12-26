@@ -34,7 +34,7 @@ Selection on the base table & 0.00403 ($<$0.0001) & 0.00611 (0.000157) & 0.0390 
 
 \begin{table}[H]
 \centering
-\caption{Circumventing superlinearity: splitting the sales into successful and unsuccessful sales, in seconds, mean (standard deviation) of 10 runs after the first. Sales: $10^5$ rows in the $10^5$ run and $10^6$ rows in the $10^7$ run; 400 customers, 40 items, and 1 store per 1000 sales, as in the slides; each reference misses its table with probability 3\%. L has no transactions or indexes on these tables: its two forms are membership tests (\texttt{in}) and left joins (\texttt{lj}). Caracal's workload only reads, so the experiment does not apply. ``--'': does not apply or did not run; ``mem'': did not fit in memory.}
+\caption{Circumventing superlinearity: splitting the sales into successful and unsuccessful sales, in seconds, mean (standard deviation) of 10 runs after the first. Sales: $10^5$ rows in the $10^5$ run and $10^6$ rows in the $10^7$ run; 400 customers, 40 items, and 1 store per 1000 sales, as in the slides; each reference misses its table with probability 3\%. L has no transactions or indexes on these tables: its two forms are membership tests (\texttt{in}) and left joins (\texttt{lj}), in memory, or with both result tables also saved to files, without and with forcing the files to disk (Mac only). The plans we wrote for Caracal only read, so it was not run. ``--'': does not apply or did not run; ``mem'': did not fit in memory.}
 \label{tab:hist-superlin}
 \footnotesize
 \resizebox{\textwidth}{!}{%
@@ -46,13 +46,21 @@ Setting & PostgreSQL & MySQL & DuckDB & Caracal & L \\
 Insert, then delete & 0.559 (0.0288) & 3.12 (0.620) & 0.134 (0.0283) & -- & -- \\
 Small batches & 1.18 (0.223) & 4.32 (0.445) & 0.241 (0.0369) & -- & -- \\
 Outer join & 0.678 (0.476) & 3.12 (0.231) & 0.118 (0.0156) & -- & 0.000950 ($<$0.0001) \\
+Outer join, saved to files (L) & -- & -- & -- & -- & 0.00288 (0.000353) \\
+Outer join, forced to disk (L) & -- & -- & -- & -- & 0.00651 (0.000665) \\
 Membership tests (L, \texttt{in}) & -- & -- & -- & -- & 0.000856 (0.000195) \\
+Membership tests, saved to files (L) & -- & -- & -- & -- & 0.00187 (0.000514) \\
+Membership tests, forced to disk (L) & -- & -- & -- & -- & 0.00567 (0.000360) \\
 \midrule
 \multicolumn{6}{l}{\textit{Mac (Linux container, 8 CPUs, 21.5 GB), $10^7$ rows}} \\
 Insert, then delete & 8.80 (1.71) & 21.5 (2.18) & 0.389 (0.0505) & -- & -- \\
 Small batches & 10.3 (1.14) & 27.2 (4.75) & 0.605 (0.0575) & -- & -- \\
 Outer join & 5.87 (1.11) & 15.4 (0.428) & 0.308 (0.0199) & -- & 0.00846 (0.000213) \\
+Outer join, saved to files (L) & -- & -- & -- & -- & 0.0165 (0.00130) \\
+Outer join, forced to disk (L) & -- & -- & -- & -- & 0.0683 (0.0241) \\
 Membership tests (L, \texttt{in}) & -- & -- & -- & -- & 0.00660 (0.000348) \\
+Membership tests, saved to files (L) & -- & -- & -- & -- & 0.0133 (0.000278) \\
+Membership tests, forced to disk (L) & -- & -- & -- & -- & 0.0663 (0.0114) \\
 \midrule
 \multicolumn{6}{l}{\textit{Mint laptop (4 cores / 8 threads, 7.5 GB), $10^5$ rows}} \\
 Insert, then delete & 0.653 (0.203) & 2.32 (0.471) & 0.0631 (0.0200) & -- & -- \\
@@ -71,7 +79,7 @@ Membership tests (L, \texttt{in}) & -- & -- & -- & -- & 0.00677 ($<$0.0001) \\
 
 \begin{table}[H]
 \centering
-\caption{Materialized views: vendor totals, in seconds, mean (standard deviation) of 10 runs after the first. Orders: $10^5$ rows in the $10^5$ run and $10^6$ rows in the $10^7$ run. PostgreSQL has materialized views (rebuilt by \texttt{REFRESH}); MySQL, DuckDB, Caracal, and L keep the totals in a table rebuilt from the query. Incremental maintenance: a trigger in PostgreSQL and MySQL (DuckDB has no triggers), a function that inserts and updates the totals in L. Caracal's workload only reads. ``--'': does not apply or did not run; ``mem'': did not fit in memory.}
+\caption{Materialized views: vendor totals, in seconds, mean (standard deviation) of 10 runs after the first. Orders: $10^5$ rows in the $10^5$ run and $10^6$ rows in the $10^7$ run. PostgreSQL has materialized views (rebuilt by \texttt{REFRESH}); MySQL, DuckDB, Caracal, and L keep the totals in a table rebuilt from the query. Incremental maintenance: a trigger in PostgreSQL and MySQL (DuckDB has no triggers), a function that inserts and updates the totals in L. The plans we wrote for Caracal only read. ``--'': does not apply or did not run; ``mem'': did not fit in memory.}
 \label{tab:hist-matview}
 \footnotesize
 \resizebox{\textwidth}{!}{%
